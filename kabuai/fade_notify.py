@@ -755,7 +755,7 @@ def friend_picks(plan: dict) -> list[dict]:
 # ───────────────────────── 配信の文面（2026-11-04 本人「いくらで売るのか見送りなのかが分かりにくい」） ─────────────────────────
 # 1行目に本数、1銘柄1行に「売り 値段×株数」か「見送り 理由」だけ。寄りで取り消すS高の値段を1行。細かい情報は下に小さく。中身のルールは変えない。
 _WD = "月火水木金土日"
-_CIRC = "①②③④⑤⑥⑦⑧"
+_CIRC = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫"
 BUYBACK_LINE = "買い戻し: 約定した分は引成。届かなかった指値は引けで消える"
 
 
@@ -966,11 +966,22 @@ def friend_ladder(close: float, trade_day: str) -> list:
     return [(L0, s0)] if s0 else []
 
 
+# 2026-11-30 本人「売ってもうかる銘柄全部だせばいい」「5本でいい」: 12/1分から 今日の3本→上位5本（4位・5位は3位と同じ +7%1/3・+12%2/3）。
+#  検証(f2ededeb…/rank_grid.py・+15%下限・代金3億・貸借売り禁でない見送り・張り付き込み・悲観・1銘柄50万/損5万): 5年 本人ch全体 3本 年+355万 DD62万 最悪日−28万
+#  → 5本 +373万 DD61万 −28万（4位だけ 年+54万 負け年0/6・5位だけ +23万 2/6）｜20年 +190→+202万 DD163万のまま。6本以上は最悪日−41〜46万で出さない
+OWN_TOP5_FROM = "2026-12-01"
+OWN_TOP_N_V8 = 5
+
+
+def _top_n(trade_day: str) -> int:
+    return OWN_TOP_N_V8 if trade_day >= OWN_TOP5_FROM else 3
+
+
 def _top3_min(trade_day: str) -> float:
     return TOP3_RET_MIN_V6 if trade_day >= TOP3_FLOOR15_FROM else TOP3_RET_MIN
 
 
-def top3_plan(cand, master, iss, alert, jsf_list, earn, ret_min: float = TOP3_RET_MIN) -> dict:
+def top3_plan(cand, master, iss, alert, jsf_list, earn, ret_min: float = TOP3_RET_MIN, n: int = 3) -> dict:
     """毎日の3本（2026-10-29 本人「とにかく毎日儲かる順に3つ」）: 候補(終値100円以上・代金3億以上・前日比+12%以上)を
     前日比の大きい順に3本 → 前日終値+3%の当日中指値で空売り→引成・各50万。貸借/売り禁/決算は表示だけ(除外しない)。
     検証: J-Q 5年 2,344本 PF2.07 +3,638万 DD52万(1位2.37/2位2.09/3位1.69)・立花20年 26/26年プラス・各時代1〜3位ともPF1.46以上。"""
@@ -981,7 +992,7 @@ def top3_plan(cand, master, iss, alert, jsf_list, earn, ret_min: float = TOP3_RE
     # 上場20営業日未満は外す（2026-10-31 監査: 新規上場は貸借選定前で一般信用の在庫も無い＝撃てない。5年BTで125本・合計の4%）
     if "nbars" in c.columns:
         c = c[c["nbars"] >= TOP3_MIN_BARS]
-    c = c.sort_values(["ret1", "Code"], ascending=[False, True]).head(3)
+    c = c.sort_values(["ret1", "Code"], ascending=[False, True]).head(n)
     names = dict(zip(master["Code"], master["CoName"])) if not master.empty else {}
     rows = []
     for i, r in enumerate(c.itertuples(), 1):
@@ -1231,7 +1242,7 @@ def _own_rule_txt(trade_day: str) -> str:
     if trade_day >= OWN_V7_FROM:
         rk, cp = _own_limits(trade_day)
         c = f"+{OWN_LEGS_V7_LOW[1][0] * 100:.0f}%"
-        return (f"1銘柄{cp // 10000}万を、3分の1を{a}、3分の2を{b}（3位と友達chの銘柄は{c}）の指値で割った株数。ただし売った日にS高で引けても損が{rk // 10000}万以内まで"
+        return (f"1銘柄{cp // 10000}万を、3分の1を{a}、3分の2を{b}（{'3位以下' if trade_day >= OWN_TOP5_FROM else '3位'}と友達chの銘柄は{c}）の指値で割った株数。ただし売った日にS高で引けても損が{rk // 10000}万以内まで"
                 f"（2段目がS高より上の値段は{a}に全部。どちらかの段が100株に届かない値段は2段目に一発。それでも100株で損{rk // 10000}万か{cp // 10000}万を超える銘柄は見送り）。")
     if trade_day >= OWN_V6_FROM:
         rk, cp = _own_limits(trade_day)
@@ -1274,7 +1285,7 @@ def own_payload(plan: dict) -> dict:
         over = f"・S高で引けたら損{worst / 1e4:.1f}万" if (v6 and o["kind"] != "2桁") or (v2 and worst > risk_y) else ""
         notes.append(f"-# {x['name']}　前日終値 {x['close']:,.0f}円（{x['ret1']*100:+.1f}%）・" + (_own_tags(x) if o["kind"] == "3本" else _friend_tags(x)) + over)
     if not (plan.get("top3") or {}).get("rows"):
-        lines.insert(0, f"今日の3本　候補なし（前日比+{_top3_min(plan['trade_day'])*100:.0f}%以上・代金3億以上が無い）")
+        lines.insert(0, f"今日の{_top_n(plan['trade_day'])}本　候補なし（前日比+{_top3_min(plan['trade_day'])*100:.0f}%以上・代金3億以上が無い）")
     a = plan.get("asobi")
     if plan["trade_day"] >= ASOBI_STOP_FROM:
         pass
@@ -1316,8 +1327,8 @@ def own_payload(plan: dict) -> dict:
     if v2:
         lines.append(("-# " if v6 else f"-# 1銘柄ごとに、売った日にストップ高で引けても損が{risk_y // 10000}万以内の株数（建玉は最大{cap_y // 10000}万）。")
                      + _own_rule_txt(plan["trade_day"]) +
-                     f"今日の3本＝前日比+{_top3_min(plan['trade_day'])*100:.0f}%以上・代金3億以上を大きい順に3本。"
-                     f"友達chの1〜{FRIEND_RANKS_V2 if plan['trade_day'] >= FRIEND_V2_FROM else FRIEND_RANKS}位で今日の3本に無い銘柄も同じ入れ方で載せる。"
+                     f"今日の{_top_n(plan['trade_day'])}本＝前日比+{_top3_min(plan['trade_day'])*100:.0f}%以上・代金3億以上を大きい順に{_top_n(plan['trade_day'])}本。"
+                     f"友達chの1〜{FRIEND_RANKS_V2 if plan['trade_day'] >= FRIEND_V2_FROM else FRIEND_RANKS}位で今日の{_top_n(plan['trade_day'])}本に無い銘柄も同じ入れ方で載せる。"
                      + ("貸借で売り禁でない銘柄は見送り（繰り上げなし）。" if plan["trade_day"] >= OWN_TAI_OUT_FROM else "")
                      + ("売る日の場中（15:30前）に決算が出る銘柄も見送り。" if plan["trade_day"] >= EARN_MKT_FROM else "")
                      + ("上げた日か前日15時以降に資金調達（新株・増資・第三者割当など）の開示がある銘柄も見送り。" if plan["trade_day"] >= FUND_OUT_FROM else "")
@@ -1641,7 +1652,7 @@ def run_evening(day: date, dry_run: bool, force: bool) -> int:
     cand_nt = cand[~cand["Code"].isin(tob_set)] if "Code" in cand.columns else cand
     bars_nt = bars[~bars["Code"].isin(tob_set)]
     plan["new1"] = new1_plan(cand_nt, master, iss, alert, jsf_list)
-    plan["top3"] = top3_plan(cand_nt, master, iss, alert, jsf_list, earn, _top3_min(trade_day.isoformat()))
+    plan["top3"] = top3_plan(cand_nt, master, iss, alert, jsf_list, earn, _top3_min(trade_day.isoformat()), _top_n(trade_day.isoformat()))
     plan["asobi"] = (asobi_plan(bars_nt, day, universe, master, iss, alert, jsf_list, earn)
                      if trade_day.isoformat() < ASOBI_STOP_FROM else None)
     try:
