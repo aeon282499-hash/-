@@ -2199,6 +2199,16 @@
       "close": 6056.0,
       "pnl": 0.56,
       "win": true
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "6849.T",
+      "name": "日本光電工業",
+      "direction": "BUY",
+      "open": 1495.0,
+      "close": 1461.0,
+      "pnl": -2.27,
+      "win": false
     }
   ]
 }
