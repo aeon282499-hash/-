@@ -1,12 +1,4 @@
 {
-  "date": "2026-11-30",
-  "signals": [
-    {
-      "ticker": "6849.T",
-      "name": "日本光電工業",
-      "direction": "BUY",
-      "prev_close": 1494.0,
-      "limit_price": 1508
-    }
-  ]
+  "date": "2026-12-01",
+  "signals": []
 }
