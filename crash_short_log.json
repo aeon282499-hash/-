@@ -662,5 +662,20 @@
   "exec_open": 834.0,
   "exec_close": 715.0,
   "gap_pct": 5.7
+ },
+ {
+  "ticker": "4586.T",
+  "code": "4586",
+  "name": "メドレックス",
+  "d0": "2026-11-27",
+  "close": 103.0,
+  "r1": -23.7,
+  "volx": 2.34,
+  "runup": 175.5,
+  "tov_oku": 12.6,
+  "ma5_up": true,
+  "loanable": "×",
+  "result_pct": null,
+  "result_yen": null
  }
 ]
