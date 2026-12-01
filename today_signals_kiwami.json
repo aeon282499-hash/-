@@ -1,4 +1,44 @@
 {
-  "date": "2026-12-01",
-  "signals": []
+  "date": "2026-12-02",
+  "signals": [
+    {
+      "ticker": "9433.T",
+      "name": "ＫＤＤＩ",
+      "direction": "BUY",
+      "prev_close": 2782.0,
+      "limit_price": 2809,
+      "days_cover": 0.09107901502063315,
+      "rsi": 42.66,
+      "deviation": -2.22,
+      "vol_ratio": 2.75,
+      "range_ratio": 0.7,
+      "turnover": 82680400000.0
+    },
+    {
+      "ticker": "8584.T",
+      "name": "ジャックス",
+      "direction": "BUY",
+      "prev_close": 3305.0,
+      "limit_price": 3335,
+      "days_cover": 0.8776594442429717,
+      "rsi": 39.11,
+      "deviation": -2.69,
+      "vol_ratio": 4.28,
+      "range_ratio": 1.46,
+      "turnover": 3409602500.0
+    },
+    {
+      "ticker": "9065.T",
+      "name": "山九",
+      "direction": "BUY",
+      "prev_close": 1583.0,
+      "limit_price": 1598,
+      "days_cover": 0.3647437512839107,
+      "rsi": 39.18,
+      "deviation": -5.52,
+      "vol_ratio": 4.48,
+      "range_ratio": 0.69,
+      "turnover": 9286181000.0
+    }
+  ]
 }

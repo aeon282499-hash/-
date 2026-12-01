@@ -1,4 +1,11 @@
 {
-  "date": "2026-12-01",
-  "signals": []
+  "date": "2026-12-02",
+  "signals": [
+    {
+      "ticker": "9531.T",
+      "name": "東京瓦斯",
+      "direction": "SELL",
+      "prev_close": 7028.0
+    }
+  ]
 }

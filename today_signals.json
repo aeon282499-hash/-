@@ -1,4 +1,19 @@
 {
-  "date": "2026-12-01",
-  "signals": []
+  "date": "2026-12-02",
+  "signals": [
+    {
+      "ticker": "9433.T",
+      "name": "ＫＤＤＩ",
+      "direction": "BUY",
+      "prev_close": 2782.0,
+      "limit_price": 2809
+    },
+    {
+      "ticker": "9065.T",
+      "name": "山九",
+      "direction": "BUY",
+      "prev_close": 1583.0,
+      "limit_price": 1598
+    }
+  ]
 }
