@@ -969,7 +969,7 @@ def friend_ladder(close: float, trade_day: str) -> list:
 # 2026-11-30 本人「売ってもうかる銘柄全部だせばいい」「5本でいい」: 12/1分から 今日の3本→上位5本（4位・5位は3位と同じ +7%1/3・+12%2/3）。
 #  検証(f2ededeb…/rank_grid.py・+15%下限・代金3億・貸借売り禁でない見送り・張り付き込み・悲観・1銘柄50万/損5万): 5年 本人ch全体 3本 年+355万 DD62万 最悪日−28万
 #  → 5本 +373万 DD61万 −28万（4位だけ 年+54万 負け年0/6・5位だけ +23万 2/6）｜20年 +190→+202万 DD163万のまま。6本以上は最悪日−41〜46万で出さない
-OWN_TOP5_FROM = "2026-12-01"
+OWN_TOP5_FROM = "2026-12-02"   # 12/1分は3本で送信済み（答え合わせを送った文面と揃える）
 OWN_TOP_N_V8 = 5
 
 
@@ -1151,8 +1151,23 @@ def _tai_not_banned(x: dict) -> bool:
     return x.get("seido") == "○" and not (x.get("jsf_stop") or "停止" in (x.get("jsf_txt") or ""))
 
 
+# 2026-12-01 本人「いま怖いのはビューティー花壇みたいにくらう事」「半分にして」: 12/2分から 1銘柄25万・S高引け損2.5万まで（半分）。
+#  検証(f2ededeb…/stop_half.py・stick_size.py・5本・張り付き込み・悲観・5年): 今 年+373万 へこみ61万 最悪の1本−28万 ｜ 半分 +144万 29万 −13万。
+#  張り付きはどの逆指値でも買えないので、効く守りは株数だけ（3日張り付いても損15万までの株数 +144万 42万 −13万 より半分が上）。戻すときは OWN_HALF_FROM を先の日付に。
+OWN_HALF_FROM = "2026-12-02"
+OWN_RISK_YEN_HALF = 25_000
+OWN_CAP_YEN_HALF = 250_000
+
+
+def _man(y: float) -> str:
+    """円→「2.5」「5」（万の前の数字）。"""
+    return f"{y / 10000:.1f}".rstrip("0").rstrip(".")
+
+
 def _own_limits(trade_day: str) -> tuple[int, int]:
-    """本人chの株数の上限（S高引け損・建玉）。v4 は 10万・100万、v5 は 5万・50万。"""
+    """本人chの株数の上限（S高引け損・建玉）。v4 は 10万・100万、v5 は 5万・50万、12/2分からは 2.5万・25万。"""
+    if trade_day >= OWN_HALF_FROM:
+        return OWN_RISK_YEN_HALF, OWN_CAP_YEN_HALF
     if trade_day >= OWN_V6_FROM:
         return OWN_RISK_YEN_V6, OWN_CAP_YEN_V6
     if trade_day >= OWN_V5_FROM:
@@ -1242,16 +1257,16 @@ def _own_rule_txt(trade_day: str) -> str:
     if trade_day >= OWN_V7_FROM:
         rk, cp = _own_limits(trade_day)
         c = f"+{OWN_LEGS_V7_LOW[1][0] * 100:.0f}%"
-        return (f"1銘柄{cp // 10000}万を、3分の1を{a}、3分の2を{b}（{'3位以下' if trade_day >= OWN_TOP5_FROM else '3位'}と友達chの銘柄は{c}）の指値で割った株数。ただし売った日にS高で引けても損が{rk // 10000}万以内まで"
-                f"（2段目がS高より上の値段は{a}に全部。どちらかの段が100株に届かない値段は2段目に一発。それでも100株で損{rk // 10000}万か{cp // 10000}万を超える銘柄は見送り）。")
+        return (f"1銘柄{_man(cp)}万を、3分の1を{a}、3分の2を{b}（{'3位以下' if trade_day >= OWN_TOP5_FROM else '3位'}と友達chの銘柄は{c}）の指値で割った株数。ただし売った日にS高で引けても損が{_man(rk)}万以内まで"
+                f"（2段目がS高より上の値段は{a}に全部。どちらかの段が100株に届かない値段は2段目に一発。それでも100株で損{_man(rk)}万か{_man(cp)}万を超える銘柄は見送り）。")
     if trade_day >= OWN_V6_FROM:
         rk, cp = _own_limits(trade_day)
-        return (f"1銘柄{cp // 10000}万を、3分の1を{a}、3分の2を{b}の指値で割った株数。ただし売った日にS高で引けても損が{rk // 10000}万以内まで"
-                f"（{b}がS高より上の値段は{a}に全部。どちらかの段が100株に届かない値段は{b}に一発。それでも100株で損{rk // 10000}万か{cp // 10000}万を超える銘柄は見送り）。")
+        return (f"1銘柄{_man(cp)}万を、3分の1を{a}、3分の2を{b}の指値で割った株数。ただし売った日にS高で引けても損が{_man(rk)}万以内まで"
+                f"（{b}がS高より上の値段は{a}に全部。どちらかの段が100株に届かない値段は{b}に一発。それでも100株で損{_man(rk)}万か{_man(cp)}万を超える銘柄は見送り）。")
     if trade_day >= OWN_V5_FROM:
         rk, cp = _own_limits(trade_day)
         return (f"金額の3分の1を{a}、3分の2を{b}に置く（どちらかの段が100株に届かない値段は{b}に一発。"
-                f"それでも100株で損{rk // 10000}万か建玉{cp // 10000}万を超える銘柄は見送り）。")
+                f"それでも100株で損{_man(rk)}万か建玉{_man(cp)}万を超える銘柄は見送り）。")
     if trade_day >= OWN_V4_FROM:
         return (f"金額の3分の1を{a}、3分の2を{b}に置く（どちらかの段が100株に届かない値段は{b}に一発。"
                 f"100株は必ず入れるので建玉が{_own_limits(trade_day)[1] // 10000}万を超えることがある）。")
@@ -1277,7 +1292,7 @@ def own_payload(plan: dict) -> dict:
             continue
         head = f"{_CIRC[i]} `{x['code']}` {x['name']}"; i += 1
         if not o["lad"]:
-            lines.append(f"{head}　見送り　" + (o.get("why") or f"100株で損{risk_y // 10000}万か{cap_y // 10000}万超")); continue
+            lines.append(f"{head}　見送り　" + (o.get("why") or f"100株で損{_man(risk_y)}万か{_man(cap_y)}万超")); continue
         tail = "　※友達chと同じ銘柄・入れるのは1回だけ" if o["same"] else ("　※友達chの銘柄" if o["kind"] == "友達" else "")
         lines.append(f"{head}　{_order_txt(o['lad'])}{tail}"); n += 1
         cancel.append((x["name"], x["close"] + band(x["close"])))
@@ -1325,7 +1340,7 @@ def own_payload(plan: dict) -> dict:
     if plan["trade_day"] >= FUND_OUT_FROM and plan.get("fund") is None:
         lines.append("-# ⚠️ 適時開示が取れず「資金調達の開示」の見送りは未確認")
     if v2:
-        lines.append(("-# " if v6 else f"-# 1銘柄ごとに、売った日にストップ高で引けても損が{risk_y // 10000}万以内の株数（建玉は最大{cap_y // 10000}万）。")
+        lines.append(("-# " if v6 else f"-# 1銘柄ごとに、売った日にストップ高で引けても損が{_man(risk_y)}万以内の株数（建玉は最大{_man(cap_y)}万）。")
                      + _own_rule_txt(plan["trade_day"]) +
                      f"今日の{_top_n(plan['trade_day'])}本＝前日比+{_top3_min(plan['trade_day'])*100:.0f}%以上・代金3億以上を大きい順に{_top_n(plan['trade_day'])}本。"
                      f"友達chの1〜{FRIEND_RANKS_V2 if plan['trade_day'] >= FRIEND_V2_FROM else FRIEND_RANKS}位で今日の{_top_n(plan['trade_day'])}本に無い銘柄も同じ入れ方で載せる。"
