@@ -1499,5 +1499,78 @@
   ],
   "made": "2026-12-01T10:58:57+09:00",
   "sent": false
+ },
+ "2026-12-02": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4586",
+    "name": "メドレックス",
+    "close": 123.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/2",
+     "stale": false,
+     "fee_pct": 0.81,
+     "day_ok": true,
+     "max_sh": 1320000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "9425",
+    "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+    "close": 155.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/2",
+     "stale": false,
+     "fee_pct": 0.65,
+     "day_ok": true,
+     "max_sh": 410000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3905",
+    "name": "データセクション",
+    "close": 913.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-01T18:45:03+09:00",
+  "sent": false
  }
 }
