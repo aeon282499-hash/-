@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "signals": [
     {
-      "ticker": "9433.T",
-      "name": "ＫＤＤＩ",
+      "ticker": "9468.T",
+      "name": "ＫＡＤＯＫＡＷＡ",
       "direction": "BUY",
-      "prev_close": 2782.0,
-      "limit_price": 2809
+      "prev_close": 3433.0,
+      "limit_price": 3465
     },
     {
-      "ticker": "9065.T",
-      "name": "山九",
+      "ticker": "4967.T",
+      "name": "小林製薬",
       "direction": "BUY",
-      "prev_close": 1583.0,
-      "limit_price": 1598
+      "prev_close": 6070.0,
+      "limit_price": 6130
     }
   ]
 }

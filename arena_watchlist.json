@@ -1,262 +1,510 @@
 {
- "date": "2026-12-01",
- "target_date": "2026-12-02",
- "generated_at": "2026-12-01 18:21",
- "universe": 591,
+ "date": "2026-12-02",
+ "target_date": "2026-12-03",
+ "generated_at": "2026-12-02 18:21",
+ "universe": 550,
  "rows": [
   {
    "code": "281A",
    "name": "インフォメティス",
-   "close": 424.0,
-   "chg": 6.0,
-   "gap": 4.0,
-   "range_pct": 20.0,
-   "atr_pct": 8.44,
-   "turnover_oku": 18.0,
-   "tov_ratio": 80.48,
-   "dev25": 42.88,
-   "r5": 66.93,
-   "shortable": "×",
-   "sector": "情報･通信業",
-   "materials": [
-    {
-     "time": "16:00",
-     "kind": "新株予約権",
-     "title": "第三者割当によるインフォメティス株式会社第10回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ"
-    }
-   ],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい",
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 117.7
-  },
-  {
-   "code": "4422",
-   "name": "ＶＡＬＵＥＮＥＸ",
-   "close": 785.0,
-   "chg": 0.0,
-   "gap": 1.91,
-   "range_pct": 18.98,
-   "atr_pct": 11.08,
-   "turnover_oku": 17.4,
-   "tov_ratio": 124.95,
-   "dev25": 60.77,
-   "r5": 27.44,
+   "close": 413.0,
+   "chg": -2.59,
+   "gap": -3.54,
+   "range_pct": 15.8,
+   "atr_pct": 9.46,
+   "turnover_oku": 16.5,
+   "tov_ratio": 71.34,
+   "dev25": 37.47,
+   "r5": 74.26,
    "shortable": "×",
    "sector": "情報･通信業",
    "materials": [],
    "flags": [
     "代金6倍超＝本物の材料と過熱の両面"
    ],
-   "heat": 104.9
+   "heat": 103.8
   },
   {
-   "code": "278A",
-   "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ",
-   "close": 5800.0,
-   "chg": 2.84,
-   "gap": -0.71,
-   "range_pct": 10.64,
-   "atr_pct": 8.61,
-   "turnover_oku": 85.2,
-   "tov_ratio": 2.71,
-   "dev25": 8.35,
-   "r5": 23.4,
-   "shortable": "×",
-   "sector": "精密機器",
-   "materials": [
-    {
-     "time": "15:30",
-     "kind": "新株予約権",
-     "title": "行使価額修正条項付新株予約権の月間行使状況に関するお知らせ"
-    }
-   ],
+   "code": "5801",
+   "name": "古河電気工業",
+   "close": 2107.0,
+   "chg": -0.61,
+   "gap": 7.08,
+   "range_pct": 17.31,
+   "atr_pct": 10.21,
+   "turnover_oku": 2343.0,
+   "tov_ratio": 3.43,
+   "dev25": -3.25,
+   "r5": 34.76,
+   "shortable": "○",
+   "sector": "非鉄金属",
+   "materials": [],
    "flags": [],
-   "heat": 85.4
+   "heat": 101.5
+  },
+  {
+   "code": "265A",
+   "name": "Ｈｍｃｏｍｍ",
+   "close": 866.0,
+   "chg": 20.95,
+   "gap": -6.98,
+   "range_pct": 30.03,
+   "atr_pct": 6.66,
+   "turnover_oku": 17.0,
+   "tov_ratio": 126.33,
+   "dev25": 37.35,
+   "r5": 71.49,
+   "shortable": "×",
+   "sector": "情報･通信業",
+   "materials": [],
+   "flags": [
+    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 99.8
   },
   {
    "code": "4062",
    "name": "イビデン",
-   "close": 5908.0,
-   "chg": 5.5,
-   "gap": 1.79,
-   "range_pct": 11.18,
-   "atr_pct": 10.93,
-   "turnover_oku": 2433.3,
-   "tov_ratio": 1.62,
-   "dev25": -9.37,
-   "r5": 9.98,
+   "close": 6087.0,
+   "chg": 3.03,
+   "gap": 5.08,
+   "range_pct": 11.29,
+   "atr_pct": 10.47,
+   "turnover_oku": 3033.6,
+   "tov_ratio": 1.96,
+   "dev25": -5.36,
+   "r5": 34.91,
    "shortable": "○",
    "sector": "電気機器",
    "materials": [],
+   "flags": [
+    "前日+3%↑＝寄り高→日中垂れやすい"
+   ],
+   "heat": 88.2
+  },
+  {
+   "code": "5803",
+   "name": "フジクラ",
+   "close": 2400.5,
+   "chg": -2.72,
+   "gap": 5.78,
+   "range_pct": 13.19,
+   "atr_pct": 9.83,
+   "turnover_oku": 2173.5,
+   "tov_ratio": 1.57,
+   "dev25": -18.96,
+   "r5": 16.39,
+   "shortable": "○",
+   "sector": "非鉄金属",
+   "materials": [],
+   "flags": [],
+   "heat": 87.1
+  },
+  {
+   "code": "4222",
+   "name": "児玉化学工業",
+   "close": 639.0,
+   "chg": 6.5,
+   "gap": 0.0,
+   "range_pct": 12.33,
+   "atr_pct": 8.67,
+   "turnover_oku": 20.3,
+   "tov_ratio": 3.39,
+   "dev25": 17.32,
+   "r5": 36.25,
+   "shortable": "×",
+   "sector": "化学",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況及び取得終了に関するお知らせ"
+    }
+   ],
    "flags": [
     "前日+3%↑＝寄り高→日中垂れやすい"
    ],
    "heat": 84.3
   },
   {
+   "code": "6072",
+   "name": "ＥＲＴＨ　Ｇｒｏｕｐ",
+   "close": 764.0,
+   "chg": 0.26,
+   "gap": -1.57,
+   "range_pct": 14.3,
+   "atr_pct": 13.69,
+   "turnover_oku": 22.6,
+   "tov_ratio": 1.59,
+   "dev25": -25.3,
+   "r5": -21.48,
+   "shortable": "○",
+   "sector": "サービス業",
+   "materials": [
+    {
+     "time": "08:30",
+     "kind": "月次",
+     "title": "バリュー投資事業のKPIに関連する月次開示の開始のお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 80.9
+  },
+  {
    "code": "285A",
    "name": "キオクシアホールディングス",
-   "close": 9480.0,
-   "chg": -0.17,
-   "gap": 0.28,
-   "range_pct": 7.01,
-   "atr_pct": 9.47,
-   "turnover_oku": 16054.6,
-   "tov_ratio": 1.3,
-   "dev25": -2.39,
-   "r5": 18.0,
+   "close": 9644.0,
+   "chg": 1.73,
+   "gap": 5.49,
+   "range_pct": 7.5,
+   "atr_pct": 9.19,
+   "turnover_oku": 13564.9,
+   "tov_ratio": 1.05,
+   "dev25": 0.5,
+   "r5": 39.87,
    "shortable": "○",
    "sector": "電気機器",
    "materials": [],
    "flags": [],
-   "heat": 82.1
+   "heat": 79.1
   },
   {
-   "code": "3858",
-   "name": "ユビキタスＡＩ",
-   "close": 377.0,
-   "chg": 11.87,
-   "gap": 12.76,
-   "range_pct": 14.84,
-   "atr_pct": 11.05,
-   "turnover_oku": 13.6,
-   "tov_ratio": 4.53,
-   "dev25": -13.85,
-   "r5": 11.87,
+   "code": "278A",
+   "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ",
+   "close": 6780.0,
+   "chg": 16.9,
+   "gap": 8.62,
+   "range_pct": 9.48,
+   "atr_pct": 7.69,
+   "turnover_oku": 136.9,
+   "tov_ratio": 4.36,
+   "dev25": 26.09,
+   "r5": 61.81,
    "shortable": "×",
-   "sector": "情報･通信業",
+   "sector": "精密機器",
    "materials": [],
    "flags": [
     "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）"
    ],
-   "heat": 78.0
+   "heat": 75.3
   },
   {
-   "code": "6072",
-   "name": "ＥＲＴＨ　Ｇｒｏｕｐ",
-   "close": 762.0,
-   "chg": -9.5,
-   "gap": -7.13,
-   "range_pct": 11.64,
-   "atr_pct": 13.53,
-   "turnover_oku": 55.0,
-   "tov_ratio": 4.01,
-   "dev25": -26.15,
-   "r5": -22.09,
+   "code": "9984",
+   "name": "ソフトバンクグループ",
+   "close": 3135.0,
+   "chg": -3.09,
+   "gap": 4.33,
+   "range_pct": 9.43,
+   "atr_pct": 9.86,
+   "turnover_oku": 2297.0,
+   "tov_ratio": 0.92,
+   "dev25": -13.74,
+   "r5": 16.26,
    "shortable": "○",
-   "sector": "サービス業",
+   "sector": "情報･通信業",
+   "materials": [],
+   "flags": [],
+   "heat": 72.9
+  },
+  {
+   "code": "6976",
+   "name": "太陽誘電",
+   "close": 7590.0,
+   "chg": 2.69,
+   "gap": 5.41,
+   "range_pct": 8.65,
+   "atr_pct": 8.81,
+   "turnover_oku": 1708.2,
+   "tov_ratio": 1.04,
+   "dev25": 5.53,
+   "r5": 29.21,
+   "shortable": "○",
+   "sector": "電気機器",
+   "materials": [],
+   "flags": [],
+   "heat": 69.8
+  },
+  {
+   "code": "6227",
+   "name": "ＡＩメカテック",
+   "close": 3905.0,
+   "chg": -4.29,
+   "gap": 5.02,
+   "range_pct": 14.34,
+   "atr_pct": 13.02,
+   "turnover_oku": 87.5,
+   "tov_ratio": 1.16,
+   "dev25": -15.55,
+   "r5": 11.25,
+   "shortable": "○",
+   "sector": "機械",
+   "materials": [],
+   "flags": [],
+   "heat": 68.9
+  },
+  {
+   "code": "3436",
+   "name": "ＳＵＭＣＯ",
+   "close": 2267.0,
+   "chg": 2.32,
+   "gap": 6.52,
+   "range_pct": 9.59,
+   "atr_pct": 9.13,
+   "turnover_oku": 380.2,
+   "tov_ratio": 1.46,
+   "dev25": 8.53,
+   "r5": 28.77,
+   "shortable": "○",
+   "sector": "金属製品",
+   "materials": [],
+   "flags": [],
+   "heat": 68.8
+  },
+  {
+   "code": "6981",
+   "name": "村田製作所",
+   "close": 5665.0,
+   "chg": 2.2,
+   "gap": 4.76,
+   "range_pct": 7.22,
+   "atr_pct": 7.89,
+   "turnover_oku": 1468.5,
+   "tov_ratio": 1.14,
+   "dev25": 4.28,
+   "r5": 22.27,
+   "shortable": "○",
+   "sector": "電気機器",
+   "materials": [],
+   "flags": [],
+   "heat": 66.0
+  },
+  {
+   "code": "6834",
+   "name": "精工技研",
+   "close": 4330.0,
+   "chg": 3.84,
+   "gap": 6.71,
+   "range_pct": 10.79,
+   "atr_pct": 11.13,
+   "turnover_oku": 80.4,
+   "tov_ratio": 1.64,
+   "dev25": -5.99,
+   "r5": 39.23,
+   "shortable": "○",
+   "sector": "電気機器",
    "materials": [],
    "flags": [
-    "前日-7%↓＝投げ継続も反発もある・板で判断"
+    "前日+3%↑＝寄り高→日中垂れやすい"
    ],
-   "heat": 77.2
-  },
+   "heat": 65.9
+  }
+ ],
+ "materials_extra": [
   {
-   "code": "4222",
-   "name": "児玉化学工業",
-   "close": 600.0,
-   "chg": 3.99,
-   "gap": 9.19,
-   "range_pct": 10.57,
-   "atr_pct": 8.68,
-   "turnover_oku": 15.2,
-   "tov_ratio": 2.8,
-   "dev25": 10.87,
-   "r5": 24.22,
-   "shortable": "×",
+   "code": "4063",
+   "name": "信越化学工業",
+   "close": 6068.0,
+   "chg": 0.0,
+   "gap": 0.2,
+   "range_pct": 2.39,
+   "atr_pct": 3.02,
+   "turnover_oku": 343.4,
+   "tov_ratio": 1.05,
+   "dev25": 6.41,
+   "r5": 10.49,
+   "shortable": "○",
    "sector": "化学",
    "materials": [
     {
-     "time": "12:30",
+     "time": "10:30",
+     "kind": "自社株買い",
+     "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 55.4
+  },
+  {
+   "code": "8725",
+   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+   "close": 5434.0,
+   "chg": -0.89,
+   "gap": 0.67,
+   "range_pct": 3.7,
+   "atr_pct": 2.85,
+   "turnover_oku": 214.3,
+   "tov_ratio": 1.18,
+   "dev25": 3.56,
+   "r5": -0.53,
+   "shortable": "○",
+   "sector": "保険業",
+   "materials": [
+    {
+     "time": "15:30",
      "kind": "自社株買い",
      "title": "自己株式の取得状況に関するお知らせ"
     }
    ],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 76.8
+   "flags": [],
+   "heat": 56.8
   },
   {
-   "code": "5801",
-   "name": "古河電気工業",
-   "close": 2120.0,
-   "chg": 4.28,
-   "gap": 0.34,
-   "range_pct": 8.29,
-   "atr_pct": 9.79,
-   "turnover_oku": 1266.4,
-   "tov_ratio": 1.89,
-   "dev25": -3.94,
-   "r5": 17.32,
+   "code": "6702",
+   "name": "富士通",
+   "close": 3643.0,
+   "chg": 1.17,
+   "gap": 0.69,
+   "range_pct": 1.86,
+   "atr_pct": 2.62,
+   "turnover_oku": 200.2,
+   "tov_ratio": 0.82,
+   "dev25": 1.61,
+   "r5": 5.87,
    "shortable": "○",
-   "sector": "非鉄金属",
-   "materials": [],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 76.8
-  },
-  {
-   "code": "4888",
-   "name": "ステラファーマ",
-   "close": 480.0,
-   "chg": 12.94,
-   "gap": 0.0,
-   "range_pct": 24.94,
-   "atr_pct": 10.22,
-   "turnover_oku": 15.5,
-   "tov_ratio": 3.64,
-   "dev25": 20.4,
-   "r5": 24.03,
-   "shortable": "×",
-   "sector": "医薬品",
-   "materials": [],
-   "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）"
-   ],
-   "heat": 76.1
-  },
-  {
-   "code": "4575",
-   "name": "キャンバス",
-   "close": 646.0,
-   "chg": 12.15,
-   "gap": 0.52,
-   "range_pct": 14.58,
-   "atr_pct": 10.12,
-   "turnover_oku": 3.2,
-   "tov_ratio": 1.87,
-   "dev25": -6.96,
-   "r5": -5.14,
-   "shortable": "×",
-   "sector": "医薬品",
+   "sector": "電気機器",
    "materials": [
     {
      "time": "15:30",
-     "kind": "新株予約権",
-     "title": "第22回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ"
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
     }
    ],
-   "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）"
-   ],
-   "heat": 73.5
+   "flags": [],
+   "heat": 47.6
   },
   {
-   "code": "6479",
-   "name": "ミネベアミツミ",
-   "close": 2815.0,
-   "chg": -0.44,
-   "gap": -0.04,
-   "range_pct": 3.64,
-   "atr_pct": 4.57,
-   "turnover_oku": 281.4,
-   "tov_ratio": 2.6,
-   "dev25": -3.81,
-   "r5": 1.88,
+   "code": "9531",
+   "name": "東京瓦斯",
+   "close": 7187.0,
+   "chg": 2.26,
+   "gap": 0.0,
+   "range_pct": 3.88,
+   "atr_pct": 2.34,
+   "turnover_oku": 121.7,
+   "tov_ratio": 1.63,
+   "dev25": 8.6,
+   "r5": 7.17,
+   "shortable": "○",
+   "sector": "電気･ガス業",
+   "materials": [
+    {
+     "time": "14:00",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 57.7
+  },
+  {
+   "code": "3402",
+   "name": "東レ",
+   "close": 1478.0,
+   "chg": 0.07,
+   "gap": 0.0,
+   "range_pct": 1.96,
+   "atr_pct": 2.67,
+   "turnover_oku": 97.7,
+   "tov_ratio": 1.19,
+   "dev25": 12.86,
+   "r5": 10.38,
+   "shortable": "○",
+   "sector": "繊維製品",
+   "materials": [
+    {
+     "time": "16:00",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 49.1
+  },
+  {
+   "code": "2579",
+   "name": "コカ・コーラ　ボトラーズジャパンホールディングス",
+   "close": 4453.0,
+   "chg": 2.65,
+   "gap": -1.61,
+   "range_pct": 5.53,
+   "atr_pct": 3.15,
+   "turnover_oku": 57.7,
+   "tov_ratio": 1.24,
+   "dev25": 2.43,
+   "r5": 0.36,
+   "shortable": "○",
+   "sector": "食料品",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 54.7
+  },
+  {
+   "code": "8253",
+   "name": "クレディセゾン",
+   "close": 4670.0,
+   "chg": -1.21,
+   "gap": 0.0,
+   "range_pct": 2.77,
+   "atr_pct": 3.47,
+   "turnover_oku": 43.4,
+   "tov_ratio": 0.87,
+   "dev25": 5.53,
+   "r5": -0.15,
+   "shortable": "○",
+   "sector": "その他金融業",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 43.6
+  },
+  {
+   "code": "4021",
+   "name": "日産化学",
+   "close": 6877.0,
+   "chg": 0.41,
+   "gap": 0.31,
+   "range_pct": 1.72,
+   "atr_pct": 3.05,
+   "turnover_oku": 41.8,
+   "tov_ratio": 0.75,
+   "dev25": -2.32,
+   "r5": 6.7,
+   "shortable": "○",
+   "sector": "化学",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 38.8
+  },
+  {
+   "code": "6925",
+   "name": "ウシオ電機",
+   "close": 2924.0,
+   "chg": 1.93,
+   "gap": 1.74,
+   "range_pct": 3.94,
+   "atr_pct": 5.32,
+   "turnover_oku": 34.2,
+   "tov_ratio": 2.02,
+   "dev25": -2.53,
+   "r5": 13.11,
    "shortable": "○",
    "sector": "電気機器",
    "materials": [
@@ -267,338 +515,54 @@
     }
    ],
    "flags": [],
-   "heat": 71.0
+   "heat": 58.5
   },
   {
-   "code": "5803",
-   "name": "フジクラ",
-   "close": 2467.5,
-   "chg": 2.73,
-   "gap": 1.19,
-   "range_pct": 7.49,
-   "atr_pct": 9.41,
-   "turnover_oku": 1642.0,
-   "tov_ratio": 1.2,
-   "dev25": -18.44,
-   "r5": 2.05,
-   "shortable": "○",
-   "sector": "非鉄金属",
-   "materials": [],
-   "flags": [],
-   "heat": 70.0
-  },
-  {
-   "code": "9042",
-   "name": "阪急阪神ホールディングス",
-   "close": 4891.0,
-   "chg": 5.43,
-   "gap": -0.63,
-   "range_pct": 6.9,
-   "atr_pct": 3.45,
-   "turnover_oku": 176.4,
-   "tov_ratio": 1.97,
-   "dev25": 3.5,
-   "r5": 4.67,
-   "shortable": "○",
-   "sector": "陸運業",
-   "materials": [
-    {
-     "time": "15:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 69.8
-  },
-  {
-   "code": "4588",
-   "name": "オンコリスバイオファーマ",
-   "close": 9340.0,
-   "chg": 3.89,
-   "gap": -1.22,
-   "range_pct": 11.46,
-   "atr_pct": 7.57,
-   "turnover_oku": 201.0,
-   "tov_ratio": 1.81,
-   "dev25": 20.9,
-   "r5": 23.71,
-   "shortable": "×",
-   "sector": "医薬品",
-   "materials": [],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 69.6
-  }
- ],
- "materials_extra": [
-  {
-   "code": "8035",
-   "name": "東京エレクトロン",
-   "close": 8605.0,
-   "chg": -1.35,
-   "gap": 0.96,
-   "range_pct": 4.69,
-   "atr_pct": 7.29,
-   "turnover_oku": 1418.6,
-   "tov_ratio": 0.74,
-   "dev25": -3.82,
-   "r5": -3.81,
+   "code": "6754",
+   "name": "アンリツ",
+   "close": 2486.0,
+   "chg": -0.06,
+   "gap": 3.58,
+   "range_pct": 5.39,
+   "atr_pct": 5.78,
+   "turnover_oku": 32.0,
+   "tov_ratio": 0.76,
+   "dev25": 2.26,
+   "r5": 15.76,
    "shortable": "○",
    "sector": "電気機器",
    "materials": [
     {
      "time": "16:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
+     "kind": "新株予約権",
+     "title": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行に関するお知らせ"
     }
    ],
    "flags": [],
-   "heat": 69.2
-  },
-  {
-   "code": "8306",
-   "name": "三菱ＵＦＪフィナンシャル・グループ",
-   "close": 3274.0,
-   "chg": 0.83,
-   "gap": 0.06,
-   "range_pct": 1.76,
-   "atr_pct": 3.09,
-   "turnover_oku": 959.3,
-   "tov_ratio": 0.81,
-   "dev25": -1.31,
-   "r5": 3.74,
-   "shortable": "○",
-   "sector": "銀行業",
-   "materials": [
-    {
-     "time": "16:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 56.1
-  },
-  {
-   "code": "8411",
-   "name": "みずほフィナンシャルグループ",
-   "close": 8141.0,
-   "chg": 2.76,
-   "gap": 1.07,
-   "range_pct": 2.59,
-   "atr_pct": 3.93,
-   "turnover_oku": 644.1,
-   "tov_ratio": 0.83,
-   "dev25": 5.25,
-   "r5": 5.58,
-   "shortable": "○",
-   "sector": "銀行業",
-   "materials": [
-    {
-     "time": "16:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 57.3
-  },
-  {
-   "code": "8316",
-   "name": "三井住友フィナンシャルグループ",
-   "close": 3155.0,
-   "chg": 1.97,
-   "gap": 0.32,
-   "range_pct": 2.33,
-   "atr_pct": 3.13,
-   "turnover_oku": 547.1,
-   "tov_ratio": 0.81,
-   "dev25": 0.54,
-   "r5": 3.68,
-   "shortable": "○",
-   "sector": "銀行業",
-   "materials": [
-    {
-     "time": "17:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 54.5
-  },
-  {
-   "code": "8058",
-   "name": "三菱商事",
-   "close": 5340.0,
-   "chg": 0.91,
-   "gap": -0.25,
-   "range_pct": 1.59,
-   "atr_pct": 2.72,
-   "turnover_oku": 447.7,
-   "tov_ratio": 0.92,
-   "dev25": 4.92,
-   "r5": 8.43,
-   "shortable": "○",
-   "sector": "卸売業",
-   "materials": [
-    {
-     "time": "14:00",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 53.0
-  },
-  {
-   "code": "4063",
-   "name": "信越化学工業",
-   "close": 6068.0,
-   "chg": 1.81,
-   "gap": 0.92,
-   "range_pct": 2.37,
-   "atr_pct": 3.01,
-   "turnover_oku": 334.9,
-   "tov_ratio": 1.03,
-   "dev25": 6.63,
-   "r5": 11.16,
-   "shortable": "○",
-   "sector": "化学",
-   "materials": [
-    {
-     "time": "16:30",
-     "kind": "自社株買い",
-     "title": "自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 54.9
-  },
-  {
-   "code": "8031",
-   "name": "三井物産",
-   "close": 4808.0,
-   "chg": 1.09,
-   "gap": 0.15,
-   "range_pct": 2.1,
-   "atr_pct": 2.65,
-   "turnover_oku": 277.2,
-   "tov_ratio": 0.95,
-   "dev25": -1.22,
-   "r5": 5.51,
-   "shortable": "○",
-   "sector": "卸売業",
-   "materials": [
-    {
-     "time": "08:45",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況（途中経過）"
-    }
-   ],
-   "flags": [],
-   "heat": 51.8
-  },
-  {
-   "code": "8001",
-   "name": "伊藤忠商事",
-   "close": 2359.0,
-   "chg": 1.62,
-   "gap": 0.24,
-   "range_pct": 2.28,
-   "atr_pct": 2.27,
-   "turnover_oku": 262.0,
-   "tov_ratio": 0.77,
-   "dev25": 1.49,
-   "r5": 6.43,
-   "shortable": "○",
-   "sector": "卸売業",
-   "materials": [
-    {
-     "time": "08:50",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 48.5
-  },
-  {
-   "code": "6361",
-   "name": "荏原製作所",
-   "close": 3579.0,
-   "chg": 5.05,
-   "gap": 2.05,
-   "range_pct": 5.31,
-   "atr_pct": 5.77,
-   "turnover_oku": 179.7,
-   "tov_ratio": 1.25,
-   "dev25": 1.96,
-   "r5": 2.4,
-   "shortable": "○",
-   "sector": "機械",
-   "materials": [
-    {
-     "time": "15:30",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 64.3
-  },
-  {
-   "code": "8002",
-   "name": "丸紅",
-   "close": 4856.0,
-   "chg": 1.89,
-   "gap": 0.5,
-   "range_pct": 2.45,
-   "atr_pct": 3.07,
-   "turnover_oku": 166.3,
-   "tov_ratio": 0.76,
-   "dev25": -0.5,
-   "r5": 8.61,
-   "shortable": "○",
-   "sector": "卸売業",
-   "materials": [
-    {
-     "time": "08:45",
-     "kind": "自社株買い",
-     "title": "自己株式の取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 47.6
+   "heat": 48.9
   }
  ],
  "board_codes": [
   "281A",
-  "4422",
-  "278A",
-  "4062",
-  "285A",
-  "3858",
-  "6072",
-  "4222",
   "5801",
-  "4888",
-  "4575",
-  "6479",
+  "265A",
+  "4062",
   "5803",
-  "9042",
-  "4588",
-  "8035",
-  "6976",
-  "338A",
+  "4222",
+  "6072",
+  "285A",
+  "278A",
   "9984",
-  "3042"
+  "6976",
+  "6227",
+  "3436",
+  "6981",
+  "6834",
+  "6525",
+  "6507",
+  "5706",
+  "8035",
+  "5016"
  ],
  "note": "方向は付けない。前夜データで『翌日日中に上がる銘柄』は選べない（26年BT+AI OOSで確定）。ここは人と注文が集まる土俵の一覧。勝負は板と歩み値・9〜10時・最小単元・全記録。",
  "rules": [
