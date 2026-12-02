@@ -4072,5 +4072,67 @@
       "price": 1467.5
     }
   },
-  "2026-12-01": {}
+  "2026-12-01": {},
+  "2026-12-02": {
+    "main:BUY:9433.T": {
+      "decision": "HOLD",
+      "rsi": 42.66,
+      "price": 2779.5
+    },
+    "main:BUY:9065.T": {
+      "decision": "HOLD",
+      "rsi": 42.04,
+      "price": 1598.5
+    },
+    "main:SELL:9531.T": {
+      "decision": "HOLD",
+      "rsi": 70.06,
+      "price": 7157.0
+    },
+    "kiwami:BUY:9433.T": {
+      "decision": "HOLD",
+      "rsi": 42.66,
+      "price": 2779.5
+    },
+    "kiwami:BUY:8584.T": {
+      "decision": "HOLD",
+      "rsi": 38.52,
+      "price": 3295.0
+    },
+    "kiwami:BUY:9065.T": {
+      "decision": "HOLD",
+      "rsi": 41.95,
+      "price": 1598.0
+    },
+    "kiwami_mid:BUY:9433.T": {
+      "decision": "HOLD",
+      "rsi": 42.66,
+      "price": 2779.5
+    },
+    "kiwami_mid:BUY:8584.T": {
+      "decision": "HOLD",
+      "rsi": 38.52,
+      "price": 3295.0
+    },
+    "kiwami_mid:BUY:9065.T": {
+      "decision": "HOLD",
+      "rsi": 41.95,
+      "price": 1598.0
+    },
+    "kiwami_small:BUY:9433.T": {
+      "decision": "HOLD",
+      "rsi": 42.66,
+      "price": 2779.5
+    },
+    "kiwami_small:BUY:9065.T": {
+      "decision": "HOLD",
+      "rsi": 41.95,
+      "price": 1598.0
+    },
+    "kiwami:SELL:9531.T": {
+      "decision": "HOLD",
+      "rsi": 70.06,
+      "price": 7157.0
+    }
+  }
 }
