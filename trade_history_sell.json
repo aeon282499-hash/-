@@ -319,6 +319,16 @@
       "close": 2305.5,
       "pnl": -1.83,
       "win": false
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "9531.T",
+      "name": "東京瓦斯",
+      "direction": "SELL",
+      "open": 7028.0,
+      "close": 7187.0,
+      "pnl": -2.26,
+      "win": false
     }
   ]
 }
