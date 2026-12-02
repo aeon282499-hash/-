@@ -1572,5 +1572,78 @@
   ],
   "made": "2026-12-02T16:07:26+09:00",
   "sent": false
+ },
+ "2026-12-03": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "265A",
+    "name": "Ｈｍｃｏｍｍ",
+    "close": 866.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 3.7,
+     "day": "12/3",
+     "stale": false,
+     "fee_pct": 0.43,
+     "day_ok": true,
+     "max_sh": 80000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "278A",
+    "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ",
+    "close": 6780.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 9.0,
+     "day": "12/3",
+     "stale": false,
+     "fee_pct": 0.13,
+     "day_ok": true,
+     "max_sh": 15000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3905",
+    "name": "データセクション",
+    "close": 1063.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-02T18:45:01+09:00",
+  "sent": false
  }
 }
