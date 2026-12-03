@@ -2229,6 +2229,26 @@
       "close": 1598.5,
       "pnl": 0.6,
       "win": true
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "9468.T",
+      "name": "ＫＡＤＯＫＡＷＡ",
+      "direction": "BUY",
+      "open": 3450.0,
+      "close": 3453.0,
+      "pnl": 0.09,
+      "win": true
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "4967.T",
+      "name": "小林製薬",
+      "direction": "BUY",
+      "open": 6074.0,
+      "close": 6144.0,
+      "pnl": 1.15,
+      "win": true
     }
   ]
 }
