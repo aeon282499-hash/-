@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "signals": [
     {
-      "ticker": "9468.T",
-      "name": "ＫＡＤＯＫＡＷＡ",
+      "ticker": "8227.T",
+      "name": "しまむら",
       "direction": "BUY",
-      "prev_close": 3433.0,
-      "limit_price": 3465
+      "prev_close": 3388.0,
+      "limit_price": 3420
     },
     {
-      "ticker": "4967.T",
-      "name": "小林製薬",
+      "ticker": "3349.T",
+      "name": "コスモス薬品",
       "direction": "BUY",
-      "prev_close": 6070.0,
-      "limit_price": 6130
+      "prev_close": 5823.0,
+      "limit_price": 5880
     }
   ]
 }
