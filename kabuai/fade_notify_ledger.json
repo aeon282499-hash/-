@@ -5372,6 +5372,212 @@
    },
    "tob_out": [],
    "own_sent": true
+  },
+  "2026-12-04": {
+   "asof": "2026-12-03",
+   "trade_day": "2026-12-04",
+   "made": "2026-12-03 18:09",
+   "n_cand": 35,
+   "rule_a": null,
+   "rule_a_why": "1位 6787 は前日比+10.71%（+17%未満）",
+   "rows": [
+    {
+     "code": "6787",
+     "code5": "67870",
+     "name": "メイコー",
+     "mkt": "プライム",
+     "close": 12400.0,
+     "ret1": 0.1071428571428572,
+     "va": 28855122000.0,
+     "rank_all": 1,
+     "score": 3.31,
+     "ul1": 15400.0,
+     "strong": false,
+     "vol20": 0.0902,
+     "dev25": 0.4351,
+     "rng": 0.1277,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3858",
+     "code5": "38580",
+     "name": "ユビキタスＡＩ",
+     "mkt": "スタンダード",
+     "close": 439.0,
+     "ret1": 0.2228412256267409,
+     "va": 923099200.0,
+     "rank_all": 2,
+     "score": 3.31,
+     "ul1": 519.0,
+     "strong": true,
+     "vol20": 0.0901,
+     "dev25": 0.0535,
+     "rng": 0.2479,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4004",
+     "code5": "40040",
+     "name": "レゾナック・ホールディン",
+     "mkt": "プライム",
+     "close": 15620.0,
+     "ret1": 0.10780141843971625,
+     "va": 74295458500.0,
+     "rank_all": 3,
+     "score": 3.14,
+     "ul1": 19620.0,
+     "strong": false,
+     "vol20": 0.0806,
+     "dev25": 0.2281,
+     "rng": 0.133,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4395",
+     "code5": "43950",
+     "name": "アクリート",
+     "mkt": "グロース",
+     "close": 708.0,
+     "ret1": 0.16447368421052633,
+     "va": 725235600.0,
+     "rank_all": 4,
+     "score": 3.11,
+     "ul1": 858.0,
+     "strong": false,
+     "vol20": 0.0807,
+     "dev25": 0.0731,
+     "rng": 0.1645,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4588",
+     "code5": "45880",
+     "name": "オンコリスバイオファーマ",
+     "mkt": "グロース",
+     "close": 10750.0,
+     "ret1": 0.12212943632567841,
+     "va": 28626281000.0,
+     "rank_all": 5,
+     "score": 3.03,
+     "ul1": 13750.0,
+     "strong": false,
+     "vol20": 0.0602,
+     "dev25": 0.3425,
+     "rng": 0.1503,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [],
+    "n_loan17": 0
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close": 439.0,
+      "ret1": 0.2228412256267409,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "4395",
+      "name": "アクリート",
+      "close": 708.0,
+      "ret1": 0.16447368421052633,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "4498",
+      "name": "サイバートラスト",
+      "close": 1790.0,
+      "ret1": 0.15335051546391743,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": true,
+      "earn": false
+     }
+    ],
+    "n_cand": 34
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "4564": "第三者割当による第38回新株予約権(行使価額修正条項付)の月間行使状況に関するお",
+    "559A": "売出価格等の決定に関するお知らせ",
+    "249A": "募集株式の払込金額及びブックビルディングの仮条件決定のお知らせ",
+    "4598": "第三者割当により発行された第12回新株予約権(行使価額修正条項付)の大量行使に関",
+    "281A": "第三者割当によるインフォメティス株式会社第10回新株予約権(行使価額修正条項付)",
+    "4704": "当社子会社取締役及び従業員に対する ストックオプション(新株予約権)の付与に関す",
+    "3664": "(開示事項の訂正)「第三者割当により発行された第39回新株予約権(行使価額修正条",
+    "6558": "(開示事項の経過)希望退職者募集の結果に関するお知らせ",
+    "9425": "第5回及び第6回新株予約権の取得及び消却並びに第1回及び第2回新株予約権付社債の",
+    "6754": "2031年満期ユーロ円建転換社債型新株予約権付社債の発行条件等の決定に関するお知",
+    "259A": "新株予約権(無償ストック・オプション)の発行に関するお知らせ",
+    "6925": "売出価格等の決定に関するお知らせ",
+    "2667": "第17回新株予約権(行使価額修正条項付)の大量行使に関するお知らせ",
+    "4918": "第三者割当による第6回新株予約権(行使価額修正条項付)の大量行使に関するお知らせ",
+    "4582": "第三者割当により発行された第70回新株予約権(行使価額修正条項付)の大量行使に関",
+    "9519": "株式の売出しに関するお知らせ"
+   },
+   "tob_out": [
+    {
+     "code": "3628",
+     "name": "データホライゾン",
+     "ret1": 0.42105263157894735
+    }
+   ],
+   "own_sent": true
   }
  },
  "scores": {
@@ -9151,6 +9357,145 @@
       "high": 1063.0,
       "yen": -7200,
       "sclose": true
+     }
+    ],
+    "sent": true
+   }
+  },
+  "2026-12-03": {
+   "trade_day": "2026-12-03",
+   "asof": "2026-12-02",
+   "made": "2026-12-03 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "265A",
+     "name": "Ｈｍｃｏｍｍ",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 927.0,
+       "shares": 300,
+       "sell": null
+      },
+      {
+       "lim": 970.0,
+       "shares": 100,
+       "sell": null
+      }
+     ],
+     "open": 765.0,
+     "close": 716.0,
+     "high": 807.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "278A",
+     "name": "Ｔｅｒｒａ　Ｄｒｏｎｅ",
+     "rank_all": 2,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 6600.0,
+     "close": 6680.0,
+     "high": 6910.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "2342",
+     "name": "トランスジェニックグルー",
+     "rank_all": 3,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 218.0,
+     "close": 196.0,
+     "high": 218.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3905",
+     "name": "データセクション",
+     "rank_all": 4,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 1045.0,
+     "close": 999.0,
+     "high": 1157.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "446A",
+     "name": "ノースサンド",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 2626.0,
+     "close": 2831.0,
+     "high": 2853.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-03",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "265A",
+      "name": "Ｈｍｃｏｍｍ",
+      "close_prev": 866.0,
+      "legs": [
+       {
+        "lim": 927.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 996.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 765.0,
+      "close": 716.0,
+      "high": 807.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3905",
+      "name": "データセクション",
+      "close_prev": 1063.0,
+      "legs": [
+       {
+        "lim": 1191.0,
+        "shares": 200,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 1045.0,
+      "close": 999.0,
+      "high": 1157.0,
+      "yen": 0,
+      "sclose": false
      }
     ],
     "sent": true

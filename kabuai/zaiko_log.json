@@ -1645,5 +1645,78 @@
   ],
   "made": "2026-12-02T18:45:22+09:00",
   "sent": false
+ },
+ "2026-12-04": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 439.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/4",
+     "stale": false,
+     "fee_pct": 0.39,
+     "day_ok": true,
+     "max_sh": 110000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4395",
+    "name": "アクリート",
+    "close": 708.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/4",
+     "stale": false,
+     "fee_pct": 0.24,
+     "day_ok": true,
+     "max_sh": 80000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4498",
+    "name": "サイバートラスト",
+    "close": 1790.0,
+    "seido": "○",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-03T18:45:03+09:00",
+  "sent": false
  }
 }
