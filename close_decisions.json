@@ -4153,43 +4153,43 @@
     },
     "kiwami:BUY:9433.T": {
       "decision": "HOLD",
-      "rsi": 46.86,
-      "price": 2816.0
+      "rsi": 45.72,
+      "price": 2804.5
     },
     "kiwami:BUY:8584.T": {
       "decision": "HOLD",
-      "rsi": 40.73,
-      "price": 3315.0
+      "rsi": 39.82,
+      "price": 3305.0
     },
     "kiwami:BUY:9065.T": {
       "decision": "HOLD",
-      "rsi": 41.91,
-      "price": 1597.5
+      "rsi": 42.06,
+      "price": 1594.5
     },
     "kiwami_mid:BUY:9433.T": {
       "decision": "HOLD",
-      "rsi": 46.86,
-      "price": 2816.0
+      "rsi": 45.72,
+      "price": 2804.5
     },
     "kiwami_mid:BUY:8584.T": {
       "decision": "HOLD",
-      "rsi": 40.73,
-      "price": 3315.0
+      "rsi": 39.82,
+      "price": 3305.0
     },
     "kiwami_mid:BUY:9065.T": {
       "decision": "HOLD",
-      "rsi": 41.91,
-      "price": 1597.5
+      "rsi": 42.06,
+      "price": 1594.5
     },
     "kiwami_small:BUY:9433.T": {
       "decision": "HOLD",
-      "rsi": 46.86,
-      "price": 2816.0
+      "rsi": 45.72,
+      "price": 2804.5
     },
     "kiwami_small:BUY:9065.T": {
       "decision": "HOLD",
-      "rsi": 41.91,
-      "price": 1597.5
+      "rsi": 42.06,
+      "price": 1594.5
     }
   }
 }
