@@ -2249,6 +2249,26 @@
       "close": 6144.0,
       "pnl": 1.15,
       "win": true
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "8227.T",
+      "name": "しまむら",
+      "direction": "BUY",
+      "open": 3375.0,
+      "close": 3394.0,
+      "pnl": 0.56,
+      "win": true
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "3349.T",
+      "name": "コスモス薬品",
+      "direction": "BUY",
+      "open": 5820.0,
+      "close": 5915.0,
+      "pnl": 1.63,
+      "win": true
     }
   ]
 }
