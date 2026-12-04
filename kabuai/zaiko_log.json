@@ -1718,5 +1718,126 @@
   ],
   "made": "2026-12-04T00:02:38+09:00",
   "sent": false
+ },
+ "2026-12-07": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4260",
+    "name": "ハイブリッドテクノロジー",
+    "close": 213.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "☆",
+     "fee": 1.7,
+     "day": "12/7",
+     "stale": false,
+     "fee_pct": 0.8,
+     "day_ok": true,
+     "max_sh": 200000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4498",
+    "name": "サイバートラスト",
+    "close": 2190.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3747",
+    "name": "インタートレード",
+    "close": 449.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/7",
+     "stale": false,
+     "fee_pct": 0.38,
+     "day_ok": true,
+     "max_sh": 160000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "4598",
+    "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+    "close": 103.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/7",
+     "stale": false,
+     "fee_pct": 0.97,
+     "day_ok": true,
+     "max_sh": 840000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "4395",
+    "name": "アクリート",
+    "close": 858.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.9,
+     "day": "12/7",
+     "stale": false,
+     "fee_pct": 0.22,
+     "day_ok": true,
+     "max_sh": 80000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-04T18:45:05+09:00",
+  "sent": false
  }
 }
