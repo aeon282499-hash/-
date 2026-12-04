@@ -1757,7 +1757,7 @@
      "day_ok": false
     },
     "kabucom": {
-     "daytrade": true,
+     "daytrade": false,
      "choki": false
     },
     "sbi": null,
@@ -1837,7 +1837,7 @@
     "kabucom_bid": null
    }
   ],
-  "made": "2026-12-04T18:45:05+09:00",
+  "made": "2026-12-05T02:52:45+09:00",
   "sent": false
  }
 }
