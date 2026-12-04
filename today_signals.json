@@ -1,19 +1,12 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "signals": [
     {
-      "ticker": "8227.T",
-      "name": "しまむら",
+      "ticker": "4967.T",
+      "name": "小林製薬",
       "direction": "BUY",
-      "prev_close": 3388.0,
-      "limit_price": 3420
-    },
-    {
-      "ticker": "3349.T",
-      "name": "コスモス薬品",
-      "direction": "BUY",
-      "prev_close": 5823.0,
-      "limit_price": 5880
+      "prev_close": 6234.0,
+      "limit_price": 6290
     }
   ]
 }

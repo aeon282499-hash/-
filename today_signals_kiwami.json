@@ -1,31 +1,18 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "signals": [
     {
-      "ticker": "8227.T",
-      "name": "しまむら",
+      "ticker": "4967.T",
+      "name": "小林製薬",
       "direction": "BUY",
-      "prev_close": 3388.0,
-      "limit_price": 3420,
-      "days_cover": 0.10104952016556688,
-      "rsi": 44.64,
-      "deviation": -2.33,
-      "vol_ratio": 1.02,
-      "range_ratio": 1.58,
-      "turnover": 2577417600.0
-    },
-    {
-      "ticker": "3349.T",
-      "name": "コスモス薬品",
-      "direction": "BUY",
-      "prev_close": 5823.0,
-      "limit_price": 5880,
-      "days_cover": 0.39679137539597636,
-      "rsi": 36.31,
-      "deviation": -5.91,
-      "vol_ratio": 1.37,
-      "range_ratio": 1.53,
-      "turnover": 3672757500.0
+      "prev_close": 6234.0,
+      "limit_price": 6290,
+      "days_cover": 0.35032311374211406,
+      "rsi": 31.0,
+      "deviation": -9.06,
+      "vol_ratio": 2.19,
+      "range_ratio": 2.38,
+      "turnover": 3356467200.0
     }
   ]
 }
