@@ -640,14 +640,16 @@ def build_neba(data: dict, name_map: dict, data_date: str, seg_map: dict | None 
             "items": items, "limits": [[b, w] for b, w in PRICE_LIMITS[:15]]}
 
 
-DBDT_P = dict(n=5, tol=0.03, dmin=0.10, minsep=10, maxlook=60, pre=20)   # _bt_dbdt_daily_1205.py の★アプリ設定（結果を見る前に固定）
+DBDT_P = dict(n=5, tol=0.03, dmin=0.10, minsep=10, maxlook=60, pre=20)   # _bt_dbdt_daily_1205.py の★アプリ設定（結果を見る前に固定）。終値ベース版 _bt_dbdt_close_1205.py も同じ設定
+DBDT_BASIS = "close"     # v8.17（2026-12-05 夜 本人「もっと終値ベースで」）: 底・天井・ネックを全部 終値で見る（ヒゲを見ない）。"hl" で v8.16 の高値・安値版
 DBDT_FORM_MAX = 0.05     # 形成中はネックまで5%以内だけ（5%以内で1日 片側6〜45本）
 
 
 def _dbdt_find(o, h, l, c, t: int, side: int, form: bool, n=5, tol=0.03, dmin=0.10, minsep=10, maxlook=60, pre=20):
     """日足のダブルボトム(side=1)／ダブルトップ(side=-1)。my-first-project/_bt_dbdt_daily_1205.py の scan と同じ判定を t の1日だけ（未来を見ない）。
     form=False: t の終値が初めてネックを越えた（DB）／割った（DT）＝合図の日。
-    form=True : t の時点で底（天井）が2つそろい、まだネックを越えていない形（＝明日の終値がネックを越えたら合図。2つ目は2日以上前）。"""
+    form=True : t の時点で底（天井）が2つそろい、まだネックを越えていない形（＝明日の終値がネックを越えたら合図。2つ目は2日以上前）。
+    h と l に終値を渡すと終値ベース（v8.17: 底＝終値の谷・ネック＝2つの底の間の一番高い終値・合図＝終値が初めてネックを上回った日＝終値でW完成）。"""
     N = len(c)
     if t < n + 2 or t >= N:
         return None
@@ -711,7 +713,9 @@ def _dbdt_find(o, h, l, c, t: int, side: int, form: bool, n=5, tol=0.03, dmin=0.
 def build_dbdt(data: dict, name_map: dict, data_date: str, seg_map: dict | None = None) -> dict:
     """📐 ダブルボトム／ダブルトップ（日足・v8.16・2026-12-05 本人「日足のダブルボトムとダブルトップひろってほしい」）。
     調整済み日足（data）で、今日ネックを越えた（割った）株と、底（天井）が2つそろってネックの手前にいる株（形成中）。
-    判定は _dbdt_find（10年の検証 _bt_dbdt_daily_1205.py と同じ式・同じ設定 DBDT_P）。代金は生の売買代金（RAW_SH）。"""
+    判定は _dbdt_find（10年の検証 _bt_dbdt_daily_1205.py と同じ式・同じ設定 DBDT_P）。代金は生の売買代金（RAW_SH）。
+    v8.17（同日夜 本人「もっと終値ベースで仕様を変更して ダブルボトムっぽい日足で終わった日」）: DBDT_BASIS="close" で
+    底・天井・ネックを全部 終値で見る＝今日の終値でW（M）が完成した株。10年の検証は _bt_dbdt_close_1205.py（同じ式に終値を渡す）。"""
     seg_map = seg_map or {}
     d = pd.Timestamp(data_date)
     items: list[dict] = []
@@ -731,7 +735,7 @@ def build_dbdt(data: dict, name_map: dict, data_date: str, seg_map: dict | None 
             c4 = tk.split(".")[0]
             for side in (1, -1):
                 for form in (False, True):
-                    r = _dbdt_find(o, h, l, c, T, side, form, **DBDT_P)
+                    r = _dbdt_find(o, c, c, c, T, side, form, **DBDT_P) if DBDT_BASIS == "close" else _dbdt_find(o, h, l, c, T, side, form, **DBDT_P)
                     if not r:
                         continue
                     if form:
@@ -760,7 +764,7 @@ def build_dbdt(data: dict, name_map: dict, data_date: str, seg_map: dict | None 
     key = {("db", "break"): 0, ("db", "form"): 1, ("dt", "break"): 2, ("dt", "form"): 3}
     items.sort(key=lambda it: (key[(it["side"], it["state"])], abs(it["neck"] / it["close"] - 1) if it["state"] == "form" else -(it["va_oku"] or 0)))   # 形成中は画面の「ネックまで」と同じ物差しで近い順
     cnt = lambda s, st, liq=False: sum(1 for it in items if it["side"] == s and it["state"] == st and (not liq or (it["va_oku"] or 0) >= 1))
-    return {"date": data_date, "n_scan": n_scan, "n": len(items), "form_max": DBDT_FORM_MAX * 100, "n_form_all": n_form_all,
+    return {"date": data_date, "basis": DBDT_BASIS, "n_scan": n_scan, "n": len(items), "form_max": DBDT_FORM_MAX * 100, "n_form_all": n_form_all,
             "n_db_break": cnt("db", "break"), "n_db_form": cnt("db", "form"), "n_dt_break": cnt("dt", "break"), "n_dt_form": cnt("dt", "form"),
             "n_liq": {k: cnt(*k.split("_"), True) for k in ("db_break", "db_form", "dt_break", "dt_form")},
             "p": DBDT_P, "items": items}
