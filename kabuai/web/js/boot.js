@@ -14,6 +14,7 @@ route("#/explore/", "shodo", h => viewExploreList(decodeURIComponent(h.split("/"
 route("#/explore", "shodo", viewExplore);   // v8: 🚩初動（探検）は独立タブ
 // v8.11（2026-12-05 本人「おすすめで」）: #/calc（🧮電卓）を削除。古いブックマークは既定のランキングへ落ちる
 // v8.10（2026-12-05 本人「US連動は削除」）: #/uslink（🇺🇸連動・v8.8〜8.9.4）を削除。古いブックマークは既定のランキングへ落ちる
+route("#/sh", "sh", viewStopHigh);   // v8.13: 🚀ストップ高（本人「新しいタブで今日のストップ高」2026-12-05）
 route("#/coach", "coach", viewCoach);   // v8.3: 🧠AI調教（人格プロンプト・銘柄の解剖・言い訳チェッカー・任意でClaude直接）
 route("#/about", "arena", viewAbout);
 route("#/arena", "arena", viewArena);

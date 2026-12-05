@@ -113,6 +113,7 @@ def _is_common_stock(code) -> bool:
 
 
 SCALE_OF: dict = {}   # code4 → TOPIX規模区分(ScaleCategory)。🎯上髭の呼値(TOPIX500は細かい刻み)用・master読込時に埋める（2026-10-13）
+RAW_SH: dict = {}     # code4 → 生値の日足(O/H/L/C/UL/Vo/Va)。🚀ストップ高（v8.13）用。CI の J-Quants 直取得の時だけ埋まる（UL＝その日の高値が上限に届いた印）
 
 
 def _segment_map_from_master(master: dict) -> dict:
@@ -225,6 +226,14 @@ def load_jquants_api() -> tuple[dict, dict, str]:
         sub = sub.apply(pd.to_numeric, errors="coerce").dropna(subset=["Close"])
         if not sub.empty:
             data[ticker] = sub
+            # 🚀S高（v8.13）: 調整前の生値と UL を残す（上限値＝その日の高値。終値が同じなら引けS高）
+            if {"O", "H", "L", "C", "UL"}.issubset(grp.columns):
+                try:
+                    cols = ["Date", "O", "H", "L", "C", "UL"] + [k for k in ("Vo", "Va") if k in grp.columns]
+                    rw = grp[cols].set_index("Date").sort_index()
+                    RAW_SH[c4] = rw.apply(pd.to_numeric, errors="coerce")
+                except Exception:
+                    pass
     data_date = max(df.index.max() for df in data.values()).strftime("%Y-%m-%d")
     print(f"[jquants_api] {len(data)} 銘柄・最新日 {data_date}"
           f"（非株式 {n_drop_nonequity} 件を除外）")
@@ -465,6 +474,85 @@ def _pct_rank(vals: list[float]) -> list[float]:
     """0〜1 の百分位順位（平均法・小さいほど0側）。"""
     s = pd.Series(vals, dtype=float)
     return (s.rank(method="average", pct=True)).tolist()
+
+
+def build_stophigh(data: dict, name_map: dict, data_date: str, seg_map: dict | None = None, sec_of: dict | None = None) -> dict:
+    """🚀 今日のストップ高（v8.13・2026-12-05 本人「新しいタブで今日のストップ高」）。
+    J-Quants の UL（その日の高値が値幅の上限＝ストップ高に届いた印）で決める。推定の上限値は使わない
+    （explorer の近似は 網屋 7,700円＝上限7,710円の10円手前を S高 と数えていた）。
+    区分: 終値＝高値 → 引け（始値・安値も同じなら 一日中＝寄らずの比例配分を含む）／終値＜高値 → 一時。
+    株式だけ（master のプライム/スタンダード/グロース。ETF・REIT は入らない）。開示は ir_builder が取った直近の TDnet から。"""
+    if not RAW_SH:
+        return {"error": "ストップ高の印(UL)が無いデータ源（CI の J-Quants 直取得の時だけ作る）"}
+    seg_map = seg_map or {}
+    sec_of = sec_of or {}
+    d = pd.Timestamp(data_date)
+    eps = 1e-6
+    items: list[dict] = []
+    hist: dict = {}
+    for c4, rw in RAW_SH.items():
+        try:
+            rw = rw[rw.index <= d]
+            if rw.empty:
+                continue
+            tail = rw.tail(10)
+            for ts, x in tail.iterrows():
+                if x.get("UL") == 1:
+                    h = hist.setdefault(ts.strftime("%Y-%m-%d"), [0, 0])
+                    h[0] += 1
+                    h[1] += int(x["C"] >= x["H"] - eps)
+            if rw.index[-1] != d or rw["UL"].iloc[-1] != 1:
+                continue
+            o, hi, lo, c = (float(rw[k].iloc[-1]) for k in ("O", "H", "L", "C"))
+            if not all(v == v and v > 0 for v in (o, hi, lo, c)):
+                continue
+            kind = "touch"
+            if c >= hi - eps:
+                kind = "allday" if (o >= hi - eps and lo >= hi - eps) else "close"
+            prev = float(rw["C"].iloc[-2]) if len(rw) >= 2 else float("nan")
+            r1 = None
+            df = data.get(c4 + ".T")
+            if df is not None and len(df) >= 2 and df.index[-1] == d and float(df["Close"].iloc[-2]) > 0:
+                r1 = round((float(df["Close"].iloc[-1]) / float(df["Close"].iloc[-2]) - 1) * 100, 2)
+            elif prev == prev and prev > 0:
+                r1 = round((c / prev - 1) * 100, 2)
+            streak, i = 0, len(rw) - 1
+            while i >= 0 and rw["UL"].iloc[i] == 1 and rw["C"].iloc[i] >= rw["H"].iloc[i] - eps:
+                streak += 1
+                i -= 1
+            n20 = int((rw["UL"].tail(20) == 1).sum())
+            va = float(rw["Va"].iloc[-1]) if "Va" in rw else float("nan")
+            volx = None
+            if "Vo" in rw and len(rw) >= 6:
+                base = float(rw["Vo"].iloc[-21:-1].mean())
+                if base > 0:
+                    volx = round(float(rw["Vo"].iloc[-1]) / base, 1)
+            items.append({"code": c4, "name": str(name_map.get(c4, c4)), "mkt": seg_map.get(c4, ""), "sector": sec_of.get(c4, "") or "",
+                          "kind": kind, "close": round(c, 1), "high": round(hi, 1), "open": round(o, 1),
+                          "prev": round(prev, 1) if prev == prev else None, "r1": r1,
+                          "va_oku": round(va / 1e8, 1) if va == va else None, "volx": volx, "streak": streak, "n20": n20,
+                          "first": prev != prev})
+        except Exception:
+            continue
+    # 直近の開示（ir_builder が取った TDnet・15営業日ぶん）を銘柄ごとに新しい順で4件まで
+    by_code: dict = {}
+    try:
+        import ir_builder
+        for r in (getattr(ir_builder, "LAST_ROWS_ALL", None) or []):
+            if r.get("date") and r["date"] <= data_date:
+                by_code.setdefault(str(r.get("code")), []).append(r)
+    except Exception:
+        pass
+    for it in items:
+        lst = sorted(by_code.get(it["code"], []), key=lambda r: (r["date"], r.get("time") or ""), reverse=True)[:4]
+        it["ir"] = [{"date": r["date"], "time": r.get("time") or "", "title": str(r.get("title") or "")[:100], "pdf": r.get("pdf") or ""} for r in lst]
+    order = {"allday": 0, "close": 0, "touch": 1}
+    items.sort(key=lambda x: (order[x["kind"]], -(x["r1"] if x["r1"] is not None else -999)))
+    days = sorted(hist.keys())[-10:]
+    return {"date": data_date, "n": len(items), "n_close": sum(1 for x in items if x["kind"] in ("close", "allday")),
+            "n_allday": sum(1 for x in items if x["kind"] == "allday"), "n_touch": sum(1 for x in items if x["kind"] == "touch"),
+            "ir_days": len({r["date"] for v in by_code.values() for r in v}),
+            "items": items, "history": [{"date": k, "n": hist[k][0], "n_close": hist[k][1]} for k in reversed(days)]}
 
 
 def build_winnable(rows: list[dict], data_date: str) -> dict:
@@ -1255,6 +1343,18 @@ def build() -> dict:
         print(f"[build] 📰IRはスキップ（非致命）: {_e}")
         ir = {"error": str(_e)}
 
+    # ── 🚀 今日のストップ高（v8.13・2026-12-05 本人「新しいタブで今日のストップ高」）。IR の後（直近の開示を使う）。非致命。
+    stophigh = None
+    try:
+        stophigh = build_stophigh(data, name_map, data_date, seg_map, SEC_OF)
+        if stophigh.get("error"):
+            print(f"[build] 🚀S高: 作れず（{stophigh['error']}）")
+        else:
+            print(f"[build] 🚀S高: {stophigh['n']}本（引け{stophigh['n_close']}・うち一日中{stophigh['n_allday']}・一時{stophigh['n_touch']}）")
+    except Exception as _e:
+        print(f"[build] 🚀S高はスキップ（非致命）: {_e}")
+        stophigh = {"error": str(_e)}
+
     # ── 🧪 C/Dに材料が出た（2026-10-17 本人「新規にDやCの銘柄にセクターやIRがでたとか」）。precursor_builder.py。非致命。
     precursor = None
     try:
@@ -1305,6 +1405,7 @@ def build() -> dict:
         "uwick": uwick,          # 🎯上髭逆指値の明日の銘柄（2026-10-13・v7の核）
         "flow": flow, "linkbook": linkbook,            # 💴資金セクター→🔗連動株→🌙PTS（2026-10-14）
         "ir": ir,                # 📰 IRの好材料・悪材料（2026-10-17・v7.5の核）
+        "stophigh": stophigh,    # 🚀 今日のストップ高（2026-12-05・v8.13）
         "precursor": precursor,  # 🧪 C/Dに材料が出た（2026-10-17・v7.7）
     }
     print(f"[build] scored {len(rows)} / {len(data)} 銘柄 "

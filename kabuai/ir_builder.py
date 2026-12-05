@@ -43,6 +43,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 JUDGED_PATH = HERE / "ir_judged.json"      # ir_judge.py が書く（PC から gh api でコミット／Actions 内でも生成）
 
 WINDOW_DAYS = int(os.environ.get("KABUAI_IR_WINDOW", "3"))     # 画面に出す営業日数（当日＋既出2日）
+LAST_ROWS_ALL: list = []   # 🚀S高（v8.13）が銘柄ごとの直近の開示を引くために、build_ir が取った全件を残す
 STATS_DAYS = int(os.environ.get("KABUAI_IR_STATS", "15"))      # 答え合わせの営業日数（TDnet は約1ヶ月分しか残らない）
 DEADLINE_SEC = float(os.environ.get("KABUAI_IR_DEADLINE", "240"))
 SESSION_END = "15:30"                                           # これより前の開示＝場中（既出）。15:30ちょうどは引け後
@@ -460,6 +461,8 @@ def build_ir(data: dict, name_map: dict, data_date: str, sec_of: dict | None = N
                 "final": (llm if llm and llm.get("label") in ("好材料", "悪材料", "中立") else {"label": label, "score": score, "reason": reason, "model": "rule"}),
                 "react": react, "close": close, "tov20_oku": tov,
             })
+    global LAST_ROWS_ALL
+    LAST_ROWS_ALL = rows_all
     # 任意: この場で Claude 判定を走らせる（キーがある時だけ・ir_judge.judge_rows が結果ファイルを更新）
     llm_meta = {"available": False, "judged": 0, "model": None, "note": ""}
     want_inline = (os.environ.get("KABUAI_IR_LLM", "1") == "1") if judge_inline is None else judge_inline

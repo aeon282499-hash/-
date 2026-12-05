@@ -34,7 +34,8 @@ const sandbox = { document: documentShim, window: windowShim, location: location
   console, navigator: {}, history: { back() {} }, Date,
   fetch: async (u, opt) => {
     const s = String(u);
-    if (s.includes("api.anthropic.com")) { sandbox._api = { url: s, opt }; const m = sandbox._apiMode || "ok";
+    if (s.includes("api.anthropic.com")) { sandbox._api = { url: s, opt }; (sandbox._apiCalls = sandbox._apiCalls || []).push({ url: s, opt }); const m = sandbox._apiMode || "ok";
+      if (Array.isArray(sandbox._apiSeq) && sandbox._apiSeq.length) { const r = sandbox._apiSeq.shift(); return { ok: true, status: 200, json: async () => JSON.parse(JSON.stringify(r)) }; }
       if (m === "401") return { ok: false, status: 401, json: async () => ({ error: { type: "authentication_error", message: "invalid x-api-key" } }) };
       if (m === "refusal") return { ok: true, status: 200, json: async () => ({ stop_reason: "refusal", stop_details: { category: "policy" }, content: [] }) };
       if (m === "net") throw new TypeError("Failed to fetch");
@@ -61,7 +62,7 @@ const go = h => { locationShim.hash = h; sandbox.render(); return view(); };
 
 console.log("── 0) 起動・データ ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
-check("ROUTES登録", ev("ROUTES.length") === 15, `${ev("ROUTES.length")}本`);   // v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
+check("ROUTES登録", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);   // v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
 check("datepill", $get("#datepill").textContent.includes("EOD"), $get("#datepill").textContent);
 check("v7: LIVE未定義でも起動", ev("typeof LIVE") === "undefined");
 
@@ -258,7 +259,7 @@ for (const c of codes) {
 hv = go("#/about"); check("使い方 v8.4.1", clean(hv) && hv.includes("v8.4.1") && hv.includes("空売り") && hv.includes("ランキング") && hv.includes("本命の台帳") && !hv.includes("ライブの数字の読み方"));
 
 console.log("── 5) 不在チェック・残置 ──");
-check("ナビは2本（ランキング/AI調教）v8.11", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 2 && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
+check("ナビは3本（ランキング/S高/AI調教）v8.13", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 3 && html.includes('id="nav-sh"') && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
 hv = go("#/short"); check("🩳空売り v8.4: 描画（データ有＝一覧・無＝空メッセージ）", clean(hv) && hv.includes("🩳 空売り") && ((hv.includes("gchip") && hv.includes("空売り残高が多い")) || hv.includes("付いていません")));
 hv = go("#/"); check("🐵ランキング v8.4: 売残ゲージと🔥カードは出さない", clean(hv) && !hv.includes("shortsum") && !hv.includes("smeter") && !hv.includes("売残多い順"));
 hv = go("#/"); check("ホーム＝🐵ランキング v8.2", clean(hv) && hv.includes("EODランキング") || hv.includes("ランキング"));
@@ -303,5 +304,40 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   const hv = go("#/uslink"); check("🇺🇸連動: 古いブックマーク #/uslink でも落ちずにランキングを出す", clean(hv) && hv.includes("ランキング") && !hv.includes("🇺🇸"));
   await new Promise(r => setTimeout(r, 30));
   check("🇺🇸連動: 本番ハブ(chimp-live)を一度も呼ばない", !sandbox._hubCalls, `${sandbox._hubCalls || 0}回`); }
+{ console.log("── 7) 🚀S高 v8.13（2026-12-05 本人「新しいタブで今日のストップ高」） ──");
+  const FX = JSON.parse(fs.readFileSync("_sh_fixture_1204.json", "utf8"));   // 12/4 の本物（J-Quants UL＋TDnet）で作った見本。本番 latest.json に stophigh が来たらそちらも確かめる
+  const real = DATA.stophigh;
+  if (real && !real.error) { const hv0 = go("#/sh"); check("🚀S高: 本番データで描画", clean(hv0) && hv0.includes("🚀 ストップ高") && (real.items || []).every(it => hv0.includes(it.name)), `${real.date} ${real.n}本`); }
+  else console.log("  (info) 本番 latest.json に stophigh がまだ無い → 見本で確かめる");
+  DATA.stophigh = FX; let hv = go("#/sh");
+  check("🚀S高: 12/4 見本 11本（引け7・一日中1・一時4）＝本人のレポートと同じ", clean(hv) && FX.n === 11 && FX.n_close === 7 && FX.n_allday === 1 && FX.n_touch === 4 && hv.includes("11本 ・ 引け 7（一日中 1） ・ 一時 4") && hv.includes("前日 8（引け 6）"));
+  check("🚀S高: 網屋（上限の10円手前）は入らない", !hv.includes("網屋") && !FX.items.some(x => x.code === "4258"));
+  check("🚀S高: 全銘柄・区分チップ・一時は高値", FX.items.every(it => hv.includes(it.name)) && (hv.match(/class="shrow/g) || []).length === 11 && (hv.match(/>引け</g) || []).length === 6 && (hv.match(/>一日中</g) || []).length === 1 && (hv.match(/>一時</g) || []).length === 4 && hv.includes("高値 ¥774") && hv.includes("高値 ¥4,745") && hv.includes("高値 ¥576") && hv.includes("高値 ¥616"));
+  check("🚀S高: 並び＝引け→一時", hv.indexOf("ハイブリッドテクノロジーズ") < hv.indexOf("ＺｅｎｍｕＴｅｃｈ") && hv.indexOf("ユビキタスＡＩ") < hv.indexOf("ショーケース"));
+  check("🚀S高: 数字の行（代金・出来高・連続・20日で・市場・業種）と株探リンク", hv.includes("代金 12億") && hv.includes("代金 2.3億") && hv.includes("出来高 18倍") && hv.includes("引けS高 2日連続") && hv.includes("20日で5回") && hv.includes("グロース") && hv.includes("kabutan.jp/stock/news?code=4260"));
+  check("🚀S高: 直近の開示（PDFリンク）", hv.includes("事業計画及び成長可能性") && hv.includes("11/30 16:00") && hv.includes("代表取締役の異動") && hv.includes('target="_blank" rel="noopener"'));
+  const sp = ev("shPrompt()");
+  check("🚀S高: 調べる文（日付・全銘柄・開示・確認できなければわからない・推測です・売買の判断は書かない）", sp.includes(FX.date) && FX.items.every(it => sp.includes(it.code + " " + it.name)) && sp.includes("中期経営計画FY2027") && sp.includes("直接の理由はわかりません") && sp.includes("（推測です）") && sp.includes("売買の判断") && sp.includes("高値 774円") && !/NaN|undefined|null|¥/.test(sp), `${sp.length}字`);
+  check("🚀S高: 鍵なし→🤖ボタン無し・APIを呼ばない", !hv.includes("Claude に理由を調べさせる") && hv.includes("📋 理由を調べる文をコピー"));
+  sandbox._api = null; sandbox._apiCalls = []; await sandbox.shAsk(); check("🚀S高: 鍵なしで shAsk → 呼ばない", !sandbox._api && sandbox._apiCalls.length === 0);
+  sandbox.coachSetKey("sk-ant-test-1234567890"); hv = go("#/sh"); check("🚀S高: 鍵あり→🤖ボタン", hv.includes("Claude に理由を調べさせる"));
+  sandbox._apiSeq = [
+    { model: "claude-opus-5-5", stop_reason: "pause_turn", container: { id: "cntr_test1" }, content: [{ type: "server_tool_use", id: "srvtoolu_1", name: "web_search", input: { query: "ストップ高 12月4日 耐量子暗号" } }, { type: "web_search_tool_result", tool_use_id: "srvtoolu_1", content: [{ type: "web_search_result", url: "https://kabutan.jp/news/x", title: "株探 x", encrypted_content: "e" }] }], usage: { input_tokens: 1000, output_tokens: 100, server_tool_use: { web_search_requests: 2 } } },
+    { model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ type: "text", text: "【共通の材料】米NSAが耐量子暗号への移行を要請。" , citations: [{ type: "web_search_result_location", url: "https://www.nsa.gov/x", title: "NSA 12/2", cited_text: "…" }] }, { type: "text", text: "\n■4260 ハイブリッドテクノロジーズ（引け）\n理由: 直接の理由はわかりません。", citations: [{ type: "web_search_result_location", url: "https://kabutan.jp/news/x", title: "株探 12/4 15:40", cited_text: "…" }, { type: "web_search_result_location", url: "https://www.nsa.gov/x", title: "NSA 12/2", cited_text: "…" }] }], usage: { input_tokens: 5000, output_tokens: 800, server_tool_use: { web_search_requests: 1 } } }];
+  sandbox._apiCalls = []; await sandbox.shAsk();
+  { const calls = sandbox._apiCalls, b1 = JSON.parse(calls[0].opt.body), b2 = calls[1] && JSON.parse(calls[1].opt.body), hd = calls[0].opt.headers;
+    check("🚀S高: API本文（opus5.5・web_search/web_fetch 2026-03-18・effort・fallbacks・ブラウザ直）", b1.model === "claude-opus-5-5" && b1.tools.some(t => t.type === "web_search_20260318" && t.name === "web_search" && t.max_uses === 15) && b1.tools.some(t => t.type === "web_fetch_20260318") && b1.output_config.effort === "medium" && b1.fallbacks === "default" && hd["anthropic-dangerous-direct-browser-access"] === "true" && hd["x-api-key"].startsWith("sk-ant-") && b1.messages.length === 1 && b1.messages[0].content.includes("【銘柄】") && !b1.container);
+    check("🚀S高: pause_turn → 返事をそのまま足して container つきで再開（追加の user 文なし）", calls.length === 2 && b2.messages.length === 2 && b2.messages[1].role === "assistant" && b2.messages[1].content[0].type === "server_tool_use" && b2.container === "cntr_test1");
+    hv = $get("#sh-out").innerHTML;
+    check("🚀S高: 回答・出典（重複なし）・検索回数と使用量", clean(hv) && hv.includes("米NSAが耐量子暗号") && hv.includes("直接の理由はわかりません") && (hv.match(/nsa\.gov\/x/g) || []).length === 1 && hv.includes("株探 12/4 15:40") && hv.includes("検索3回") && hv.includes("入力6000") && ev("SH.busy") === false); }
+  sandbox._apiSeq = null;
+  sandbox._apiMode = "401"; await sandbox.shAsk(); const e1 = $get("#sh-out").innerHTML.includes("HTTP 401");
+  sandbox._apiMode = "refusal"; await sandbox.shAsk(); const e2 = $get("#sh-out").innerHTML.includes("断られた");
+  sandbox._apiMode = "net"; await sandbox.shAsk(); const e3 = $get("#sh-out").innerHTML.includes("Failed to fetch") && ev("SH.busy") === false;
+  check("🚀S高: 401/拒否/通信失敗を落ちずに表示", e1 && e2 && e3); sandbox._apiMode = "ok"; sandbox.coachSetKey("");
+  DATA.stophigh = { ...FX, items: [], n: 0, n_close: 0, n_allday: 0, n_touch: 0 }; hv = go("#/sh"); check("🚀S高: 0本", clean(hv) && hv.includes("今日はストップ高なし") && !hv.includes("理由を調べる文"));
+  DATA.stophigh = { error: "x" }; hv = go("#/sh"); check("🚀S高: error", clean(hv) && hv.includes("作れませんでした"));
+  DATA.stophigh = null; hv = go("#/sh"); check("🚀S高: 無い", clean(hv) && hv.includes("まだ作られていません"));
+  DATA.stophigh = real; }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);

@@ -1,6 +1,6 @@
 // core.js — 共通ユーティリティ・データ読込・テーマ・ルーター（v5→v7: 2026-10-13 再設計・🔥ライブを外し 🎯前夜/📋作戦/📊データ/🧮電卓 の4本）
 const CFG = {
-  VERSION: "8.12.1",
+  VERSION: "8.13.0",
   LIVE_BASE: "https://chimp-live.aeon282499.workers.dev",   // 🔥ライブ配信ハブ（Cloudflare DO）
   LIVE_POLL_MS: 30000,                                        // WebSocketが切れている時のポーリング間隔
 };
@@ -61,7 +61,8 @@ function setNav(h) {
   // v8.7（2026-11-08 本人「いるのはモメンタム・電卓・AI調教だけ」）: 🩳空売り/🚩初動/📋作戦はナビから外した（コードと直リンクは残置）
   // v8.10（2026-12-05 本人「US連動は削除」）: 🇺🇸連動をナビ・ルート・uslink.js ごと削除
   // v8.11（2026-12-05 本人「おすすめで」）: 🧮電卓をナビ・ルート・calc.js ごと削除（上髭の表の計算部品は arena.js へ）
-  ["momentum", "coach"].forEach(k => {
+  // v8.13（2026-12-05 本人「新しいタブで今日のストップ高」）: 🚀S高を追加＝ナビ3本
+  ["momentum", "sh", "coach"].forEach(k => {
     const el = document.getElementById("nav-" + k); if (el && el.classList) el.classList.toggle("on", r.nav === k);
   });
 }
