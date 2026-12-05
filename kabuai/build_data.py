@@ -640,6 +640,132 @@ def build_neba(data: dict, name_map: dict, data_date: str, seg_map: dict | None 
             "items": items, "limits": [[b, w] for b, w in PRICE_LIMITS[:15]]}
 
 
+DBDT_P = dict(n=5, tol=0.03, dmin=0.10, minsep=10, maxlook=60, pre=20)   # _bt_dbdt_daily_1205.py の★アプリ設定（結果を見る前に固定）
+DBDT_FORM_MAX = 0.05     # 形成中はネックまで5%以内だけ（5%以内で1日 片側6〜45本）
+
+
+def _dbdt_find(o, h, l, c, t: int, side: int, form: bool, n=5, tol=0.03, dmin=0.10, minsep=10, maxlook=60, pre=20):
+    """日足のダブルボトム(side=1)／ダブルトップ(side=-1)。my-first-project/_bt_dbdt_daily_1205.py の scan と同じ判定を t の1日だけ（未来を見ない）。
+    form=False: t の終値が初めてネックを越えた（DB）／割った（DT）＝合図の日。
+    form=True : t の時点で底（天井）が2つそろい、まだネックを越えていない形（＝明日の終値がネックを越えたら合図。2つ目は2日以上前）。"""
+    N = len(c)
+    if t < n + 2 or t >= N:
+        return None
+    end = t + 1 if form else t          # 形を見る窓は i+1 .. end-1（合図は前日まで・形成中は今日まで）
+    if not form:
+        if side == 1 and not (c[t] > h[t - 1]):
+            return None
+        if side == -1 and not (c[t] < l[t - 1]):
+            return None
+    lo = max(0, end - maxlook)
+    for i in range(max(lo + n, n), end - n):
+        if side == 1:
+            if not all(l[i] < l[i - k] and l[i] <= l[i + k] for k in range(1, n + 1)):
+                continue
+            L1 = l[i]
+            hi = i + 1 + int(np.argmax(h[i + 1:end])); Hn = h[hi]
+            if hi >= end - 1:
+                continue
+            j = hi + 1 + int(np.argmin(l[hi + 1:end])); L2 = l[j]
+            if j - i < minsep:
+                continue
+            if l[i:end].min() < L1 * (1 - tol) or abs(L2 - L1) / L1 > tol:
+                continue
+            if (Hn - max(L1, L2)) / Hn < dmin:
+                continue
+            if form:
+                if not (c[t] <= Hn and c[t] > L2 and j <= t - 2):
+                    continue
+            elif not (c[t] > Hn):
+                continue
+            pm = h[max(0, i - pre):i]
+            if pre > 0 and (len(pm) == 0 or pm.max() < L1 * (1 + dmin)):
+                continue
+            return {"i": i, "m": hi, "j": j, "b1": float(L1), "b2": float(L2), "neck": float(Hn)}
+        else:
+            if not all(h[i] > h[i - k] and h[i] >= h[i + k] for k in range(1, n + 1)):
+                continue
+            H1 = h[i]
+            li = i + 1 + int(np.argmin(l[i + 1:end])); Lw = l[li]
+            if li >= end - 1:
+                continue
+            j = li + 1 + int(np.argmax(h[li + 1:end])); H2 = h[j]
+            if j - i < minsep:
+                continue
+            if h[i:end].max() > H1 * (1 + tol) or abs(H2 - H1) / H1 > tol:
+                continue
+            if (min(H1, H2) - Lw) / Lw < dmin:
+                continue
+            if form:
+                if not (c[t] >= Lw and c[t] < H2 and j <= t - 2):
+                    continue
+            elif not (c[t] < Lw):
+                continue
+            pm = l[max(0, i - pre):i]
+            if pre > 0 and (len(pm) == 0 or pm.min() > H1 * (1 - dmin)):
+                continue
+            return {"i": i, "m": li, "j": j, "b1": float(H1), "b2": float(H2), "neck": float(Lw)}
+    return None
+
+
+def build_dbdt(data: dict, name_map: dict, data_date: str, seg_map: dict | None = None) -> dict:
+    """📐 ダブルボトム／ダブルトップ（日足・v8.16・2026-12-05 本人「日足のダブルボトムとダブルトップひろってほしい」）。
+    調整済み日足（data）で、今日ネックを越えた（割った）株と、底（天井）が2つそろってネックの手前にいる株（形成中）。
+    判定は _dbdt_find（10年の検証 _bt_dbdt_daily_1205.py と同じ式・同じ設定 DBDT_P）。代金は生の売買代金（RAW_SH）。"""
+    seg_map = seg_map or {}
+    d = pd.Timestamp(data_date)
+    items: list[dict] = []
+    n_scan = 0
+    n_form_all = {"db": 0, "dt": 0}
+    ds = lambda ix: ix.strftime("%Y-%m-%d")
+    for tk, df in data.items():
+        try:
+            if df is None or len(df) < 40 or df.index[-1] != d:
+                continue
+            x = df[["Open", "High", "Low", "Close"]].apply(pd.to_numeric, errors="coerce").dropna()
+            if len(x) < 40 or x.index[-1] != d or not (x["Close"].iloc[-1] > 0):
+                continue
+            o, h, l, c = (x[k].to_numpy(float) for k in ("Open", "High", "Low", "Close"))
+            n_scan += 1
+            T = len(c) - 1
+            c4 = tk.split(".")[0]
+            for side in (1, -1):
+                for form in (False, True):
+                    r = _dbdt_find(o, h, l, c, T, side, form, **DBDT_P)
+                    if not r:
+                        continue
+                    if form:
+                        n_form_all["db" if side == 1 else "dt"] += 1
+                        if abs(float(c[T]) / r["neck"] - 1) > DBDT_FORM_MAX:   # 形成中は毎日150〜450本ある → ネックまで5%以内だけ載せる
+                            break
+                    va = None
+                    rw = RAW_SH.get(c4)
+                    if rw is not None and d in rw.index and "Va" in rw:
+                        v = float(rw.loc[d, "Va"]); va = v if v == v else None
+                    if va is None and "Volume" in df:
+                        v = float(df["Volume"].iloc[-1]) * float(c[T]); va = v if v == v else None
+                    cl, nk = float(c[T]), r["neck"]
+                    ext = min(r["b1"], r["b2"]) if side == 1 else max(r["b1"], r["b2"])
+                    items.append({"code": c4, "name": str(name_map.get(c4, c4)), "mkt": seg_map.get(c4, ""),
+                                  "side": "db" if side == 1 else "dt", "state": "form" if form else "break",
+                                  "close": round(cl, 1), "r1": round((cl / float(c[T - 1]) - 1) * 100, 2) if c[T - 1] > 0 else None,
+                                  "va_oku": round(va / 1e8, 2) if va is not None else None,
+                                  "neck": round(nk, 1), "b1": round(r["b1"], 1), "b2": round(r["b2"], 1),
+                                  "d1": ds(x.index[r["i"]]), "dm": ds(x.index[r["m"]]), "d2": ds(x.index[r["j"]]),
+                                  "depth": round((nk / ext - 1) * 100 if side == 1 else (ext / nk - 1) * 100, 1),
+                                  "gap": round((cl / nk - 1) * 100, 1)})
+                    break          # 合図（今日越えた）があれば形成中は出さない
+        except Exception:
+            continue
+    key = {("db", "break"): 0, ("db", "form"): 1, ("dt", "break"): 2, ("dt", "form"): 3}
+    items.sort(key=lambda it: (key[(it["side"], it["state"])], abs(it["neck"] / it["close"] - 1) if it["state"] == "form" else -(it["va_oku"] or 0)))   # 形成中は画面の「ネックまで」と同じ物差しで近い順
+    cnt = lambda s, st, liq=False: sum(1 for it in items if it["side"] == s and it["state"] == st and (not liq or (it["va_oku"] or 0) >= 1))
+    return {"date": data_date, "n_scan": n_scan, "n": len(items), "form_max": DBDT_FORM_MAX * 100, "n_form_all": n_form_all,
+            "n_db_break": cnt("db", "break"), "n_db_form": cnt("db", "form"), "n_dt_break": cnt("dt", "break"), "n_dt_form": cnt("dt", "form"),
+            "n_liq": {k: cnt(*k.split("_"), True) for k in ("db_break", "db_form", "dt_break", "dt_form")},
+            "p": DBDT_P, "items": items}
+
+
 def build_winnable(rows: list[dict], data_date: str) -> dict:
     uni = [r for r in rows
            if r.get("vol60") is not None and r.get("ret120") is not None and r.get("ret250") is not None
@@ -1452,6 +1578,15 @@ def build() -> dict:
         print(f"[build] 📏値幅はスキップ（非致命）: {_e}")
         neba = {"error": str(_e)}
 
+    # ── 📐 ダブルボトム／ダブルトップ（日足・v8.16・2026-12-05 本人「日足のダブルボトムとダブルトップひろってほしい」）。非致命。
+    dbdt = None
+    try:
+        dbdt = build_dbdt(data, name_map, data_date, seg_map)
+        print(f"[build] 📐ダブル: {dbdt['n']}本／{dbdt['n_scan']}（DB 越え{dbdt['n_db_break']}・形成中{dbdt['n_db_form']} ／ DT 割れ{dbdt['n_dt_break']}・形成中{dbdt['n_dt_form']}）")
+    except Exception as _e:
+        print(f"[build] 📐ダブルはスキップ（非致命）: {_e}")
+        dbdt = {"error": str(_e)}
+
     # ── 🧪 C/Dに材料が出た（2026-10-17 本人「新規にDやCの銘柄にセクターやIRがでたとか」）。precursor_builder.py。非致命。
     precursor = None
     try:
@@ -1504,6 +1639,7 @@ def build() -> dict:
         "ir": ir,                # 📰 IRの好材料・悪材料（2026-10-17・v7.5の核）
         "stophigh": stophigh,    # 🚀 今日のストップ高（2026-12-05・v8.13）
         "neba": neba,            # 📏 値幅（境目の1円下・S高が境目・境目ちょうど・S高2〜3回で境目／2026-12-05・v8.15）
+        "dbdt": dbdt,            # 📐 日足のダブルボトム／ダブルトップ（今日ネック越え・割れ＋形成中／2026-12-05・v8.16）
         "precursor": precursor,  # 🧪 C/Dに材料が出た（2026-10-17・v7.7）
     }
     print(f"[build] scored {len(rows)} / {len(data)} 銘柄 "

@@ -66,7 +66,7 @@ const go = h => { locationShim.hash = h; sandbox.render(); return view(); };
 
 console.log("── 0) 起動・データ ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
-check("ROUTES登録", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);   // v8.15: #/neba を足して16本 ／ v8.14: #/news を消して15本 ／ v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
+check("ROUTES登録", ev("ROUTES.length") === 17, `${ev("ROUTES.length")}本`);   // v8.16: #/dbdt を足して17本 ／ v8.15: #/neba を足して16本 ／ v8.14: #/news を消して15本 ／ v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
 check("datepill", $get("#datepill").textContent.includes("EOD"), $get("#datepill").textContent);
 check("v7: LIVE未定義でも起動", ev("typeof LIVE") === "undefined");
 
@@ -263,7 +263,7 @@ for (const c of codes) {
 hv = go("#/about"); check("使い方 v8.4.1", clean(hv) && hv.includes("v8.4.1") && hv.includes("空売り") && hv.includes("ランキング") && hv.includes("本命の台帳") && !hv.includes("ライブの数字の読み方"));
 
 console.log("── 5) 不在チェック・残置 ──");
-check("ナビは4本（ランキング/S高/値幅/AI調教）v8.15", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 4 && html.includes('id="nav-neba"') && html.includes('id="nav-sh"') && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
+check("ナビは5本（ランキング/S高/値幅/ダブル/AI調教）v8.16", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 5 && html.includes('id="nav-neba"') && html.includes('id="nav-dbdt"') && html.includes('id="nav-sh"') && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
 hv = go("#/short"); check("🩳空売り v8.4: 描画（データ有＝一覧・無＝空メッセージ）", clean(hv) && hv.includes("🩳 空売り") && ((hv.includes("gchip") && hv.includes("空売り残高が多い")) || hv.includes("付いていません")));
 hv = go("#/"); check("🐵ランキング v8.4: 売残ゲージと🔥カードは出さない", clean(hv) && !hv.includes("shortsum") && !hv.includes("smeter") && !hv.includes("売残多い順"));
 hv = go("#/"); check("ホーム＝🐵ランキング v8.2", clean(hv) && hv.includes("EODランキング") || hv.includes("ランキング"));
@@ -402,5 +402,24 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   sandbox._apiMode = "401"; go("#/sh"); await sandbox.shAsk(); check("🔑 401は日本語で（鍵が違う・入れ直す）", $get("#sh-out").innerHTML.includes("HTTP 401: APIキーが違うか無効です"));
   sandbox._apiMode = "ok"; sandbox.coachSetKey(""); check("🔑 消すと空", sandbox.localStorage.getItem(LS) === null);
   DATA.stophigh = realSH; }
+{ console.log("── 10) 📐ダブル v8.16（2026-12-05 本人「日足のダブルボトムとダブルトップひろってほしい」） ──");
+  const FX = JSON.parse(fs.readFileSync("_dbdt_fixture_1001.json", "utf8"));   // 10/1 の終値（10年パネル）で build_dbdt を回した見本。10年検証と同じ日に同じ株（7日・25本で全一致）
+  const real = DATA.dbdt;
+  if (real && !real.error) { ev("DB.side = 'db'; DB.liq = false"); const hv0 = go("#/dbdt"); const nDB = (real.items || []).filter(x => x.side === "db").length;
+    check("📐ダブル: 本番データで描画", clean(hv0) && hv0.includes("📐 ダブルボトム・ダブルトップ") && (hv0.match(/class="dbrow/g) || []).length === nDB, `${real.date} DB越え${real.n_db_break}・形成中${real.n_db_form} DT割れ${real.n_dt_break}・形成中${real.n_dt_form}`); }
+  else console.log("  (info) 本番 latest.json に dbdt がまだ無い → 見本で確かめる");
+  ev("DB.side = 'db'; DB.liq = false"); DATA.dbdt = FX; let hv = go("#/dbdt");
+  check("📐ダブル: 見本 10/1 ボトム（越え2・形成中24）", clean(hv) && hv.includes("📐 ダブルボトム・ダブルトップ（日足・2026-10-01 終値）") && hv.includes(">ダブルボトム 2・24<") && hv.includes(">ダブルトップ 6・40<") && hv.includes("今日ネックを越えた <span") && (hv.match(/class="dbrow/g) || []).length === 26);
+  check("📐ダブル: 東京エレクトロン（ネック¥12,330越え・底¥9,716→¥9,800・深さ26.9%）", hv.includes("東京エレクトロン") && hv.includes("ネック ¥12,330を越え（+2%）") && hv.includes("底 ¥9,716（7/29）→ ¥9,800（9/15）") && hv.includes("深さ 26.9%") && hv.includes("代金 2,182億"));
+  check("📐ダブル: 越えが先・形成中はネックに近い順（ビザスク +1.5%）", hv.indexOf("指月電機製作所") < hv.indexOf("形成中（ネックまで5%以内・近い順）") && hv.includes("ネック ¥690まで +1.5%") && hv.indexOf("ビザスク") < hv.indexOf("セイコーエプソン"));
+  sandbox.dbSide("dt"); hv = view();
+  check("📐ダブル: トップ（割れ6・形成中40）と横浜冷凍", clean(hv) && hv.includes("今日ネックを割った <span") && (hv.match(/class="dbrow/g) || []).length === 46 && hv.includes("ネック ¥1,991を割れ（-2.4%）") && hv.includes("天井 ¥2,309（7/16）→ ¥2,313（9/10）") && hv.includes("高さ 16.2%") && hv.includes("ネック ¥607まで -1.0%") && !hv.includes("東京エレクトロン"));
+  sandbox.dbLiq(); hv = view(); check("📐ダブル: 代金1億↑だけ（トップ 3＋26）", (hv.match(/class="dbrow/g) || []).length === 29 && hv.includes("代金1億↑ ✓") && !hv.includes("日本調理機"));
+  sandbox.dbLiq(); sandbox.dbSide("db");
+  check("📐ダブル: 10年の数字（ボトム買いは負け・トップ空売りは直近±0）", hv.includes("−0.34%") && hv.includes("±0.00%") && hv.includes("儲からない"));
+  DATA.dbdt = { ...FX, items: [], n: 0, n_db_break: 0, n_db_form: 0, n_dt_break: 0, n_dt_form: 0 }; hv = go("#/dbdt"); check("📐ダブル: 0本", clean(hv) && (hv.match(/今日はなし/g) || []).length === 2);
+  DATA.dbdt = { error: "x" }; hv = go("#/dbdt"); check("📐ダブル: error", clean(hv) && hv.includes("作れませんでした"));
+  DATA.dbdt = null; hv = go("#/dbdt"); check("📐ダブル: 無い", clean(hv) && hv.includes("まだ作られていません"));
+  DATA.dbdt = real; ev("DB.side = 'db'; DB.liq = false"); }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);
