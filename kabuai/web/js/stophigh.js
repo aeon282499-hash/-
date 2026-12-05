@@ -63,6 +63,8 @@ function shCopy(btn) { const p = shPrompt(); if (p) coachCopy(btn, p, "📋 理�
 async function shAsk() {
   const key = coachKey(), prompt = shPrompt();
   if (!key || !prompt || SH.busy) return;
+  const bad = coachKeyProblem(key);   // v8.15.1: 送れない鍵は fetch の前に止めて理由を出す
+  if (bad) { SH.err = bad; SH.out = ""; SH.cites = []; SH.usage = ""; shPaint(); return; }
   SH.busy = true; SH.err = ""; SH.out = ""; SH.cites = []; SH.usage = ""; shPaint();
   const t0 = Date.now();
   let inTok = 0, outTok = 0, nSearch = 0, model = SH.model, container = null, j = null;
@@ -79,7 +81,7 @@ async function shAsk() {
         body: JSON.stringify(body),
       });
       j = await res.json().catch(() => null);
-      if (!res.ok) throw new Error(`HTTP ${res.status}: ${(j && j.error && j.error.message) || "エラー"}`);
+      if (!res.ok) throw new Error(coachHttpErr(res.status, j));
       const u = (j && j.usage) || {};
       inTok += u.input_tokens || 0; outTok += u.output_tokens || 0; nSearch += (u.server_tool_use && u.server_tool_use.web_search_requests) || 0;
       if (j.container && j.container.id) container = j.container.id;

@@ -34,6 +34,9 @@ const sandbox = { document: documentShim, window: windowShim, location: location
   console, navigator: {}, history: { back() {} }, Date,
   fetch: async (u, opt) => {
     const s = String(u);
+    for (const [hk, hv] of Object.entries((opt && opt.headers) || {})) {   // v8.15.1: 本物のブラウザと同じく、見出しに ISO-8859-1 の外の文字があれば送れない
+      if (/[^\u0000-\u00ff]/.test(String(hv))) { sandbox._hdrErr = (sandbox._hdrErr || 0) + 1; throw new TypeError("Failed to execute 'fetch' on 'Window': Failed to read the 'headers' property from 'RequestInit': String contains non ISO-8859-1 code point."); }
+    }
     if (s.includes("api.anthropic.com")) { sandbox._api = { url: s, opt }; (sandbox._apiCalls = sandbox._apiCalls || []).push({ url: s, opt }); const m = sandbox._apiMode || "ok";
       if (Array.isArray(sandbox._apiSeq) && sandbox._apiSeq.length) { const r = sandbox._apiSeq.shift(); return { ok: true, status: 200, json: async () => JSON.parse(JSON.stringify(r)) }; }
       if (m === "401") return { ok: false, status: 401, json: async () => ({ error: { type: "authentication_error", message: "invalid x-api-key" } }) };
@@ -380,5 +383,24 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   DATA.neba = { error: "x" }; hv = go("#/neba"); check("📏値幅: error", clean(hv) && hv.includes("作れませんでした"));
   DATA.neba = null; hv = go("#/neba"); check("📏値幅: 無い", clean(hv) && hv.includes("まだ作られていません"));
   DATA.neba = real; nbReset(); }
+{ console.log("── 9) 🔑 APIキーの掃除 v8.15.1（2026-12-05 本人「non ISO-8859-1 code point でる」） ──");
+  const realSH = DATA.stophigh; DATA.stophigh = JSON.parse(fs.readFileSync("_sh_fixture_1204.json", "utf8"));
+  const LS = "kabuai_coach_key", ok = { model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ type: "text", text: "理由: 直接の理由はわかりません。" }], usage: { input_tokens: 10, output_tokens: 5 } };
+  const tryKey = async raw => { sandbox.localStorage.setItem(LS, raw); sandbox._apiCalls = []; sandbox._hdrErr = 0; sandbox._apiSeq = [ok]; go("#/sh"); await sandbox.shAsk(); sandbox._apiSeq = null;
+    const c = sandbox._apiCalls[0]; return { n: sandbox._apiCalls.length, key: c && c.opt.headers["x-api-key"], out: $get("#sh-out").innerHTML, hdr: sandbox._hdrErr }; };
+  let r = await tryKey("sk-ant-test-1234567890　"); check("🔑 後ろに全角スペース → 消して送れる", r.n === 1 && r.key === "sk-ant-test-1234567890" && r.out.includes("直接の理由はわかりません") && !r.hdr);
+  r = await tryKey("﻿ sk-ant-test-​1234567890\n"); check("🔑 見えない文字・改行 → 消して送れる", r.n === 1 && r.key === "sk-ant-test-1234567890" && !r.hdr);
+  r = await tryKey("ｓｋ－ａｎｔ－ｔｅｓｔ－１２３４５６７８９０"); check("🔑 全角の英数字 → 半角にして送れる", r.n === 1 && r.key === "sk-ant-test-1234567890" && !r.hdr);
+  r = await tryKey("sk-ant-api03-abcd…wxyz"); check("🔑 「…」で省略された鍵 → 送らずに理由", r.n === 0 && !r.hdr && r.out.includes("省略された形") && !r.out.includes("ISO-8859-1"));
+  r = await tryKey("sk-ant-テスト"); check("🔑 日本語が混じる → 送らずに理由", r.n === 0 && !r.hdr && r.out.includes("使えない文字"));
+  r = await tryKey("abc123"); check("🔑 sk-ant- で始まらない → 送らずに理由", r.n === 0 && r.out.includes("sk-ant- で始まります"));
+  sandbox.localStorage.setItem(LS, "sk-ant-api03-abcd…wxyz"); sandbox._apiCalls = []; sandbox.coachPick(DATA.ranking[0].code); await sandbox.coachAsk();
+  check("🔑 🧠AI調教も同じ（送らずに理由）", sandbox._apiCalls.length === 0 && $get("#coach-out").innerHTML.includes("省略された形"));
+  let hv = go("#/coach"); check("🔑 🧠AI調教の🔑欄に⚠️と文字数", clean(hv) && hv.includes("⚠️ APIキーが「…」で省略された形") && hv.includes("文字）"));
+  sandbox.coachSetKey("  sk-ant-test-1234567890　"); check("🔑 保存の時も掃除する", sandbox.localStorage.getItem(LS) === "sk-ant-test-1234567890");
+  hv = go("#/coach"); check("🔑 きれいな鍵なら⚠️なし", clean(hv) && !hv.includes("⚠️ APIキー") && hv.includes("（22文字）"));
+  sandbox._apiMode = "401"; go("#/sh"); await sandbox.shAsk(); check("🔑 401は日本語で（鍵が違う・入れ直す）", $get("#sh-out").innerHTML.includes("HTTP 401: APIキーが違うか無効です"));
+  sandbox._apiMode = "ok"; sandbox.coachSetKey(""); check("🔑 消すと空", sandbox.localStorage.getItem(LS) === null);
+  DATA.stophigh = realSH; }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);

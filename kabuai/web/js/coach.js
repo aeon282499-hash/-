@@ -46,8 +46,30 @@ const COACH_EXCUSES = [
   { re: /ランキング|新規イン|新しく入|ランクイン|高値更新|新高値|ブレイク|急騰|ストップ高|S高|飛び乗/, tag: "追いかけ", word: "ランキングに新しく入った株の翌朝買いは10年で5日−0.37%（市場より−0.41%）、60日高値更新の翌朝は大型株でも5日−0.30%、+3%超の窓で寄ったら5日−3.2%。派手な株を追うのは負けの形。" },
 ];
 function coachLoadWords() { try { return localStorage.getItem(COACH_WORDS_LS) || ""; } catch (e) { return ""; } }
-function coachKey() { try { return localStorage.getItem(COACH_KEY_LS) || ""; } catch (e) { return ""; } }
-function coachSetKey(v) { try { if (v) localStorage.setItem(COACH_KEY_LS, v.trim()); else localStorage.removeItem(COACH_KEY_LS); } catch (e) { /* ignore */ } render(); }
+// v8.15.1（2026-12-05 本人「Failed to execute 'fetch'…String contains non ISO-8859-1 code point でる」）:
+//   鍵に全角の文字・全角スペース・見えない文字・「…」が混じると、ブラウザが見出し（x-api-key）を送れずに落ちる。
+//   → 保存と読み出しで 全角→半角（NFKC）・空白と見えない文字を消す。それでも直らない形（日本語・省略の「...」・sk-ant- 以外）は送らずに理由を出す。
+function coachCleanKey(v) { return String(v || "").normalize("NFKC").replace(/[\s\u200B-\u200D\u2060\uFEFF]+/g, ""); }
+function coachKeyProblem(k) {
+  if (!k) return "";
+  if (/[^\x21-\x7e]/.test(k)) return "APIキーに使えない文字（日本語など）が入っています。🧠AI調教の🔑で入れ直してください";
+  if (k.includes("...")) return "APIキーが「…」で省略された形です。キーの一覧に出る省略形ではなく、キーを作ったときに1回だけ出る全部の文字をコピーして、🧠AI調教の🔑で入れ直してください";
+  if (!/^sk-ant-/.test(k)) return "APIキーは sk-ant- で始まります。🧠AI調教の🔑で入れ直してください";
+  return "";
+}
+function coachKey() { try { return coachCleanKey(localStorage.getItem(COACH_KEY_LS)); } catch (e) { return ""; } }
+function coachSetKey(v) {
+  try { const k = coachCleanKey(v); if (k) localStorage.setItem(COACH_KEY_LS, k); else localStorage.removeItem(COACH_KEY_LS); } catch (e) { /* ignore */ }
+  COACH.err = ""; if (typeof SH !== "undefined") SH.err = "";   // 鍵を入れ直したら前の⚠️は消す
+  render();
+}
+// HTTP の失敗を日本語で（401＝鍵が違う・無効）
+function coachHttpErr(status, j) {
+  const m = (j && j.error && j.error.message) || "エラー";
+  if (status === 401) return `HTTP 401: APIキーが違うか無効です。🧠AI調教の🔑で入れ直してください（${m}）`;
+  if (status === 429) return `HTTP 429: 使いすぎで一時的に止められました。少し待ってからもう一度（${m}）`;
+  return `HTTP ${status}: ${m}`;
+}
 function coachSet(k, v) {
   COACH[k] = v;
   if (k === "words") { try { localStorage.setItem(COACH_WORDS_LS, v); } catch (e) { /* ignore */ } const el = document.getElementById("coach-excuse"); if (el) el.innerHTML = coachExcuseHtml(); }
@@ -134,6 +156,8 @@ async function coachAsk(kind) {
   kind = kind || "stock";
   const key = coachKey(), prompt = kind === "screen" ? coachScreenPrompt() : coachStockPrompt(COACH.code);
   if (!key || !prompt || COACH.busy) return;
+  const bad = coachKeyProblem(key);
+  if (bad) { COACH.err = bad; COACH.out = ""; COACH.outKind = kind; coachPaintOut(); return; }
   COACH.busy = true; COACH.err = ""; COACH.out = ""; COACH.outKind = kind; coachPaintOut();
   const t0 = Date.now();
   try {
@@ -144,7 +168,7 @@ async function coachAsk(kind) {
         system: COACH_PERSONA, messages: [{ role: "user", content: prompt.slice(COACH_PERSONA.length).trim() }] }),
     });
     const j = await res.json().catch(() => null);
-    if (!res.ok) throw new Error(`HTTP ${res.status}: ${(j && j.error && j.error.message) || "エラー"}`);
+    if (!res.ok) throw new Error(coachHttpErr(res.status, j));
     if (j.stop_reason === "refusal") throw new Error(`回答を断られた（${(j.stop_details && j.stop_details.category) || "理由不明"}）`);
     COACH.out = (j.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").trim() || "（空の回答）";
     const u = j.usage || {}; COACH.usage = `${j.model || COACH.model} ・ 入力${u.input_tokens || 0}／出力${u.output_tokens || 0}トークン ・ ${((Date.now() - t0) / 1000).toFixed(0)}秒`;
@@ -257,7 +281,8 @@ function viewCoach(h) {
         <input id="coach-key" type="password" value="${esc(key)}" class="calc-in" style="font-size:13px;flex:1" placeholder="sk-ant-…" autocomplete="off">
         <button class="btn" onclick="event.preventDefault();coachSetKey(document.getElementById('coach-key').value)">${key ? "更新" : "保存"}</button>
         ${key ? `<button class="btn" onclick="event.preventDefault();coachSetKey('')">消す</button>` : ""}</div>
-      <div class="note" style="margin-top:6px">この端末だけに保存・Anthropic へ直接・1回 数円〜十数円${key ? ` ・ 🔑 ${esc(key.slice(0, 10))}…` : ""}</div>
+      <div class="note" style="margin-top:6px">この端末だけに保存・Anthropic へ直接・1回 数円〜十数円${key ? ` ・ 🔑 ${esc(key.slice(0, 10))}…（${key.length}文字）` : ""}</div>
+      ${key && coachKeyProblem(key) ? `<div class="note" style="margin-top:4px;color:var(--dn)">⚠️ ${esc(coachKeyProblem(key))}</div>` : ""}
     </div>
     <p class="disc">${esc(DATA.disclaimer || "")}</p>`;
 }
