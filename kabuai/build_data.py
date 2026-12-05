@@ -555,6 +555,91 @@ def build_stophigh(data: dict, name_map: dict, data_date: str, seg_map: dict | N
             "items": items, "history": [{"date": k, "n": hist[k][0], "n_close": hist[k][1]} for k in reversed(days)]}
 
 
+NEBA_TICK = [(3000, 1), (5000, 5), (30000, 10), (50000, 50), (300000, 100), (500000, 500), (3000000, 1000), (30000000, 5000), (float("inf"), 10000)]
+
+
+def build_neba(data: dict, name_map: dict, data_date: str, seg_map: dict | None = None) -> dict:
+    """📏 値幅（v8.15・2026-12-05 本人「値幅スクリーニングタブも・終わり値が境目の1円下（99円とか）・
+    ストップ高の切りのいい数字を意識させる終値（420円とか）」）。生の終値（RAW_SH）で4つに分ける:
+      below ＝値幅の境目（100・200・500・700・1,000・1,500・2,000・3,000・5,000…円）の1呼値下（3,000円以下は1円下＝99・499・999…）
+      sbound＝明日のS高（終値＋値幅）が境目ちょうど（70→100・420→500・850→1,000・1,600→2,000…）
+      edge  ＝終値が境目ちょうど（明日の値幅が広がった直後）
+      chain ＝S高を2〜3回続けると境目（260→340→420→500 など・境目ちょうどの株は除く）
+    境目以外のキリ番のS高（320→400 等）は5年で差が無かったので入れない（_bt_neba_1205.py）。
+    値幅は explorer_signals.PRICE_LIMITS（東証の表）。株式だけ・その日に売買のあった銘柄だけ。
+    自分で決めた終値（指定）はフロントで data/neba_all.json（全銘柄の終値）と突き合わせる。"""
+    if not RAW_SH:
+        return {"error": "生の終値が無いデータ源（CI の J-Quants 直取得の時だけ作る）"}
+    from explorer_signals import PRICE_LIMITS, limit_width
+    seg_map = seg_map or {}
+    bounds = [float(b) for b, _ in PRICE_LIMITS if b != float("inf")]
+    bset = set(bounds)
+
+    def tick_below(b: float) -> float:
+        for lim, t in NEBA_TICK:
+            if b <= lim:
+                return float(t)
+        return 10000.0
+
+    d = pd.Timestamp(data_date)
+    items: list[dict] = []
+    allrows: list[list] = []
+    for c4, rw in RAW_SH.items():
+        try:
+            if rw.empty or d not in rw.index:
+                continue
+            x = rw.loc[d]
+            c = float(x["C"])
+            if not (c == c and c > 0) or ("Vo" in rw and not (float(x["Vo"]) > 0)):
+                continue
+            r1 = prev = None
+            df = data.get(c4 + ".T")
+            if df is not None and len(df) >= 2 and df.index[-1] == d and float(df["Close"].iloc[-2]) > 0:
+                prev = float(df["Close"].iloc[-2])          # 分割を直した前日終値＝今日の基準値段
+                r1 = round((c / prev - 1) * 100, 2)
+            va = float(x["Va"]) if "Va" in rw else float("nan")
+            va_oku = round(va / 1e8, 2) if va == va else None
+            name = str(name_map.get(c4, c4))
+            allrows.append([c4, name, round(c, 1), r1, va_oku, round(c - prev, 1) if prev else None])   # [コード, 名前, 終値, 前日比%, 代金億, 前日比円]
+            nb = next((b for b in bounds if b > c), None)
+            w = float(limit_width(c))
+            s1 = c + w
+            tags, path = [], [s1]
+            if nb is not None and c >= nb - tick_below(nb) - 1e-9:
+                tags.append("below")
+            if s1 in bset:
+                tags.append("sbound")
+            if c in bset:
+                tags.append("edge")
+            if s1 not in bset and c not in bset:     # 境目ちょうど（edge）は別の区分なので重ねない
+                s2 = s1 + float(limit_width(s1)); path.append(s2)
+                if s2 not in bset:
+                    s3 = s2 + float(limit_width(s2)); path.append(s3)
+                if path[-1] in bset:
+                    tags.append("chain")
+            if not tags:
+                continue
+            items.append({"code": c4, "name": name, "mkt": seg_map.get(c4, ""), "close": round(c, 1),
+                          "diff": round(c - prev, 1) if prev else None, "r1": r1, "va_oku": va_oku, "tags": tags,
+                          "nb": nb if "below" in tags else None, "w": w, "s_high": round(s1, 1), "s_pct": round(w / c * 100, 1),
+                          "path": [round(v, 1) for v in path] if "chain" in tags else None,
+                          "w_up": float(limit_width(nb)) if "below" in tags else None})
+        except Exception:
+            continue
+    items.sort(key=lambda it: (it["close"], it["code"]))
+    allrows.sort(key=lambda r: (r[2], r[0]))
+    try:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        with open(DATA_DIR / "neba_all.json", "w", encoding="utf-8") as f:
+            json.dump({"date": data_date, "rows": allrows}, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    except Exception as e:
+        print(f"[build] 📏値幅: neba_all.json を書けず（非致命）: {e}")
+    cnt = lambda k: sum(1 for it in items if k in it["tags"])
+    return {"date": data_date, "n_all": len(allrows), "n": len(items), "n_below": cnt("below"), "n_sbound": cnt("sbound"),
+            "n_edge": cnt("edge"), "n_chain": cnt("chain"), "n_liq": sum(1 for it in items if (it["va_oku"] or 0) >= 1),
+            "items": items, "limits": [[b, w] for b, w in PRICE_LIMITS[:15]]}
+
+
 def build_winnable(rows: list[dict], data_date: str) -> dict:
     uni = [r for r in rows
            if r.get("vol60") is not None and r.get("ret120") is not None and r.get("ret250") is not None
@@ -1355,6 +1440,18 @@ def build() -> dict:
         print(f"[build] 🚀S高はスキップ（非致命）: {_e}")
         stophigh = {"error": str(_e)}
 
+    # ── 📏 値幅（v8.15・2026-12-05 本人「値幅スクリーニングタブも・99円とか420円とか」）。非致命。
+    neba = None
+    try:
+        neba = build_neba(data, name_map, data_date, seg_map)
+        if neba.get("error"):
+            print(f"[build] 📏値幅: 作れず（{neba['error']}）")
+        else:
+            print(f"[build] 📏値幅: {neba['n']}本／{neba['n_all']}（1円下{neba['n_below']}・S高が境目{neba['n_sbound']}・境目ちょうど{neba['n_edge']}・S高2〜3回{neba['n_chain']}）")
+    except Exception as _e:
+        print(f"[build] 📏値幅はスキップ（非致命）: {_e}")
+        neba = {"error": str(_e)}
+
     # ── 🧪 C/Dに材料が出た（2026-10-17 本人「新規にDやCの銘柄にセクターやIRがでたとか」）。precursor_builder.py。非致命。
     precursor = None
     try:
@@ -1406,6 +1503,7 @@ def build() -> dict:
         "flow": flow, "linkbook": linkbook,            # 💴資金セクター→🔗連動株→🌙PTS（2026-10-14）
         "ir": ir,                # 📰 IRの好材料・悪材料（2026-10-17・v7.5の核）
         "stophigh": stophigh,    # 🚀 今日のストップ高（2026-12-05・v8.13）
+        "neba": neba,            # 📏 値幅（境目の1円下・S高が境目・境目ちょうど・S高2〜3回で境目／2026-12-05・v8.15）
         "precursor": precursor,  # 🧪 C/Dに材料が出た（2026-10-17・v7.7）
     }
     print(f"[build] scored {len(rows)} / {len(data)} 銘柄 "

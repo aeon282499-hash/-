@@ -41,6 +41,7 @@ const sandbox = { document: documentShim, window: windowShim, location: location
       if (m === "net") throw new TypeError("Failed to fetch");
       return { ok: true, status: 200, json: async () => ({ model: "claude-opus-5-5", stop_reason: "end_turn", content: [{ type: "text", text: "結論: 持つな。" }], usage: { input_tokens: 1234, output_tokens: 321 } }) }; }
     if (s.includes("chimp-live")) { sandbox._hubCalls = (sandbox._hubCalls || 0) + 1; return { ok: false, status: 404, json: async () => ({}) }; }   // v8.10: もう呼ばれないはず（呼ばれたら数える）
+    if (s.includes("neba_all")) { sandbox._nebaCalls = (sandbox._nebaCalls || 0) + 1; const j = sandbox._nebaAll; return j ? { ok: true, status: 200, json: async () => JSON.parse(JSON.stringify(j)) } : { ok: false, status: 404, json: async () => ({}) }; }   // v8.15 📏値幅の指定
     if (s.includes("search_index")) return { ok: true, status: 200, json: async () => SIDX };
     if (s.includes("explorer")) return { ok: true, status: 200, json: async () => EXPJ };
     const m = s.match(/stocks\/([^./]+)\.json/);
@@ -62,7 +63,7 @@ const go = h => { locationShim.hash = h; sandbox.render(); return view(); };
 
 console.log("── 0) 起動・データ ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
-check("ROUTES登録", ev("ROUTES.length") === 15, `${ev("ROUTES.length")}本`);   // v8.14: #/news を消して15本 ／ v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
+check("ROUTES登録", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);   // v8.15: #/neba を足して16本 ／ v8.14: #/news を消して15本 ／ v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
 check("datepill", $get("#datepill").textContent.includes("EOD"), $get("#datepill").textContent);
 check("v7: LIVE未定義でも起動", ev("typeof LIVE") === "undefined");
 
@@ -259,7 +260,7 @@ for (const c of codes) {
 hv = go("#/about"); check("使い方 v8.4.1", clean(hv) && hv.includes("v8.4.1") && hv.includes("空売り") && hv.includes("ランキング") && hv.includes("本命の台帳") && !hv.includes("ライブの数字の読み方"));
 
 console.log("── 5) 不在チェック・残置 ──");
-check("ナビは3本（ランキング/S高/AI調教）v8.13", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 3 && html.includes('id="nav-sh"') && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
+check("ナビは4本（ランキング/S高/値幅/AI調教）v8.15", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 4 && html.includes('id="nav-neba"') && html.includes('id="nav-sh"') && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
 hv = go("#/short"); check("🩳空売り v8.4: 描画（データ有＝一覧・無＝空メッセージ）", clean(hv) && hv.includes("🩳 空売り") && ((hv.includes("gchip") && hv.includes("空売り残高が多い")) || hv.includes("付いていません")));
 hv = go("#/"); check("🐵ランキング v8.4: 売残ゲージと🔥カードは出さない", clean(hv) && !hv.includes("shortsum") && !hv.includes("smeter") && !hv.includes("売残多い順"));
 hv = go("#/"); check("ホーム＝🐵ランキング v8.2", clean(hv) && hv.includes("EODランキング") || hv.includes("ランキング"));
@@ -347,5 +348,37 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   check("🤫: カテゴリ定義に無い・探検トップに出ない", ev("typeof CAT_DEFS.nagi") === "undefined" && !hv.includes("静かな初動") && !hv.includes("#/explore/nagi"));
   hv = go("#/explore/nagi"); check("🤫: 古いリンク #/explore/nagi でも落ちない", clean(hv) && hv.includes("不明なカテゴリ"));
   check("🚀S高の『直近の開示』は残す", fs.readFileSync("web/js/stophigh.js", "utf8").includes("直近の開示")); }
+{ console.log("── 8) 📏値幅 v8.15（2026-12-05 本人「値幅スクリーニングタブも・99円とか420円とか」） ──");
+  const FX = JSON.parse(fs.readFileSync("_neba_fixture_1204.json", "utf8"));   // 12/4 の本物（J-Quants 生の終値）で作った見本
+  const real = DATA.neba;
+  if (real && !real.error) { const hv0 = go("#/neba"); check("📏値幅: 本番データで描画", clean(hv0) && hv0.includes("📏 値幅") && (hv0.match(/class="nbrow/g) || []).length === real.n, `${real.date} ${real.n}本`); }
+  else console.log("  (info) 本番 latest.json に neba がまだ無い → 見本で確かめる");
+  const nbReset = () => { ev("NB.f = 'all'; NB.liq = false; NB.all = null; NB.loading = false; NB.err = ''"); sandbox.localStorage.removeItem("kabuai_neba_mine"); sandbox._nebaAll = null; sandbox._nebaCalls = 0; };
+  nbReset(); DATA.neba = FX; let hv = go("#/neba");
+  check("📏値幅: 12/4 見本 54本（3,677銘柄中・代金1億↑15）・区分の数", clean(hv) && hv.includes("54本（3,677銘柄中） ・ 代金1億↑ 15本") && hv.includes(">全部 54<") && hv.includes(">1円下 9<") && hv.includes(">S高が境目 19<") && hv.includes(">境目 22<") && hv.includes(">S高2〜3回 4<") && !hv.includes(">指定 ") && (hv.match(/class="nbrow/g) || []).length === 54);
+  check("📏値幅: 本人の例（99円＝1円下・420円＝S高¥500が境目）", hv.includes("メドレックス") && hv.includes("境目 ¥100まで 1円（¥100から値幅 30→50円）") && hv.includes("明日のS高 ¥129（+30.3%）") && hv.includes("ＴＯＮＥ") && hv.includes("明日のS高 ¥500（+19%）＝境目") && hv.includes("-7円") && hv.includes("代金 8.3億") && hv.includes("代金 46百万") && hv.includes("代金 100万未満") && hv.includes("代金 16億"));
+  check("📏値幅: S高2〜3回（260→340→420→500・340→420→500）とTOPIX500の1呼値下（横浜ゴム ¥6,992）", hv.includes("S高 ¥340→¥420→¥500（3回）") && hv.includes("S高 ¥420→¥500（2回）") && hv.includes("境目 ¥7,000まで 8円"));
+  check("📏値幅: 並び＝終値の安い順", hv.indexOf("ＴＨＥ") < hv.indexOf("ぐるなび") && hv.indexOf("ぐるなび") < hv.indexOf("ＲＯＸＸ") && hv.indexOf("ＲＯＸＸ") < hv.indexOf("守谷商会") && hv.indexOf("守谷商会") < hv.indexOf("那須電機鉄工"));
+  check("📏値幅: 値幅の表（東証）", hv.includes("100円未満") && hv.includes("30%以上") && hv.includes("1,000〜1,500円未満") && hv.includes("300円") && hv.includes("30%→20%") && hv.includes("30,000〜50,000円未満") && hv.includes("7,000円") && hv.includes("23%→14%"));
+  check("📏値幅: 検証の数字（翌日のS高は少し届きやすい・平均は差なし）", hv.includes("1円下 1.4%") && hv.includes("全部買っても儲からない") && hv.includes("320→400"));
+  sandbox.nbFilter("below"); hv = view(); check("📏値幅: 絞り込み 1円下＝9本", clean(hv) && (hv.match(/class="nbrow/g) || []).length === 9 && hv.includes("メドレックス") && !hv.includes("ＴＯＮＥ"));
+  sandbox.nbFilter("chain"); hv = view(); check("📏値幅: 絞り込み S高2〜3回＝4本", (hv.match(/class="nbrow/g) || []).length === 4 && hv.includes("ダイダン"));
+  sandbox.nbFilter("all"); sandbox.nbLiq(); hv = view(); check("📏値幅: 代金1億↑だけ＝15本", (hv.match(/class="nbrow/g) || []).length === 15 && hv.includes("代金1億↑ ✓") && !hv.includes("大運"));
+  sandbox.nbLiq();
+  // 指定の終値（端末だけ）: 2100 2400 99 → 三和油化工業・スパークス（2,400）＋メドレックス（99・1円下に印を足す）
+  sandbox._nebaAll = { date: FX.date, rows: [["4125", "三和油化工業", 2400, -3.65, 0.57, -91], ["8739", "スパークス・グループ", 2400, -1.19, 1.87, -29], ["4586", "メドレックス", 99, -6.6, 8.29, -7], ["7203", "トヨタ自動車", 3000.5, 0.1, 500, 3]] };
+  sandbox.nbSaveMine("2100、2400 99"); await new Promise(r => setTimeout(r, 30)); hv = go("#/neba");
+  check("📏値幅: 指定 2100・2400・99 → 3本（重なったメドレックスは印を足す）・保存は端末", clean(hv) && sandbox._nebaCalls === 1 && sandbox.localStorage.getItem("kabuai_neba_mine") === "2100、2400 99" && hv.includes(">指定 3<") && (hv.match(/class="nbrow/g) || []).length === 3 && hv.includes("三和油化工業") && hv.includes("スパークス・グループ") && hv.includes("明日のS高 ¥2,900（+20.8%）") && hv.includes("-91円") && hv.includes('value="2100 2400 99"'));
+  { const it = ev("nbItems(DATA.neba, nbMine())").find(x => x.code === "4586"); check("📏値幅: 重なった株は 1円下＋指定", !!it && it.tags.join(",") === "below,mine"); }
+  sandbox.nbFilter("all"); hv = view(); check("📏値幅: 全部＝54＋2本", (hv.match(/class="nbrow/g) || []).length === 56);
+  ev("NB.all = null"); sandbox._nebaAll = { date: "2026-12-03", rows: sandbox._nebaAll.rows }; await sandbox.nbLoadAll(); hv = go("#/neba");
+  check("📏値幅: 全銘柄の終値が別の日 → 突き合わせない", clean(hv) && hv.includes("日付が違うので突き合わせない") && hv.includes(">指定 0<"));
+  ev("NB.all = null"); sandbox._nebaAll = null; await sandbox.nbLoadAll(); hv = go("#/neba");
+  check("📏値幅: 全銘柄の終値が読めない → ⚠️で落ちない", clean(hv) && hv.includes("全銘柄の終値を読めませんでした"));
+  sandbox.nbSaveMine(""); hv = go("#/neba"); check("📏値幅: 指定を消す → 指定の切替が消える", clean(hv) && !hv.includes(">指定 ") && (hv.match(/class="nbrow/g) || []).length === 54);
+  nbReset(); DATA.neba = { ...FX, items: [], n: 0, n_liq: 0 }; hv = go("#/neba"); check("📏値幅: 0本", clean(hv) && hv.includes("該当なし"));
+  DATA.neba = { error: "x" }; hv = go("#/neba"); check("📏値幅: error", clean(hv) && hv.includes("作れませんでした"));
+  DATA.neba = null; hv = go("#/neba"); check("📏値幅: 無い", clean(hv) && hv.includes("まだ作られていません"));
+  DATA.neba = real; nbReset(); }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);
