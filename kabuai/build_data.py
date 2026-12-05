@@ -736,7 +736,7 @@ def build_dbdt(data: dict, name_map: dict, data_date: str, seg_map: dict | None 
                         continue
                     if form:
                         n_form_all["db" if side == 1 else "dt"] += 1
-                        if abs(float(c[T]) / r["neck"] - 1) > DBDT_FORM_MAX:   # 形成中は毎日150〜450本ある → ネックまで5%以内だけ載せる
+                        if abs(r["neck"] / float(c[T]) - 1) > DBDT_FORM_MAX:   # 形成中は毎日150〜450本ある → ネックまで5%以内だけ載せる（v8.16.1: 画面の「ネックまで」と同じ ネック÷終値 で測る）
                             break
                     va = None
                     rw = RAW_SH.get(c4)

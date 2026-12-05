@@ -409,14 +409,16 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
     check("📐ダブル: 本番データで描画", clean(hv0) && hv0.includes("📐 ダブルボトム・ダブルトップ") && (hv0.match(/class="dbrow/g) || []).length === nDB, `${real.date} DB越え${real.n_db_break}・形成中${real.n_db_form} DT割れ${real.n_dt_break}・形成中${real.n_dt_form}`); }
   else console.log("  (info) 本番 latest.json に dbdt がまだ無い → 見本で確かめる");
   ev("DB.side = 'db'; DB.liq = false"); DATA.dbdt = FX; let hv = go("#/dbdt");
-  check("📐ダブル: 見本 10/1 ボトム（越え2・形成中24）", clean(hv) && hv.includes("📐 ダブルボトム・ダブルトップ（日足・2026-10-01 終値）") && hv.includes(">ダブルボトム 2・24<") && hv.includes(">ダブルトップ 6・40<") && hv.includes("今日ネックを越えた <span") && (hv.match(/class="dbrow/g) || []).length === 26);
+  check("📐ダブル: 見本 10/1 ボトム（越え2・形成中20）", clean(hv) && hv.includes("📐 ダブルボトム・ダブルトップ（日足・2026-10-01 終値）") && hv.includes(">ダブルボトム 2・20<") && hv.includes(">ダブルトップ 6・48<") && hv.includes("今日ネックを越えた <span") && (hv.match(/class="dbrow/g) || []).length === 22);
   check("📐ダブル: 東京エレクトロン（ネック¥12,330越え・底¥9,716→¥9,800・深さ26.9%）", hv.includes("東京エレクトロン") && hv.includes("ネック ¥12,330を越え（+2%）") && hv.includes("底 ¥9,716（7/29）→ ¥9,800（9/15）") && hv.includes("深さ 26.9%") && hv.includes("代金 2,182億"));
   check("📐ダブル: 越えが先・形成中はネックに近い順（ビザスク +1.5%）", hv.indexOf("指月電機製作所") < hv.indexOf("形成中（ネックまで5%以内・近い順）") && hv.includes("ネック ¥690まで +1.5%") && hv.indexOf("ビザスク") < hv.indexOf("セイコーエプソン"));
   sandbox.dbSide("dt"); hv = view();
-  check("📐ダブル: トップ（割れ6・形成中40）と横浜冷凍", clean(hv) && hv.includes("今日ネックを割った <span") && (hv.match(/class="dbrow/g) || []).length === 46 && hv.includes("ネック ¥1,991を割れ（-2.4%）") && hv.includes("天井 ¥2,309（7/16）→ ¥2,313（9/10）") && hv.includes("高さ 16.2%") && hv.includes("ネック ¥607まで -1.0%") && !hv.includes("東京エレクトロン"));
-  sandbox.dbLiq(); hv = view(); check("📐ダブル: 代金1億↑だけ（トップ 3＋26）", (hv.match(/class="dbrow/g) || []).length === 29 && hv.includes("代金1億↑ ✓") && !hv.includes("日本調理機"));
+  check("📐ダブル: トップ（割れ6・形成中48）と横浜冷凍", clean(hv) && hv.includes("今日ネックを割った <span") && (hv.match(/class="dbrow/g) || []).length === 54 && hv.includes("ネック ¥1,991を割れ（-2.4%）") && hv.includes("天井 ¥2,309（7/16）→ ¥2,313（9/10）") && hv.includes("高さ 16.2%") && hv.includes("ネック ¥607まで -1.0%") && !hv.includes("東京エレクトロン"));
+  sandbox.dbLiq(); hv = view(); check("📐ダブル: 代金1億↑だけ（トップ 3＋29）", (hv.match(/class="dbrow/g) || []).length === 32 && hv.includes("代金1億↑ ✓") && !hv.includes("日本調理機"));
   sandbox.dbLiq(); sandbox.dbSide("db");
   check("📐ダブル: 10年の数字（ボトム買いは負け・トップ空売りは直近±0）", hv.includes("−0.34%") && hv.includes("±0.00%") && hv.includes("儲からない"));
+  { const tos = x => [...x.matchAll(/まで ([+-]?\d+(?:\.\d)?)%/g)].map(m => +m[1]); ev("DB.side = 'db'; DB.liq = false"); DATA.dbdt = FX; const a = tos(go("#/dbdt")); sandbox.dbSide("dt"); const b = tos(view()); sandbox.dbSide("db");
+    check("📐ダブル: 形成中の「ネックまで」はどれも5%以内（v8.16.1 本人に見える数字と同じ物差しで絞る）", a.length === 20 && b.length === 48 && a.every(x => x > 0 && x <= 5) && b.every(x => x < 0 && x >= -5), `ボトム +${Math.min(...a)}〜+${Math.max(...a)}% ／ トップ ${Math.max(...b)}〜${Math.min(...b)}%`); }
   DATA.dbdt = { ...FX, items: [], n: 0, n_db_break: 0, n_db_form: 0, n_dt_break: 0, n_dt_form: 0 }; hv = go("#/dbdt"); check("📐ダブル: 0本", clean(hv) && (hv.match(/今日はなし/g) || []).length === 2);
   DATA.dbdt = { error: "x" }; hv = go("#/dbdt"); check("📐ダブル: error", clean(hv) && hv.includes("作れませんでした"));
   DATA.dbdt = null; hv = go("#/dbdt"); check("📐ダブル: 無い", clean(hv) && hv.includes("まだ作られていません"));
