@@ -423,5 +423,9 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   DATA.dbdt = { error: "x" }; hv = go("#/dbdt"); check("📐ダブル: error", clean(hv) && hv.includes("作れませんでした"));
   DATA.dbdt = null; hv = go("#/dbdt"); check("📐ダブル: 無い", clean(hv) && hv.includes("まだ作られていません"));
   DATA.dbdt = real; ev("DB.side = 'db'; DB.liq = false"); }
+{ console.log("── 11) 地合い（EOD）カードの削除 v8.16.2（2026-12-05 本人「いらない」） ──");
+  const mk0 = DATA.market; if (!(mk0 && mk0.available)) DATA.market = { available: true, label: "市場全体", score: 59.8, grade: "B", regime: "下げ／もみ合い", breadth_pct: 66, trail20_pct: -0.9, ma_dev_pct: 0.8, segments: {} };
+  const hm = go("#/"); check("🐵ランキングに地合いカードが出ない（データはあっても）", clean(hm) && !hm.includes("地合い") && !hm.includes("25MA乖離") && !hm.includes("上昇銘柄") && hm.includes("🐵 モメンタム") && (hm.match(/class="mrow/g) || []).length >= 10, mk0 && mk0.available ? `本番 market あり（${mk0.score}[${mk0.grade}]）` : "見本の market で確認");
+  DATA.market = mk0; }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);
