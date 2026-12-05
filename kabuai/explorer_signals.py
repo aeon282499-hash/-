@@ -9,7 +9,7 @@ explorer_signals.py — 銘柄探検スクリーナーの検知ロジック（1�
   Phase2: 初動検知（75日線上抜け×出来高急増×高値ブレイク×長期低迷レジーム）
           ＋状態遷移（初動→上昇中→押し目）＋初動待ち＋上昇ランキング
   Phase3: 短期反発候補（急騰のフィボナッチ押し38.2-50%ゾーン・S高/下げ止まり/N字タグ）
-  Phase4: 静かな初動（凪ブレイク・旧初動キャッチャーv6のアプリ集約 2026-07-09）
+  （Phase4 静かな初動＝凪ブレイクは 2026-12-05 削除: 10年で全部買い以下・本人「消して」）
 
 正直性の注意（UIにも明示）:
   - ここは「探索用スクリーナー」。✅今日の買い候補（BT検証済み）とは別物で、
@@ -169,38 +169,6 @@ def _spark(df: pd.DataFrame, since: pd.Timestamp | None, points: int) -> list:
         idx = np.linspace(0, len(c) - 1, points).round().astype(int)
         c = c.iloc[idx]
     return [round(float(x), 1) for x in c]
-
-
-# ═══ Phase4: 静かな初動（凪ブレイク・立花型出来高理論） ═══════════
-# 旧・初動キャッチャーv6(main_momentum.py/Discord配信)のアプリ集約(2026-07-09)。
-# BT(bt_momentum_v6.py 再測定)=2024 PF1.16/2025 PF1.12/2026 PF0.83(直近不調)
-# → 買い推奨ではなく探索用としてUIに正直表示する。
-
-def nagi_break_recent(df: pd.DataFrame, cfg: dict) -> dict | None:
-    """凪(低ボラ・動いてない)→出来高の静かな蓄積→20日高値を初突破した陽線。
-    直近 recent_days 日以内に点灯していれば最新の点灯日を返す。"""
-    ng = cfg["nagi"]
-    if len(df) < 45:
-        return None
-    c, h, l, o, v = df["Close"], df["High"], df["Low"], df["Open"], df["Volume"]
-    prev_c = c.shift(1)
-    tr = pd.concat([h - l, (h - prev_c).abs(), (l - prev_c).abs()], axis=1).max(axis=1)
-    atr_pct = (tr.rolling(20).mean() / c) * 100
-    ret20 = c / c.shift(20) - 1
-    vol_ratio = v.rolling(5).sum() / (v.shift(5).rolling(15).mean() * 5 + 1e-9)
-    brk = c > h.rolling(20).max().shift(1)
-    trig = (atr_pct < float(ng["atr_max_pct"])) \
-        & (ret20 >= float(ng["ret20_min"])) & (ret20 <= float(ng["ret20_max"])) \
-        & (vol_ratio >= float(ng["vol_ratio_min"])) & (vol_ratio <= float(ng["vol_ratio_max"])) \
-        & brk & (c > o) & (c * v >= float(ng["min_value"])) & (c >= float(ng["min_price"]))
-    recent = trig.tail(int(ng["recent_days"])).fillna(False)
-    if not bool(recent.any()):
-        return None
-    ts = recent[recent].index[-1]
-    return {"date": ts.strftime("%Y-%m-%d"),
-            "volr": round(float(vol_ratio.loc[ts]), 2),
-            "atr_pct": round(float(atr_pct.loc[ts]), 1),
-            "today": bool(ts == df.index[-1])}
 
 
 # ═══ Phase5: 初動ブレイク（60日ぶり高値の初回更新・10年BT検証済み 2026-08-11） ═══
@@ -369,7 +337,7 @@ def build_explorer(data: dict, name_map: dict, data_date: str, cfg: dict | None 
                 return str(name_map[k])
         return code
 
-    cats = {k: [] for k in ("break60", "shodo", "shodo_wait", "nagi", "rising", "oshime", "rebound", "stop_high")}
+    cats = {k: [] for k in ("break60", "shodo", "shodo_wait", "rising", "oshime", "rebound", "stop_high")}
     sh_hist: dict[str, dict] = {}
     fresh_events: list[dict] = []          # CI窓で検出した初動（ランキング用）
     latest_event_by_code: dict[str, dict] = {}
@@ -434,11 +402,6 @@ def build_explorer(data: dict, name_map: dict, data_date: str, cfg: dict | None 
                     w = shodo_wait_today(df, cfg)
                     if w:
                         cats["shodo_wait"].append({**base, **w})
-
-            # ── 静かな初動（Phase4・凪ブレイク） ── 流動性は自前条件(min_value)で担保
-            ngi = nagi_break_recent(df, cfg)
-            if ngi:
-                cats["nagi"].append({**base, **ngi})
 
             # ── 初動ブレイク（Phase5・10年BT検証済み） ── 流動性は自前条件(min_turnover)で担保
             b60 = break60_recent(df, cfg)
@@ -512,7 +475,6 @@ def build_explorer(data: dict, name_map: dict, data_date: str, cfg: dict | None 
     cats["stop_high"].sort(key=lambda x: (x["date"], x["stuck"], x.get("r1") or 0), reverse=True)
     cats["shodo"].sort(key=lambda x: x["shodo_date"], reverse=True)
     cats["shodo_wait"].sort(key=lambda x: x["ma_gap_pct"], reverse=True)
-    cats["nagi"].sort(key=lambda x: (x["date"], x["volr"]), reverse=True)  # 新しい日→蓄積の強い順
     cats["break60"].sort(key=lambda x: (x["date"], 1 if x.get("new250") else 0, x["volx"]), reverse=True)  # 新しい日→🆕新高値→出来高の強い順
     cats["rising"].sort(key=lambda x: x["pullback_pct"])
     cats["oshime"].sort(key=lambda x: x["pullback_pct"])
@@ -527,7 +489,6 @@ def build_explorer(data: dict, name_map: dict, data_date: str, cfg: dict | None 
                  "（🚩初動ブレイクのみ10年BT済み・カテゴリ説明参照）。"
                  "ストップ高は調整後株価による近似検出です。"),
         "config_echo": {"shodo": cfg["shodo"],
-                    "nagi": {k: v for k, v in cfg["nagi"].items() if not k.startswith("_")},
                     "break60": {k: v for k, v in cfg["break60"].items() if not k.startswith("_")},
                     "rebound": {k: v for k, v in cfg["rebound"].items() if not k.startswith("_")}},
         "counts": counts,

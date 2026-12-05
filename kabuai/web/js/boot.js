@@ -9,7 +9,7 @@ route("#/detail/", "data", h => viewDetail(decodeURIComponent(h.split("/")[2])))
 route("#/plan", "plan", viewPlan);
 route("#/sell", "data", viewSell);
 route("#/momentum", "momentum", viewMomentum);   // v8.2: 🐵ランキングは独立タブ（本人「あれ一番欲しい」）
-route("#/news", "shodo", viewNews);   // v8.6: 📢開示（開示 PDF の数字・2026-10-22 本人「毎日自動で読んでチンパンに出して」）
+// v8.14（2026-12-05 本人「開示もいらない」）: #/news（📢開示・v8.6〜）と news.js を削除。古いブックマークは既定のランキングへ落ちる
 route("#/explore/", "shodo", h => viewExploreList(decodeURIComponent(h.split("/")[2])));
 route("#/explore", "shodo", viewExplore);   // v8: 🚩初動（探検）は独立タブ
 // v8.11（2026-12-05 本人「おすすめで」）: #/calc（🧮電卓）を削除。古いブックマークは既定のランキングへ落ちる

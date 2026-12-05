@@ -59,7 +59,7 @@ const codesOf = hv => [...hv.matchAll(/href="#\/detail\/([0-9A-Z]{4})"/g)].map(m
 console.log("── 0) 起動 ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
 check("VERSION 8.6.0", ev("CFG.VERSION") === "8.6.0", ev("CFG.VERSION"));
-check("ROUTES 16本（v8.6 で #/news）", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);
+check("ROUTES 15本（v8.14 で #/news を削除）", ev("ROUTES.length") === 15, `${ev("ROUTES.length")}本`);
 
 console.log("── 1) 🔍銘柄検索の画面 ──");
 let hv = go("#/search");

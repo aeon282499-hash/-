@@ -11,7 +11,6 @@ const CAT_DEFS = {
   break60: ["🚩", "初動ブレイク（10年検証済み）", "60日ぶり高値を初めて更新した陽線×出来高1.5倍以上。負け筋（当日+20%・出来高10倍・抜き幅10%）は除外。10年BT=1件+0.64%/PF1.17、🆕新高値付きは+1.35%/PF1.35。勝率は約半分。"],
   shodo: ["🌱", "初動", "長期低迷から出来高を伴って75日線を上抜けた転換の初日"],
   shodo_wait: ["⏳", "初動待ち", "初動の条件にあと一歩（75日線のすぐ下まで接近）"],
-  nagi: ["🤫", "静かな初動（凪ブレイク）", "凪（低ボラ）に静かな出来高増→20日高値を初突破した陽線。爆発前を狙う立花型。"],
   rising: ["🚀", "上昇中", "初動後もトレンド継続中（押しが浅い）"],
   oshime: ["🎯", "押し目", "初動後の上昇から調整中（フィボ押しの範囲内）"],
   rebound: ["⚡", "短期反発候補", "急騰後にフィボ38.2〜50%押しゾーンで押し目形成中"],
@@ -29,7 +28,7 @@ function viewExplore() {
       <b style="font-size:18px;color:${(c[k] || 0) ? "var(--up)" : "var(--mut)"}">${c[k] || 0}</b><span class="muted" style="font-size:13px">件</span></a>`; };
   return `${flowSubNav("shodo")}<h2>🚩 初動 <span class="sub">${EXP.data_date || ""} 終値時点</span></h2>
     <div class="hh">初動ブレイクと本命</div>${["break60", "honmei", "precursor"].map(cell).join("")}
-    <div class="hh">その他の探検（優位性は未検証）</div>${["hot", "shodo", "shodo_wait", "nagi", "rising", "oshime", "rebound", "stop_high"].map(cell).join("")}
+    <div class="hh">その他の探検（優位性は未検証）</div>${["hot", "shodo", "shodo_wait", "rising", "oshime", "rebound", "stop_high"].map(cell).join("")}
     <div class="card note">${esc(EXP.note || "")} 状態は毎日引け後のバッチで更新。</div><p class="disc">${esc(DATA.disclaimer)}</p>`;
 }
 function catRow(cat, r) {
@@ -39,7 +38,6 @@ function catRow(cat, r) {
   else if (cat === "shodo") { sub = `<div class="chips"><span class="chip buy">🌱 初動</span><span class="chip">出来高 ${r.volr != null ? r.volr + "倍" : "—"}</span></div>`; right = `<div class="pk-ev">初動 ${yen(r.shodo_price)}<small>${r.shodo_date || ""}</small></div>`; }
   else if (cat === "shodo_wait") { sub = `<div class="chips"><span class="chip">⏳ 75日線まで ${r.ma_gap_pct}%</span><span class="chip">条件 ${r.conds}/3</span></div>`; }
   else if (cat === "break60") { sub = `<div class="chips"><span class="chip buy">🚩 60日ぶり高値ブレイク</span>${r.new250 ? `<span class="chip buy">🆕 新高値(250日)</span>` : ""}<span class="chip">出来高 ${r.volx != null ? r.volx + "倍" : "—"}</span>${r.chg != null ? `<span class="chip">当日 +${r.chg}%</span>` : ""}${r.atr_pct != null ? `<span class="chip ${r.calm ? "" : "dn"}">${r.calm ? "凪" : "荒い"} ATR ${r.atr_pct}%</span>` : ""}${r.today ? `<span class="chip">当日</span>` : ""}</div>`; right = `<div class="pk-ev">${r.date || ""}<br><button class="hbtn ${honmeiHas(r.code) ? "on" : ""}" onclick="event.preventDefault();event.stopPropagation();honmeiToggle('${r.code}')">${honmeiHas(r.code) ? "📝 本命" : "本命"}</button></div>`; }
-  else if (cat === "nagi") { sub = `<div class="chips"><span class="chip buy">🤫 凪ブレイク</span><span class="chip">出来高 ${r.volr != null ? r.volr + "倍" : "—"}</span><span class="chip">凪ATR ${r.atr_pct != null ? r.atr_pct + "%" : "—"}</span>${r.today ? `<span class="chip">当日</span>` : ""}</div>`; right = `<div class="pk-ev">${r.date || ""}</div>`; }
   else if (cat === "rising" || cat === "oshime") { sub = `<div class="chips"><span class="chip ${cat === "rising" ? "buy" : ""}">${cat === "rising" ? "🚀" : "🎯"} 押し ${r.pullback_pct}%</span><span class="chip">高値 ${yen(r.hi)}</span></div>`;
     right = `<div class="pk-ev">初動比 <span class="${r.price >= r.shodo_price ? "pos" : "neg"}">${r.shodo_price ? ((r.price / r.shodo_price - 1) * 100).toFixed(1) : "—"}%</span><small>${r.shodo_date || ""}</small></div>`; }
   else if (cat === "rebound") { const tags = (r.tags || []).map(t => `<span class="chip ${t === "下げ止まり" ? "up" : t === "N字" ? "acc" : "dn"}">${esc(t)}</span>`).join("");

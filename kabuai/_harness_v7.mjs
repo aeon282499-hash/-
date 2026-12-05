@@ -62,7 +62,7 @@ const go = h => { locationShim.hash = h; sandbox.render(); return view(); };
 
 console.log("── 0) 起動・データ ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
-check("ROUTES登録", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);   // v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
+check("ROUTES登録", ev("ROUTES.length") === 15, `${ev("ROUTES.length")}本`);   // v8.14: #/news を消して15本 ／ v8.13: #/sh を足して16本 ／ v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
 check("datepill", $get("#datepill").textContent.includes("EOD"), $get("#datepill").textContent);
 check("v7: LIVE未定義でも起動", ev("typeof LIVE") === "undefined");
 
@@ -339,5 +339,13 @@ console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
   DATA.stophigh = { error: "x" }; hv = go("#/sh"); check("🚀S高: error", clean(hv) && hv.includes("作れませんでした"));
   DATA.stophigh = null; hv = go("#/sh"); check("🚀S高: 無い", clean(hv) && hv.includes("まだ作られていません"));
   DATA.stophigh = real; }
+{ console.log("── 🤫静かな初動と📢開示の削除 v8.14（2026-12-05 本人「消して」「開示もいらない」） ──");
+  check("📢開示: news.js を読み込まない・ファイルも無い・viewNews が無い", !srcs.includes("js/news.js") && !fs.existsSync("web/js/news.js") && ev("typeof viewNews") === "undefined");
+  let hv = go("#/"); check("📢開示: ホームに『今日の開示』の行が無い", clean(hv) && !hv.includes('href="#/news"') && !hv.includes("今日の開示"));
+  hv = go("#/news"); check("📢開示: 古いブックマーク #/news でも落ちずにランキングを出す", clean(hv) && hv.includes("ランキング") && !hv.includes("📢 開示"));
+  hv = go("#/explore"); check("📢開示: 🚩初動の切替は 🚩初動／🔥人気テーマ だけ", clean(hv) && !hv.includes("#/news") && hv.includes("🔥 人気テーマ") && hv.includes("🚩 初動"));
+  check("🤫: カテゴリ定義に無い・探検トップに出ない", ev("typeof CAT_DEFS.nagi") === "undefined" && !hv.includes("静かな初動") && !hv.includes("#/explore/nagi"));
+  hv = go("#/explore/nagi"); check("🤫: 古いリンク #/explore/nagi でも落ちない", clean(hv) && hv.includes("不明なカテゴリ"));
+  check("🚀S高の『直近の開示』は残す", fs.readFileSync("web/js/stophigh.js", "utf8").includes("直近の開示")); }
 console.log(fail ? `\n${fail} 件 NG` : "\nALL GREEN");
 process.exit(fail ? 1 : 0);
