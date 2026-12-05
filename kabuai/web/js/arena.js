@@ -3,6 +3,23 @@
 //   ② 土俵15本（arena_watchlist.py・人と注文が集まる順・方向なし）
 //   ③ 📰当日の材料（TDnet）・📅明日の決算（plan.js の planNewsSection/planEarnSection）
 //   🔥ライブ（立花）は v7 で外した（本人「場中はみない」・取得停止中）。
+// v8.11（2026-12-05 本人「おすすめで」＝🧮電卓を削除）: 上髭の表の利確/損切り/株数の計算部品を calc.js からここへ移した（中身は同じ）。
+//   買い: 利確=+%・損切り=−% を呼値へ切り上げ／空売り: 利確=−%・損切り=+% を切り下げ（約束の%より不利にならない側）。株数=損失2万円÷損切り幅。
+function tickOf(px, t500) {      // 呼値（TOPIX500 は細かい刻み）
+  const T = t500 ? [[1000, 0.1], [3000, 0.5], [10000, 1], [30000, 5], [100000, 10]] : [[3000, 1], [5000, 5], [30000, 10], [50000, 50], [300000, 100]];
+  for (const [lim, t] of T) if (px <= lim) return t;
+  return t500 ? 50 : 1000;
+}
+const ceilTick = (v, t) => Math.round(Math.ceil(v / t - 1e-9) * t * 10) / 10;
+const floorTick = (v, t) => Math.round(Math.floor(v / t + 1e-9) * t * 10) / 10;
+function calcLevels(px, side, t500, tp = 1.5, sl = 3, lossYen = 20000) {
+  const short = side === "sell";
+  const tpRaw = short ? px * (1 - tp / 100) : px * (1 + tp / 100), slRaw = short ? px * (1 + sl / 100) : px * (1 - sl / 100);
+  const rnd = short ? floorTick : ceilTick;
+  const tpPx = rnd(tpRaw, tickOf(tpRaw, t500)), slPx = rnd(slRaw, tickOf(slRaw, t500));
+  const auto = Math.floor(lossYen / (px * sl / 100) / 100) * 100;
+  return { tp: tpPx, sl: slPx, auto, tpRaw, slRaw, short };
+}
 let UW_SIDE = "buy";
 function uwSetSide(s) { UW_SIDE = s === "sell" ? "sell" : "buy"; render(); }
 function uwRow(r, i, side) {
@@ -20,7 +37,7 @@ function uwRow(r, i, side) {
   return `<div class="uwrow"><div class="pk-nm"><b>${i + 1}. <a href="#/detail/${esc(r.code)}">${esc(r.name)}</a></b>
       <small>${esc(r.code)}${r.sector ? " ・ " + esc(r.sector) : ""} ・ ${yen(r.close)} <span class="${cls(r.chg)}">${fmtPct(r.chg)}</span> ・ ${r.body_up ? "陽線" : "陰線"} 上髭${Number(r.uw_pct).toFixed(1)}%（髭/幅${Number(r.uw_ratio).toFixed(2)}） ・ ATR${Number(r.atr_pct).toFixed(1)}%</small>
       <small>${tov} ・ 高値${yen(r.high)} 安値${yen(r.low)} ・ 呼値${esc(String(r.tick))}円${r.t500 ? "（TOPIX500）" : ""}</small>
-      <div class="chips">${tpsl}${reg.join("")}<a class="chip" style="cursor:pointer" onclick="event.preventDefault();calcPick('${esc(r.code)}',${Number(lv)},'${short ? "sell" : "buy"}',${r.t500 ? "true" : "false"},'${esc(r.name)}')">🧮 電卓へ</a></div></div>
+      <div class="chips">${tpsl}${reg.join("")}</div></div>
     <div class="lv"><b class="${short ? "neg" : "pos"}">${lvTxt}</b><small>${short ? "売り逆指値" : "買い逆指値"}<br>${short ? "安値−1呼値" : "高値＋1呼値"}</small></div></div>`;
 }
 function uwickSection() {

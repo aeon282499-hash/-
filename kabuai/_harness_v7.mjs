@@ -61,7 +61,7 @@ const go = h => { locationShim.hash = h; sandbox.render(); return view(); };
 
 console.log("── 0) 起動・データ ──");
 check("DATAロード", !!ev("DATA && DATA.data_date"), ev("DATA && DATA.data_date"));
-check("ROUTES登録", ev("ROUTES.length") === 16, `${ev("ROUTES.length")}本`);   // v8.10: #/uslink を消して16本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
+check("ROUTES登録", ev("ROUTES.length") === 15, `${ev("ROUTES.length")}本`);   // v8.10: #/uslink・v8.11: #/calc を消して15本   // v8.5 #/search・v8.6 #/news で16本（ナビから外した画面も直リンクで生存）
 check("datepill", $get("#datepill").textContent.includes("EOD"), $get("#datepill").textContent);
 check("v7: LIVE未定義でも起動", ev("typeof LIVE") === "undefined");
 
@@ -121,7 +121,7 @@ const uw = { date: DATA.data_date, target_date: "2099-01-04", generated_at: "x",
 { const bak = DATA.uwick, fbak = DATA.flow; DATA.flow = null;   // flow も uwrow を使うので行数チェックの間は外す
   DATA.uwick = uw; hv = go("#/arena");
   check("上髭 買い3本", clean(hv) && (hv.match(/class="uwrow/g) || []).length === 3 && hv.includes("1,603") && hv.includes("4,447.5") && hv.includes("買い逆指値") && hv.includes("勝てるとは言いません"));
-  check("上髭 買い: 利確/損切り/株数チップ", hv.includes("利確 1") && hv.includes("損切り 1") && hv.includes("株（損失2万円）") && hv.includes("🧮 電卓へ"));
+  check("上髭 買い: 利確/損切り/株数チップ（v8.11 電卓へのリンクは無し）", hv.includes("利確 1") && hv.includes("損切り 1") && hv.includes("株（損失2万円）") && !hv.includes("電卓へ"));
   sandbox.uwSetSide("sell"); hv = view();
   check("上髭 売り2本（売り禁は除外済み・注意喚起チップ）", clean(hv) && (hv.match(/class="uwrow/g) || []).length === 2 && hv.includes("売り逆指値") && hv.includes("1,498") && hv.includes("注意喚起") && hv.includes("1本除外"));
   sandbox.uwSetSide("buy");
@@ -184,14 +184,14 @@ console.log("── 1b) 💴資金の流れ→🔗連動株（flow_builder・202
   DATA.flow = null; hv = go("#/flow"); check("flow 無し", clean(hv) && hv.includes("まだ作られていません"));
   DATA.flow = bak; }
 
-console.log("── 2) 🧮電卓 ──");
-hv = go("#/calc"); check("電卓 空", clean(hv) && hv.includes("買値を入れると"));
-sandbox.calcSet("px", "3057"); hv = $get("#calc-out").innerHTML; check("電卓 買い 3057 一般（呼値5円→3,105）", clean(hv) && hv.includes("3,105") && hv.includes("2,966") && hv.includes("200"));
-sandbox.calcSet("t500", true); hv = $get("#calc-out").innerHTML; check("電卓 買い 3057 TOPIX500", clean(hv) && hv.includes("3,103") && hv.includes("2,965.5"));
-sandbox.calcSet("side", "sell"); hv = view(); check("電卓 空売り切替（見出し・ラベル）", clean(hv) && hv.includes("空売り：利確") && hv.includes("売値（空売りが約定した値段）") && hv.includes("3,011") && hv.includes("3,148") && hv.includes("買戻し"));
-sandbox.calcSet("sh", "300"); hv = $get("#calc-out").innerHTML; check("電卓 空売り 300株", clean(hv) && hv.includes("300") && hv.includes("売り建玉"));
-sandbox.calcPick("3103", 1603, "buy", false, "ユニチカ"); hv = view(); check("電卓 前夜から受け取り", clean(hv) && locationShim.hash === "#/calc" && hv.includes("ユニチカ") && hv.includes("1603") && hv.includes("1,628") && hv.includes("買い：利確"));
-sandbox.calcSet("px", "9800"); sandbox.calcSet("sh", ""); hv = $get("#calc-out").innerHTML; check("電卓 9800円（自動0株）", clean(hv) && hv.includes("100株でも損失が2万円を超えます"));
+console.log("── 2) 🧮電卓の削除 v8.11（計算部品は arena.js へ） ──");
+check("電卓: ナビ・calc.js・viewCalc が無い", !html.includes('id="nav-calc"') && !srcs.includes("js/calc.js") && !fs.existsSync("web/js/calc.js") && ev("typeof viewCalc") === "undefined" && ev("typeof calcPick") === "undefined");
+hv = go("#/calc"); check("電卓: 古いブックマーク #/calc でも落ちずにランキング", clean(hv) && hv.includes("ランキング") && !hv.includes("買値を入れると"));
+{ const a = ev("calcLevels(3057, 'buy', false)"), b = ev("calcLevels(3057, 'buy', true)"), c = ev("calcLevels(3057, 'sell', true)"), d = ev("calcLevels(9800, 'buy', false)");
+  check("計算部品 買い 3057 一般（利確3,105・損切り2,966・200株）", a.tp === 3105 && a.sl === 2966 && a.auto === 200, JSON.stringify(a));
+  check("計算部品 買い 3057 TOPIX500（3,103・2,965.5）", b.tp === 3103 && b.sl === 2965.5, JSON.stringify(b));
+  check("計算部品 空売り 3057 TOPIX500（3,011・3,148）", c.tp === 3011 && c.sl === 3148, JSON.stringify(c));
+  check("計算部品 9800円は自動0株", d.auto === 0); }
 
 console.log("── 3) 📋作戦（✅チェック吸収） ──");
 hv = go("#/plan"); check("作戦(データ無しでも落ちない)", clean(hv) && hv.includes("作戦"));
@@ -258,7 +258,7 @@ for (const c of codes) {
 hv = go("#/about"); check("使い方 v8.4.1", clean(hv) && hv.includes("v8.4.1") && hv.includes("空売り") && hv.includes("ランキング") && hv.includes("本命の台帳") && !hv.includes("ライブの数字の読み方"));
 
 console.log("── 5) 不在チェック・残置 ──");
-check("ナビは3本（ランキング/電卓/AI調教）v8.10", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 3 && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
+check("ナビは2本（ランキング/AI調教）v8.11", (html.match(/<nav>[\s\S]*?<\/nav>/) || [""])[0].split("<a ").length - 1 === 2 && !html.includes('id="nav-uslink"') &&!html.includes('id="nav-short"') && html.includes('id="nav-coach"') && html.includes('id="nav-momentum"') && !html.includes('id="nav-shodo"') && !html.includes('id="nav-plan"') && !html.includes('id="nav-calc"') && !html.includes('id="nav-ir"') && !html.includes('id="nav-flow"') && !html.includes('id="nav-data"') && !html.includes('id="nav-arena"') && !html.includes('id="nav-live"'));
 hv = go("#/short"); check("🩳空売り v8.4: 描画（データ有＝一覧・無＝空メッセージ）", clean(hv) && hv.includes("🩳 空売り") && ((hv.includes("gchip") && hv.includes("空売り残高が多い")) || hv.includes("付いていません")));
 hv = go("#/"); check("🐵ランキング v8.4: 売残ゲージと🔥カードは出さない", clean(hv) && !hv.includes("shortsum") && !hv.includes("smeter") && !hv.includes("売残多い順"));
 hv = go("#/"); check("ホーム＝🐵ランキング v8.2", clean(hv) && hv.includes("EODランキング") || hv.includes("ランキング"));
@@ -268,7 +268,7 @@ hv = go("#/flow"); check("💴資金（初動の切替）", clean(hv) && hv.incl
 hv = go("#/flow/hot"); check("💴資金→🔥人気テーマ", clean(hv) && hv.includes("株探の人気テーマ30") && !hv.includes("← 初動"));
 hv = go("#/arena"); check("ホームに IR と資金が無い（別タブ）", clean(hv) && !hv.includes("IRの好材料・悪材料") && !hv.includes("資金の流れ →") && hv.includes("上髭逆指値") && hv.includes("土俵"));
 check("検証の数字は折りたたみ", hv.includes('class="vnote"') && hv.includes("<summary>検証の数字</summary>") && !hv.includes('class="banner info"><b>勝てる'));
-check("live.js を読み込まない", !srcs.includes("js/live.js") && srcs.includes("js/calc.js"));
+check("live.js を読み込まない", !srcs.includes("js/live.js") && srcs.includes("js/coach.js"));
 check("旧画面残置", fs.existsSync("web/legacy_v5.html") && fs.existsSync("web/legacy_v6.html") && fs.existsSync("web/js/day.js") && fs.existsSync("web/js/live.js"));
 console.log("── 6) 🧠AI調教（v8.3・2026-10-19） ──");
 { hv = go("#/coach"); check("AI調教: 空で描画", clean(hv) && hv.includes("AI調教") && hv.includes("人格をコピー") && hv.includes("sk-ant-") && !hv.includes(">🤖 Claude に聞く<"));

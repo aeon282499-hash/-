@@ -12,7 +12,7 @@ route("#/momentum", "momentum", viewMomentum);   // v8.2: 🐵ランキングは
 route("#/news", "shodo", viewNews);   // v8.6: 📢開示（開示 PDF の数字・2026-10-22 本人「毎日自動で読んでチンパンに出して」）
 route("#/explore/", "shodo", h => viewExploreList(decodeURIComponent(h.split("/")[2])));
 route("#/explore", "shodo", viewExplore);   // v8: 🚩初動（探検）は独立タブ
-route("#/calc", "calc", viewCalc);
+// v8.11（2026-12-05 本人「おすすめで」）: #/calc（🧮電卓）を削除。古いブックマークは既定のランキングへ落ちる
 // v8.10（2026-12-05 本人「US連動は削除」）: #/uslink（🇺🇸連動・v8.8〜8.9.4）を削除。古いブックマークは既定のランキングへ落ちる
 route("#/coach", "coach", viewCoach);   // v8.3: 🧠AI調教（人格プロンプト・銘柄の解剖・言い訳チェッカー・任意でClaude直接）
 route("#/about", "arena", viewAbout);
