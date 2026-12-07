@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "signals": [
     {
-      "ticker": "4967.T",
-      "name": "小林製薬",
+      "ticker": "9008.T",
+      "name": "京王電鉄",
       "direction": "BUY",
-      "prev_close": 6234.0,
-      "limit_price": 6290,
-      "days_cover": 0.35032311374211406,
-      "rsi": 31.0,
-      "deviation": -9.06,
-      "vol_ratio": 2.19,
-      "range_ratio": 2.38,
-      "turnover": 3356467200.0
+      "prev_close": 731.0,
+      "limit_price": 738,
+      "days_cover": 0.8188330055951519,
+      "rsi": 41.77,
+      "deviation": -3.53,
+      "vol_ratio": 1.98,
+      "range_ratio": 1.64,
+      "turnover": 3055129240.0
     }
   ]
 }

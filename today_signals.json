@@ -1,12 +1,4 @@
 {
-  "date": "2026-12-07",
-  "signals": [
-    {
-      "ticker": "4967.T",
-      "name": "小林製薬",
-      "direction": "BUY",
-      "prev_close": 6234.0,
-      "limit_price": 6290
-    }
-  ]
+  "date": "2026-12-08",
+  "signals": []
 }
