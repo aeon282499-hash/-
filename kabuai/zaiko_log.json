@@ -1839,5 +1839,107 @@
   ],
   "made": "2026-12-06T18:05:39+09:00",
   "sent": false
+ },
+ "2026-12-08": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4260",
+    "name": "ハイブリッドテクノロジー",
+    "close": 280.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/8",
+     "stale": false,
+     "fee_pct": 0.61,
+     "day_ok": true,
+     "max_sh": 200000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 619.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/8",
+     "stale": false,
+     "fee_pct": 0.16,
+     "day_ok": true,
+     "max_sh": 110000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3929",
+    "name": "ソーシャルワイヤー",
+    "close": 245.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/8",
+     "stale": false,
+     "fee_pct": 0.41,
+     "day_ok": true,
+     "max_sh": 230000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "657A",
+    "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+    "close": 511.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/8",
+     "stale": false,
+     "fee_pct": 0.33,
+     "day_ok": true,
+     "max_sh": 130000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-07T18:45:03+09:00",
+  "sent": false
  }
 }
