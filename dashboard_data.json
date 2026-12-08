@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 08:17:09",
+  "generated_at": "2026-12-08 17:20:07",
   "date": "2026-12-08",
   "tier_summary": {
     "S": 0,
@@ -15,7 +15,7 @@
     "AVGO": -2.19,
     "CRWD": -8.17,
     "GEV": -6.85,
-    "GOOGL": 0.83,
+    "GOOGL": 0.9,
     "IONQ": 0.71,
     "KLAC": -3.76,
     "LRCX": -3.09,
@@ -141,7 +141,7 @@
         "NVDA"
       ],
       "policy": "",
-      "us_tailwind": 0.26
+      "us_tailwind": 0.27
     },
     {
       "theme": "フィジカルAI_産業ロボFA",
@@ -518,7 +518,7 @@
         "AMZN"
       ],
       "policy": "",
-      "us_tailwind": -0.98
+      "us_tailwind": -0.96
     },
     {
       "theme": "宇宙",
@@ -589,7 +589,7 @@
         "GOOGL"
       ],
       "policy": "",
-      "us_tailwind": -0.8
+      "us_tailwind": -0.78
     }
   ],
   "stocks": [
@@ -1405,7 +1405,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": 0.26,
+      "us_tailwind": 0.27,
       "score": 50.2,
       "tier": "B",
       "init_stars": 3,
@@ -2026,7 +2026,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": 0.26,
+      "us_tailwind": 0.27,
       "score": 45.2,
       "tier": "B",
       "init_stars": 3,
@@ -2567,7 +2567,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": 0.26,
+      "us_tailwind": 0.27,
       "score": 42.2,
       "tier": "C",
       "init_stars": 3,
@@ -4150,7 +4150,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "us_tailwind": -0.98,
+      "us_tailwind": -0.96,
       "score": 28.0,
       "tier": "C",
       "init_stars": 3,
