@@ -1,11 +1,4 @@
 {
-  "date": "2026-12-08",
-  "signals": [
-    {
-      "ticker": "4684.T",
-      "name": "オービック",
-      "direction": "SELL",
-      "prev_close": 6889.0
-    }
-  ]
+  "date": "2026-12-09",
+  "signals": []
 }

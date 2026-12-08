@@ -1,20 +1,4 @@
 {
-  "date": "2026-12-08",
-  "signals": [
-    {
-      "ticker": "3349.T",
-      "name": "コスモス薬品",
-      "direction": "BUY",
-      "prev_close": 5915.0,
-      "limit_price": 5970,
-      "days_cover": 0.44796883132520104,
-      "vt5": 1.017,
-      "updn_vol": 0.993,
-      "rsi": 40.65,
-      "deviation": -4.32,
-      "vol_ratio": 1.06,
-      "range_ratio": 1.72,
-      "turnover": 2832102000.0
-    }
-  ]
+  "date": "2026-12-09",
+  "signals": []
 }

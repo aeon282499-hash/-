@@ -1,18 +1,4 @@
 {
-  "date": "2026-12-08",
-  "signals": [
-    {
-      "ticker": "9008.T",
-      "name": "京王電鉄",
-      "direction": "BUY",
-      "prev_close": 731.0,
-      "limit_price": 738,
-      "days_cover": 0.8188330055951519,
-      "rsi": 41.77,
-      "deviation": -3.53,
-      "vol_ratio": 1.98,
-      "range_ratio": 1.64,
-      "turnover": 3055129240.0
-    }
-  ]
+  "date": "2026-12-09",
+  "signals": []
 }
