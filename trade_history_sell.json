@@ -329,6 +329,16 @@
       "close": 7187.0,
       "pnl": -2.26,
       "win": false
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "4684.T",
+      "name": "オービック",
+      "direction": "SELL",
+      "open": 6789.0,
+      "close": 6755.0,
+      "pnl": 0.5,
+      "win": true
     }
   ]
 }
