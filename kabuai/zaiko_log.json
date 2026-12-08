@@ -1941,5 +1941,126 @@
   ],
   "made": "2026-12-08T10:58:15+09:00",
   "sent": false
+ },
+ "2026-12-09": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "462A",
+    "name": "ＦＵＮＤＩＮＮＯ",
+    "close": 212.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/9",
+     "stale": false,
+     "fee_pct": 0.47,
+     "day_ok": true,
+     "max_sh": 310000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4260",
+    "name": "ハイブリッドテクノロジー",
+    "close": 334.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 2.7,
+     "day": "12/9",
+     "stale": false,
+     "fee_pct": 0.81,
+     "day_ok": true,
+     "max_sh": 180000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4238",
+    "name": "ミライアル",
+    "close": 1958.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/9",
+     "stale": false,
+     "fee_pct": 0.05,
+     "day_ok": true,
+     "max_sh": 40000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 719.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 3.7,
+     "day": "12/9",
+     "stale": false,
+     "fee_pct": 0.51,
+     "day_ok": true,
+     "max_sh": 90000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6522",
+    "name": "アスタリスク",
+    "close": 761.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-08T18:45:02+09:00",
+  "sent": false
  }
 }

@@ -6071,6 +6071,256 @@
    },
    "tob_out": [],
    "own_sent": true
+  },
+  "2026-12-09": {
+   "asof": "2026-12-08",
+   "trade_day": "2026-12-09",
+   "made": "2026-12-08 18:09",
+   "n_cand": 16,
+   "rule_a": {
+    "code": "4260",
+    "code5": "42600",
+    "name": "ハイブリッドテクノロジー",
+    "mkt": "グロース",
+    "close": 334.0,
+    "ret1": 0.19285714285714284,
+    "va": 2542412300.0,
+    "rank_all": 1,
+    "score": 3.81,
+    "ul1": 414.0,
+    "strong": true,
+    "vol20": 0.1217,
+    "dev25": 0.6145,
+    "rng": 0.325,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "4260",
+     "code5": "42600",
+     "name": "ハイブリッドテクノロジー",
+     "mkt": "グロース",
+     "close": 334.0,
+     "ret1": 0.19285714285714284,
+     "va": 2542412300.0,
+     "rank_all": 1,
+     "score": 3.81,
+     "ul1": 414.0,
+     "strong": true,
+     "vol20": 0.1217,
+     "dev25": 0.6145,
+     "rng": 0.325,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3858",
+     "code5": "38580",
+     "name": "ユビキタスＡＩ",
+     "mkt": "スタンダード",
+     "close": 719.0,
+     "ret1": 0.16155088852988686,
+     "va": 5592721400.0,
+     "rank_all": 2,
+     "score": 3.38,
+     "ul1": 869.0,
+     "strong": false,
+     "vol20": 0.1015,
+     "dev25": 0.7002,
+     "rng": 0.2197,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "462A",
+     "code5": "462A0",
+     "name": "ＦＵＮＤＩＮＮＯ",
+     "mkt": "グロース",
+     "close": 212.0,
+     "ret1": 0.308641975308642,
+     "va": 469367100.0,
+     "rank_all": 3,
+     "score": 3.12,
+     "ul1": 292.0,
+     "strong": true,
+     "vol20": 0.0926,
+     "dev25": 0.2067,
+     "rng": 0.2284,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3111",
+     "code5": "31110",
+     "name": "オーミケンシ",
+     "mkt": "スタンダード",
+     "close": 241.0,
+     "ret1": 0.14761904761904754,
+     "va": 919964500.0,
+     "rank_all": 4,
+     "score": 3.06,
+     "ul1": 321.0,
+     "strong": false,
+     "vol20": 0.0775,
+     "dev25": 0.4345,
+     "rng": 0.2333,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "281A",
+     "code5": "281A0",
+     "name": "インフォメティス",
+     "mkt": "グロース",
+     "close": 440.0,
+     "ret1": 0.1282051282051282,
+     "va": 467760100.0,
+     "rank_all": 5,
+     "score": 2.81,
+     "ul1": 520.0,
+     "strong": false,
+     "vol20": 0.1052,
+     "dev25": 0.3961,
+     "rng": 0.1846,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [],
+    "n_loan17": 0
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "462A",
+      "name": "ＦＵＮＤＩＮＮＯ",
+      "close": 212.0,
+      "ret1": 0.308641975308642,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "4260",
+      "name": "ハイブリッドテクノロジー",
+      "close": 334.0,
+      "ret1": 0.19285714285714284,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "4238",
+      "name": "ミライアル",
+      "close": 1958.0,
+      "ret1": 0.18022905364677522,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": true
+     },
+     {
+      "rank": 4,
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close": 719.0,
+      "ret1": 0.16155088852988686,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "6522",
+      "name": "アスタリスク",
+      "close": 761.0,
+      "ret1": 0.15128593040847194,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": true,
+      "earn": false
+     }
+    ],
+    "n_cand": 16
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "4249": "売出価格等の決定に関するお知らせ",
+    "195A": "第三者割当による新株式発行並びに主要株主、 主要株主である筆頭株主及びその他の関",
+    "6081": "資本業務提携、第三者割当による新株式及び第25回新株予約権の発行、主要株主及び主",
+    "8103": "株式の売出し並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+    "8783": "上場株式のトレーディングによる営業外収益の計上並びに引受新株予約権の一部行使に関",
+    "9658": "資本業務提携契約の締結、第三者割当による新株式の発行及び主要株主である筆頭株主の",
+    "2164": "(開示事項の経過)当社第12回B新株予約権の一部取得(当社普通株式の発行を対価と",
+    "4582": "第三者割当により発行された第70回新株予約権(行使価額修正条項付)の大量行使に関",
+    "4882": "第三者割当による第31回新株予約権(行使価額修正条項付)の発行に係る払込完了に関",
+    "5033": "当社従業員に対するストックオプション(新株予約権)の発行内容確定に関するお知らせ",
+    "3083": "第9回新株予約権(行使価額固定型)に係る行使停止指定の通知に関するお知らせ",
+    "9889": "売出価格等の決定に関するお知らせ",
+    "1762": "売出価格等の決定に関するお知らせ",
+    "8006": "売出価格等の決定に関するお知らせ",
+    "6537": "第三者割当による第15回新株予約権の発行に関するお知らせ",
+    "3484": "(開示事項の経過)第3回新株予約権(行使価額修正条項及び停止要請条項付)の取得及",
+    "4444": "第三者割当による第3回新株予約権及び第4回新株予約権(固定行使価額型)の払込完了",
+    "7064": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
+    "7603": "新株予約権の行使価額の調整に関するお知らせ",
+    "9221": "第三者割当による新株式発行に係る払込完了に関するお知らせ",
+    "9621": "株式の売出しに関するお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true
   }
  },
  "scores": {
@@ -10335,6 +10585,227 @@
       "close": 980.0,
       "high": 1008.0,
       "yen": -11800,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   }
+  },
+  "2026-12-08": {
+   "trade_day": "2026-12-08",
+   "asof": "2026-12-07",
+   "made": "2026-12-08 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4260",
+     "name": "ハイブリッドテクノロジー",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 300.0,
+       "shares": 1100,
+       "sell": 300.0
+      },
+      {
+       "lim": 314.0,
+       "shares": 500,
+       "sell": 314.0
+      }
+     ],
+     "open": 272.0,
+     "close": 334.0,
+     "high": 345.0,
+     "status": "約定",
+     "yen": -47400,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3858",
+     "name": "ユビキタスＡＩ",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 663.0,
+       "shares": 500,
+       "sell": 663.0
+      },
+      {
+       "lim": 694.0,
+       "shares": 200,
+       "sell": 694.0
+      }
+     ],
+     "open": 589.0,
+     "close": 719.0,
+     "high": 719.0,
+     "status": "約定",
+     "yen": -33000,
+     "sclose": true
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4395",
+     "name": "アクリート",
+     "rank_all": 3,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 935.0,
+     "close": 966.0,
+     "high": 1088.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "657A",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "rank_all": 4,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 547.0,
+       "shares": 600,
+       "sell": null
+      },
+      {
+       "lim": 573.0,
+       "shares": 200,
+       "sell": null
+      }
+     ],
+     "open": 517.0,
+     "close": 495.0,
+     "high": 520.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3929",
+     "name": "ソーシャルワイヤー",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 234.0,
+     "close": 251.0,
+     "high": 264.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-08",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "4260",
+      "name": "ハイブリッドテクノロジー",
+      "close_prev": 280.0,
+      "legs": [
+       {
+        "lim": 300.0,
+        "shares": 300,
+        "sell": 300.0,
+        "pct": -11.333333333333332
+       },
+       {
+        "lim": 322.0,
+        "shares": 700,
+        "sell": 322.0,
+        "pct": -3.7267080745341614
+       }
+      ],
+      "status": "約定",
+      "open": 272.0,
+      "close": 334.0,
+      "high": 345.0,
+      "yen": -18600,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close_prev": 619.0,
+      "legs": [
+       {
+        "lim": 663.0,
+        "shares": 200,
+        "sell": 663.0,
+        "pct": -8.446455505279035
+       },
+       {
+        "lim": 712.0,
+        "shares": 400,
+        "sell": 712.0,
+        "pct": -0.9831460674157303
+       }
+      ],
+      "status": "約定",
+      "open": 589.0,
+      "close": 719.0,
+      "high": 719.0,
+      "yen": -14000,
+      "sclose": true
+     },
+     {
+      "kind": "3本",
+      "code": "3929",
+      "name": "ソーシャルワイヤー",
+      "close_prev": 245.0,
+      "legs": [
+       {
+        "lim": 263.0,
+        "shares": 300,
+        "sell": 263.0,
+        "pct": 4.562737642585551
+       },
+       {
+        "lim": 275.0,
+        "shares": 600,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 234.0,
+      "close": 251.0,
+      "high": 264.0,
+      "yen": 3600,
+      "sclose": false
+     },
+     {
+      "kind": "友達",
+      "code": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+      "close_prev": 511.0,
+      "legs": [
+       {
+        "lim": 547.0,
+        "shares": 300,
+        "sell": null
+       },
+       {
+        "lim": 573.0,
+        "shares": 500,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 517.0,
+      "close": 495.0,
+      "high": 520.0,
+      "yen": 0,
       "sclose": false
      }
     ],
