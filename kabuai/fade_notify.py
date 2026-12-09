@@ -18,6 +18,7 @@
         決算起因・日証金の停止/注意喚起は見送りにしない（小字に出すだけ）。FRIEND_V2_FROM で日付を切り替え（答え合わせも配信どおり）
 
 通知（Discord・環境変数 DISCORD_WEBHOOK_FADE_URL。URL はコード/ログに出さない）:
+  ※2026-12-09〜 友達chへの送信は停止（FRIEND_CH_STOP=True・本人「配信いらないとめて」）。本人chはそのまま。
   evening（毎営業日 18:45・2026-10-29 本人「18:45にかならず」）: 翌営業日の候補（コード/銘柄名/市場/終値/前日比/売買代金/順位/スコア/翌日の値幅上限/
                              制度信用で売れるか(貸借銘柄か)/日証金の規制）＋執行の一文
   score  （翌営業日 15:40）: 候補の 寄値→引値 の紙の損益（% と 50 万円換算の円）。売ったかどうかに関係なく毎日貯める
@@ -110,6 +111,10 @@ FRIEND_HIGH_FROM = "2026-11-11"
 #  検証(友達chの今の形・5年・悲観・張り付き込み): 貸借・売り禁でない 284本 年+11万 勝ち÷負け1.08 最悪−183万（ビューティ花壇）／
 #  外すと 年+417万→+406万 最大DD185万→115万 1銘柄の最悪−183万→−55万 負けた年0/6
 FRIEND_TAI_OUT_FROM = "2026-11-18"
+# 2026-12-09 本人（12/09分の友達版を貼って）「配信いらないとめて」: 友達ch(DISCORD_WEBHOOK_FADE_URL)には何も送らない（計画・答え合わせ・🚨とも）。
+#  計画と答え合わせの計算・台帳はそのまま（本人chの「友達chの銘柄」も今までどおり）。送信済みの印は本人chが届いたかで立てる（二重送信を防ぐ）。
+#  🚨（日足が無くて計画を作れない）は本人chへ。戻すときは False。
+FRIEND_CH_STOP = True
 RULE_LINE_V2 = ("前日終値+7%に約33万＋+12%に約17万の当日中指値で空売り → 約定した分は引け成行で買い戻し。損切り・利確なし。"
                 "届かなかった段は引けで消える。寄りがS高張り付き（寄値＝値幅上限）なら取消。"
                 "1本50万（2段に分けられない値段は+7%に50万一発）。1〜5位のうち+17%未満・100株で50万超は見送り（繰り上げない）。"
@@ -1595,6 +1600,9 @@ def score_payload(score: dict, ledger: dict) -> dict:
 
 # ───────────────────────── Discord / 台帳 ─────────────────────────
 def post_discord(payload: dict, dry_run: bool) -> bool:
+    if FRIEND_CH_STOP:   # 2026-12-09 本人「配信いらないとめて」＝友達chには何も送らない
+        log("友達chは停止中（FRIEND_CH_STOP）→ 送らない")
+        return False
     hook = os.getenv("DISCORD_WEBHOOK_FADE_URL", "").strip()
     if dry_run or not hook:
         print("---- 送信内容（dry-run / webhook未設定）----")
@@ -1646,7 +1654,11 @@ def run_evening(day: date, dry_run: bool, force: bool) -> int:
         msg = f"🚨 日足が {last:%m/%d} までしか無く {day:%m/%d} 分がありません（J-Quants 未公開か取得失敗）。{trade_day:%m/%d} の計画は作りません"
         log(msg)
         if not dry_run:
-            post_discord({"content": msg}, dry_run)
+            if FRIEND_CH_STOP:   # 2026-12-09〜 友達chは止めたので本人chへ
+                _post_hook(OWN_WEBHOOK_ENV, {"embeds": [{"title": "🚨 売りフェード 計画なし", "description": msg, "color": 0xE03131}]},
+                           dry_run, "本人ch 🚨")
+            else:
+                post_discord({"content": msg}, dry_run)
         return 1
     try:
         master = load_master()
@@ -1708,9 +1720,12 @@ def run_evening(day: date, dry_run: bool, force: bool) -> int:
         if now < at:
             log(f"{hold} まで待ってから送信")
             time.sleep((at - now).total_seconds())
-    sent = post_discord(payload, dry_run)
-    plan["sent"] = bool(sent)
+    sent = post_discord(payload, dry_run)          # FRIEND_CH_STOP なら送らない
     plan["own_sent"] = post_own(plan, dry_run)
+    # 送信済みの印（次の回・PC予備の skip に使う）: 友達chを止めている間は本人chが届いたかで立てる
+    plan["sent"] = bool(plan["own_sent"]) if FRIEND_CH_STOP else bool(sent)
+    if FRIEND_CH_STOP:
+        plan["friend_stop"] = True
     if not dry_run:
         led["plans"][trade_day.isoformat()] = plan
         save_ledger(led)
@@ -1749,10 +1764,14 @@ def run_score(day: date, dry_run: bool, force: bool) -> int:
         led["scores"][day.isoformat()] = score      # 通算に今日を含めてから本文を作る
     led_view = led if not dry_run else {**led, "scores": {**led.get("scores", {}), day.isoformat(): score}}
     payload = score_payload(score, led_view)
-    sent = post_discord(payload, dry_run)
+    sent = post_discord(payload, dry_run)          # FRIEND_CH_STOP なら送らない
     score["sent"] = bool(sent)
     if score.get("own"):
         score["own"]["sent"] = _post_hook(OWN_WEBHOOK_ENV, own_score_payload(score["own"], led_view), dry_run, "本人ch答え合わせ")
+    if FRIEND_CH_STOP:
+        # 送信済みの印（catch_up が毎晩やり直さないように）: 本人chの答え合わせが届いたか・本人chの分が無い日は済み
+        score["sent"] = bool(score["own"]["sent"]) if score.get("own") else True
+        score["friend_stop"] = True
     if not dry_run:
         led["scores"][day.isoformat()] = score
         save_ledger(led)
