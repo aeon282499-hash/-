@@ -2062,5 +2062,78 @@
   ],
   "made": "2026-12-09T08:31:37+09:00",
   "sent": false
+ },
+ "2026-12-10": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4582",
+    "name": "シンバイオ製薬",
+    "close": 105.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "9425",
+    "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+    "close": 173.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/10",
+     "stale": false,
+     "fee_pct": 0.58,
+     "day_ok": true,
+     "max_sh": 350000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6838",
+    "name": "多摩川ホールディングス",
+    "close": 1149.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 2.7,
+     "day": "12/10",
+     "stale": false,
+     "fee_pct": 0.23,
+     "day_ok": true,
+     "max_sh": 60000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-09T18:45:02+09:00",
+  "sent": false
  }
 }

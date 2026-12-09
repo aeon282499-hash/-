@@ -6321,6 +6321,231 @@
    },
    "tob_out": [],
    "own_sent": true
+  },
+  "2026-12-10": {
+   "asof": "2026-12-09",
+   "trade_day": "2026-12-10",
+   "made": "2026-12-09 18:09",
+   "n_cand": 5,
+   "rule_a": {
+    "code": "4582",
+    "code5": "45820",
+    "name": "シンバイオ製薬",
+    "mkt": "グロース",
+    "close": 105.0,
+    "ret1": 0.34615384615384626,
+    "va": 8056491700.0,
+    "rank_all": 1,
+    "score": 4.0,
+    "ul1": 155.0,
+    "strong": true,
+    "vol20": 0.1446,
+    "dev25": 0.4182,
+    "rng": 0.4359,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "4582",
+     "code5": "45820",
+     "name": "シンバイオ製薬",
+     "mkt": "グロース",
+     "close": 105.0,
+     "ret1": 0.34615384615384626,
+     "va": 8056491700.0,
+     "rank_all": 1,
+     "score": 4.0,
+     "ul1": 155.0,
+     "strong": true,
+     "vol20": 0.1446,
+     "dev25": 0.4182,
+     "rng": 0.4359,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "9425",
+     "code5": "94250",
+     "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+     "mkt": "スタンダード",
+     "close": 173.0,
+     "ret1": 0.15333333333333332,
+     "va": 342703700.0,
+     "rank_all": 2,
+     "score": 3.2,
+     "ul1": 223.0,
+     "strong": false,
+     "vol20": 0.0818,
+     "dev25": 0.33,
+     "rng": 0.1933,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "338A",
+     "code5": "338A0",
+     "name": "ＺｅｎｍｕＴｅｃｈ",
+     "mkt": "グロース",
+     "close": 4395.0,
+     "ret1": 0.12692307692307692,
+     "va": 4584322500.0,
+     "rank_all": 3,
+     "score": 2.0,
+     "ul1": 5095.0,
+     "strong": false,
+     "vol20": 0.0667,
+     "dev25": 0.2317,
+     "rng": 0.1718,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "6838",
+     "code5": "68380",
+     "name": "多摩川ホールディングス",
+     "mkt": "スタンダード",
+     "close": 1149.0,
+     "ret1": 0.1501501501501501,
+     "va": 5087573100.0,
+     "rank_all": 4,
+     "score": 2.0,
+     "ul1": 1449.0,
+     "strong": false,
+     "vol20": 0.0579,
+     "dev25": 0.2187,
+     "rng": 0.1772,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "6594",
+     "code5": "65940",
+     "name": "ニデック",
+     "mkt": "プライム",
+     "close": 1714.0,
+     "ret1": 0.08412397216951306,
+     "va": 16446748900.0,
+     "rank_all": 5,
+     "score": 0.8,
+     "ul1": 2114.0,
+     "strong": false,
+     "vol20": 0.0332,
+     "dev25": 0.0276,
+     "rng": 0.0791,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [],
+    "n_loan17": 0
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close": 105.0,
+      "ret1": 0.34615384615384626,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "9425",
+      "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+      "close": 173.0,
+      "ret1": 0.15333333333333332,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "6838",
+      "name": "多摩川ホールディングス",
+      "close": 1149.0,
+      "ret1": 0.1501501501501501,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 5
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "3121": "第三者割当による第19回新株予約権の発行に関するお知らせ",
+    "9235": "第三者割当による新株式、第11回新株予約権及び第12回新株予約権の発行並びに筆頭",
+    "9878": "第三者割当による第20・21回新株予約権発行及び買取契約締結、第7回乃至第14回",
+    "298A": "第三者割当による新株式の発行に関するお知らせ",
+    "4599": "譲渡制限付株式報酬としての新株式の発行の払込完了に関するお知らせ",
+    "7682": "譲渡制限付株式報酬としての新株式の発行の払込完了に関するお知らせ",
+    "8848": "株式併合、単元株式数の定めの廃止、定款の一部変更、特定の株主からの自己株式取得、",
+    "4249": "売出価格等の決定に関するお知らせ",
+    "195A": "第三者割当による新株式発行並びに主要株主、 主要株主である筆頭株主及びその他の関",
+    "6081": "資本業務提携、第三者割当による新株式及び第25回新株予約権の発行、主要株主及び主",
+    "8103": "株式の売出し並びに主要株主及び主要株主である筆頭株主の異動に関するお知らせ",
+    "8783": "上場株式のトレーディングによる営業外収益の計上並びに引受新株予約権の一部行使に関",
+    "9658": "資本業務提携契約の締結、第三者割当による新株式の発行及び主要株主である筆頭株主の",
+    "2164": "(開示事項の経過)当社第12回B新株予約権の一部取得(当社普通株式の発行を対価と",
+    "4582": "第三者割当により発行された第70回新株予約権(行使価額修正条項付)の大量行使に関",
+    "4882": "第三者割当による第31回新株予約権(行使価額修正条項付)の発行に係る払込完了に関",
+    "5033": "当社従業員に対するストックオプション(新株予約権)の発行内容確定に関するお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -10811,6 +11036,236 @@
     ],
     "sent": true
    }
+  },
+  "2026-12-09": {
+   "trade_day": "2026-12-09",
+   "asof": "2026-12-08",
+   "made": "2026-12-09 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4260",
+     "name": "ハイブリッドテクノロジー",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 358.0,
+       "shares": 900,
+       "sell": 358.0
+      },
+      {
+       "lim": 375.0,
+       "shares": 400,
+       "sell": null
+      }
+     ],
+     "open": 350.0,
+     "close": 270.0,
+     "high": 375.0,
+     "status": "約定",
+     "yen": 79200,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3858",
+     "name": "ユビキタスＡＩ",
+     "rank_all": 2,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 764.0,
+     "close": 700.0,
+     "high": 825.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "462A",
+     "name": "ＦＵＮＤＩＮＮＯ",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 227.0,
+       "shares": 1400,
+       "sell": 252.0
+      },
+      {
+       "lim": 238.0,
+       "shares": 700,
+       "sell": 252.0
+      }
+     ],
+     "open": 252.0,
+     "close": 189.0,
+     "high": 261.0,
+     "status": "約定",
+     "yen": 132300,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3111",
+     "name": "オーミケンシ",
+     "rank_all": 4,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 234.0,
+     "close": 216.0,
+     "high": 235.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "281A",
+     "name": "インフォメティス",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 480.0,
+     "close": 430.0,
+     "high": 520.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-09",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "462A",
+      "name": "ＦＵＮＤＩＮＮＯ",
+      "close_prev": 212.0,
+      "legs": [
+       {
+        "lim": 227.0,
+        "shares": 100,
+        "sell": 252.0,
+        "pct": 25.0
+       },
+       {
+        "lim": 244.0,
+        "shares": 300,
+        "sell": 252.0,
+        "pct": 25.0
+       }
+      ],
+      "status": "約定",
+      "open": 252.0,
+      "close": 189.0,
+      "high": 261.0,
+      "yen": 25200,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4260",
+      "name": "ハイブリッドテクノロジー",
+      "close_prev": 334.0,
+      "legs": [
+       {
+        "lim": 358.0,
+        "shares": 200,
+        "sell": 358.0,
+        "pct": 24.581005586592177
+       },
+       {
+        "lim": 385.0,
+        "shares": 400,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 350.0,
+      "close": 270.0,
+      "high": 375.0,
+      "yen": 17600,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4238",
+      "name": "ミライアル",
+      "close_prev": 1958.0,
+      "legs": [
+       {
+        "lim": 2193.0,
+        "shares": 100,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 1964.0,
+      "close": 1822.0,
+      "high": 1978.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close_prev": 719.0,
+      "legs": [
+       {
+        "lim": 770.0,
+        "shares": 100,
+        "sell": 770.0,
+        "pct": 9.090909090909092
+       },
+       {
+        "lim": 806.0,
+        "shares": 200,
+        "sell": 806.0,
+        "pct": 13.151364764267989
+       }
+      ],
+      "status": "約定",
+      "open": 764.0,
+      "close": 700.0,
+      "high": 825.0,
+      "yen": 28200,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "6522",
+      "name": "アスタリスク",
+      "close_prev": 761.0,
+      "legs": [
+       {
+        "lim": 815.0,
+        "shares": 100,
+        "sell": 850.0,
+        "pct": 10.588235294117647
+       },
+       {
+        "lim": 853.0,
+        "shares": 100,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 850.0,
+      "close": 760.0,
+      "high": 850.0,
+      "yen": 9000,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
   }
  }
 }
