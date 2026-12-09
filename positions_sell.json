@@ -537,9 +537,9 @@
     "limit_price": null,
     "entry_open": 6789.0,
     "status": "open",
-    "hold_days": 1,
+    "hold_days": 2,
     "pnl_pct": null,
-    "unrealized_pnl": 0.501,
+    "unrealized_pnl": -0.972,
     "exit_type": null,
     "exit_date": null
   }
