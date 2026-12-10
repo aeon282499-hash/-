@@ -6546,6 +6546,231 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-11": {
+   "asof": "2026-12-10",
+   "trade_day": "2026-12-11",
+   "made": "2026-12-10 18:09",
+   "n_cand": 13,
+   "rule_a": {
+    "code": "281A",
+    "code5": "281A0",
+    "name": "インフォメティス",
+    "mkt": "グロース",
+    "close": 510.0,
+    "ret1": 0.18604651162790709,
+    "va": 3309789400.0,
+    "rank_all": 1,
+    "score": 3.83,
+    "ul1": 610.0,
+    "strong": true,
+    "vol20": 0.1117,
+    "dev25": 0.5536,
+    "rng": 0.2093,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": true,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "281A",
+     "code5": "281A0",
+     "name": "インフォメティス",
+     "mkt": "グロース",
+     "close": 510.0,
+     "ret1": 0.18604651162790709,
+     "va": 3309789400.0,
+     "rank_all": 1,
+     "score": 3.83,
+     "ul1": 610.0,
+     "strong": true,
+     "vol20": 0.1117,
+     "dev25": 0.5536,
+     "rng": 0.2093,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3111",
+     "code5": "31110",
+     "name": "オーミケンシ",
+     "mkt": "スタンダード",
+     "close": 238.0,
+     "ret1": 0.10185185185185186,
+     "va": 396140300.0,
+     "rank_all": 2,
+     "score": 3.05,
+     "ul1": 318.0,
+     "strong": false,
+     "vol20": 0.0845,
+     "dev25": 0.3789,
+     "rng": 0.1852,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [
+      "決算起因"
+     ],
+     "tob": false
+    },
+    {
+     "code": "4598",
+     "code5": "45980",
+     "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+     "mkt": "グロース",
+     "close": 100.0,
+     "ret1": 0.08695652173913038,
+     "va": 540695000.0,
+     "rank_all": 3,
+     "score": 2.74,
+     "ul1": 150.0,
+     "strong": false,
+     "vol20": 0.1621,
+     "dev25": 0.3014,
+     "rng": 0.1848,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "657A",
+     "code5": "657A0",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "mkt": "グロース",
+     "close": 559.0,
+     "ret1": 0.10474308300395263,
+     "va": 1512098000.0,
+     "rank_all": 4,
+     "score": 2.62,
+     "ul1": 659.0,
+     "strong": false,
+     "vol20": null,
+     "dev25": null,
+     "rng": 0.1462,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [
+      "決算起因"
+     ],
+     "tob": false
+    },
+    {
+     "code": "4586",
+     "code5": "45860",
+     "name": "メドレックス",
+     "mkt": "スタンダード",
+     "close": 104.0,
+     "ret1": 0.08333333333333326,
+     "va": 635781400.0,
+     "rank_all": 5,
+     "score": 2.45,
+     "ul1": 154.0,
+     "strong": false,
+     "vol20": 0.2107,
+     "dev25": 0.3238,
+     "rng": 0.1042,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": true,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "5032",
+      "name": "ＡＮＹＣＯＬＯＲ",
+      "close": 3400.0,
+      "ret1": 0.17241379310344818,
+      "jsf_stop": false,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 1
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "281A",
+      "name": "インフォメティス",
+      "close": 510.0,
+      "ret1": 0.18604651162790709,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "5032",
+      "name": "ＡＮＹＣＯＬＯＲ",
+      "close": 3400.0,
+      "ret1": 0.17241379310344818,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": true
+     }
+    ],
+    "n_cand": 13
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "4596": "ストックオプション(新株予約権)の発行内容確定に関するお知らせ",
+    "9519": "売出価格等の決定に関するお知らせ",
+    "6072": "第2回無担保普通社債の発行、買取契約の締結、第8回新株予約権の資金使途変更及び株",
+    "4088": "伊藤忠商事株式会社との資本業務提携、同社を割当先とする第三者割当による新株式の発",
+    "8518": "2024年6月払込の第三者割当増資による調達資金の支出時期の変更に関するお知らせ",
+    "3750": "第三者割当による新株式の発行(現物出資(デット・エクイティ・スワップ))に関する",
+    "4582": "第三者割当により発行された第70回新株予約権(行使価額修正条項付)の行使完了及び",
+    "3121": "第三者割当による第19回新株予約権の発行に関するお知らせ",
+    "9235": "第三者割当による新株式、第11回新株予約権及び第12回新株予約権の発行並びに筆頭",
+    "9878": "第三者割当による第20・21回新株予約権発行及び買取契約締結、第7回乃至第14回",
+    "298A": "第三者割当による新株式の発行に関するお知らせ",
+    "4599": "譲渡制限付株式報酬としての新株式の発行の払込完了に関するお知らせ",
+    "7682": "譲渡制限付株式報酬としての新株式の発行の払込完了に関するお知らせ",
+    "8848": "株式併合、単元株式数の定めの廃止、定款の一部変更、特定の株主からの自己株式取得、"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -11260,6 +11485,146 @@
       "close": 760.0,
       "high": 850.0,
       "yen": 9000,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-10": {
+   "trade_day": "2026-12-10",
+   "asof": "2026-12-09",
+   "made": "2026-12-10 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4582",
+     "name": "シンバイオ製薬",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 113.0,
+       "shares": 2900,
+       "sell": 113.0
+      },
+      {
+       "lim": 118.0,
+       "shares": 1400,
+       "sell": 118.0
+      }
+     ],
+     "open": 96.0,
+     "close": 102.0,
+     "high": 123.0,
+     "status": "約定",
+     "yen": 54300,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "9425",
+     "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+     "rank_all": 2,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 173.0,
+     "close": 163.0,
+     "high": 173.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "338A",
+     "name": "ＺｅｎｍｕＴｅｃｈ",
+     "rank_all": 3,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 4185.0,
+     "close": 4030.0,
+     "high": 4340.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6838",
+     "name": "多摩川ホールディングス",
+     "rank_all": 4,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 1125.0,
+     "close": 1061.0,
+     "high": 1235.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6594",
+     "name": "ニデック",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 1741.0,
+     "close": 1763.0,
+     "high": 1799.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-10",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "9425",
+      "name": "ＲｅＹｕｕ　Ｊａｐａｎ",
+      "close_prev": 173.0,
+      "legs": [
+       {
+        "lim": 186.0,
+        "shares": 300,
+        "sell": null
+       },
+       {
+        "lim": 199.0,
+        "shares": 500,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 173.0,
+      "close": 163.0,
+      "high": 173.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "6838",
+      "name": "多摩川ホールディングス",
+      "close_prev": 1149.0,
+      "legs": [
+       {
+        "lim": 1287.0,
+        "shares": 100,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 1125.0,
+      "close": 1061.0,
+      "high": 1235.0,
+      "yen": 0,
       "sclose": false
      }
     ],

@@ -2135,5 +2135,54 @@
   ],
   "made": "2026-12-10T11:59:01+09:00",
   "sent": false
+ },
+ "2026-12-11": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "281A",
+    "name": "インフォメティス",
+    "close": 510.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 2.7,
+     "day": "12/11",
+     "stale": false,
+     "fee_pct": 0.53,
+     "day_ok": true,
+     "max_sh": 130000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5032",
+    "name": "ＡＮＹＣＯＬＯＲ",
+    "close": 3400.0,
+    "seido": "○",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": true
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-10T18:45:02+09:00",
+  "sent": false
  }
 }
