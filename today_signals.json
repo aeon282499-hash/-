@@ -1,12 +1,19 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "signals": [
     {
-      "ticker": "3349.T",
-      "name": "コスモス薬品",
+      "ticker": "4751.T",
+      "name": "サイバーエージェント",
       "direction": "BUY",
-      "prev_close": 5727.0,
-      "limit_price": 5780
+      "prev_close": 1290.5,
+      "limit_price": 1303
+    },
+    {
+      "ticker": "9336.T",
+      "name": "大栄環境",
+      "direction": "BUY",
+      "prev_close": 3715.0,
+      "limit_price": 3750
     }
   ]
 }

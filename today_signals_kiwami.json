@@ -1,18 +1,31 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "signals": [
     {
-      "ticker": "3349.T",
-      "name": "コスモス薬品",
+      "ticker": "4751.T",
+      "name": "サイバーエージェント",
       "direction": "BUY",
-      "prev_close": 5727.0,
-      "limit_price": 5780,
-      "days_cover": 0.45173323495338086,
-      "rsi": 36.44,
-      "deviation": -6.97,
-      "vol_ratio": 1.15,
-      "range_ratio": 1.53,
-      "turnover": 2802547200.0
+      "prev_close": 1290.5,
+      "limit_price": 1303,
+      "days_cover": 0.5375124200172876,
+      "rsi": 43.64,
+      "deviation": -2.92,
+      "vol_ratio": 1.38,
+      "range_ratio": 1.54,
+      "turnover": 6780294400.0
+    },
+    {
+      "ticker": "9336.T",
+      "name": "大栄環境",
+      "direction": "BUY",
+      "prev_close": 3715.0,
+      "limit_price": 3750,
+      "days_cover": 0.1986931283842654,
+      "rsi": 44.52,
+      "deviation": -3.99,
+      "vol_ratio": 3.01,
+      "range_ratio": 1.04,
+      "turnover": 2200760000.0
     }
   ]
 }
