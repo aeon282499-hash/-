@@ -700,5 +700,20 @@
   "exec_open": 110.0,
   "exec_close": 106.0,
   "gap_pct": -0.9
+ },
+ {
+  "ticker": "4395.T",
+  "code": "4395",
+  "name": "アクリート",
+  "d0": "2026-12-09",
+  "close": 816.0,
+  "r1": -15.53,
+  "volx": 2.81,
+  "runup": 33.7,
+  "tov_oku": 6.9,
+  "ma5_up": true,
+  "loanable": "×",
+  "result_pct": null,
+  "result_yen": null
  }
 ]
