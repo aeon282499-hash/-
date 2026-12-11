@@ -6771,6 +6771,281 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-14": {
+   "asof": "2026-12-11",
+   "trade_day": "2026-12-14",
+   "made": "2026-12-11 18:09",
+   "n_cand": 9,
+   "rule_a": {
+    "code": "4582",
+    "code5": "45820",
+    "name": "シンバイオ製薬",
+    "mkt": "グロース",
+    "close": 123.0,
+    "ret1": 0.2058823529411764,
+    "va": 5097490200.0,
+    "rank_all": 1,
+    "score": 3.33,
+    "ul1": 173.0,
+    "strong": true,
+    "vol20": 0.1477,
+    "dev25": 0.5673,
+    "rng": 0.2451,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "4582",
+     "code5": "45820",
+     "name": "シンバイオ製薬",
+     "mkt": "グロース",
+     "close": 123.0,
+     "ret1": 0.2058823529411764,
+     "va": 5097490200.0,
+     "rank_all": 1,
+     "score": 3.33,
+     "ul1": 173.0,
+     "strong": true,
+     "vol20": 0.1477,
+     "dev25": 0.5673,
+     "rng": 0.2451,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4598",
+     "code5": "45980",
+     "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+     "mkt": "グロース",
+     "close": 121.0,
+     "ret1": 0.20999999999999996,
+     "va": 3758722400.0,
+     "rank_all": 2,
+     "score": 3.33,
+     "ul1": 171.0,
+     "strong": true,
+     "vol20": 0.165,
+     "dev25": 0.5332,
+     "rng": 0.23,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4438",
+     "code5": "44380",
+     "name": "Ｗｅｌｂｙ",
+     "mkt": "グロース",
+     "close": 346.0,
+     "ret1": 0.22695035460992918,
+     "va": 440843000.0,
+     "rank_all": 3,
+     "score": 3.11,
+     "ul1": 426.0,
+     "strong": true,
+     "vol20": 0.0609,
+     "dev25": 0.2607,
+     "rng": 0.2518,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "2216",
+     "code5": "22160",
+     "name": "カンロ",
+     "mkt": "スタンダード",
+     "close": 1450.0,
+     "ret1": 0.26086956521739135,
+     "va": 312765000.0,
+     "rank_all": 4,
+     "score": 2.44,
+     "ul1": 1750.0,
+     "strong": true,
+     "vol20": 0.0593,
+     "dev25": 0.3396,
+     "rng": 0.0,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "※ カンロ 注意喚起",
+     "reasons": [
+      "日証金注意喚起"
+     ],
+     "tob": false
+    },
+    {
+     "code": "215A",
+     "code5": "215A0",
+     "name": "タイミー",
+     "mkt": "グロース",
+     "close": 1615.0,
+     "ret1": 0.22813688212927752,
+     "va": 11012173200.0,
+     "rank_all": 5,
+     "score": 2.11,
+     "ul1": 2015.0,
+     "strong": true,
+     "vol20": 0.0581,
+     "dev25": 0.1999,
+     "rng": 0.035,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [
+      "決算起因"
+     ],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "2216",
+      "name": "カンロ",
+      "close": 1450.0,
+      "ret1": 0.26086956521739135,
+      "jsf_stop": false,
+      "jsf_warn": true
+     },
+     {
+      "rank": 2,
+      "code": "215A",
+      "name": "タイミー",
+      "close": 1615.0,
+      "ret1": 0.22813688212927752,
+      "jsf_stop": false,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 2
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "2216",
+      "name": "カンロ",
+      "close": 1450.0,
+      "ret1": 0.26086956521739135,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": true,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "215A",
+      "name": "タイミー",
+      "close": 1615.0,
+      "ret1": 0.22813688212927752,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": true
+     },
+     {
+      "rank": 3,
+      "code": "4438",
+      "name": "Ｗｅｌｂｙ",
+      "close": 346.0,
+      "ret1": 0.22695035460992918,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "4598",
+      "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+      "close": 121.0,
+      "ret1": 0.20999999999999996,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close": 123.0,
+      "ret1": 0.2058823529411764,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 9
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "6085": "第三者割当による第6回新株予約権(行使価額修正条項付)の発行、新株予約権の割当契",
+    "247A": "(開示事項の経過)第11回新株予約権(強制行使条項型有償ストック・オプション)の",
+    "462A": "希望退職者の募集結果及び特別損失の計上見込みに関するお知らせ",
+    "5572": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+    "9252": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "2114": "連結子会社(ユニテックフーズ株式会社)株式上場に伴う当社所有株式の一部売出しの条",
+    "249A": "発行価格及び売出価格の決定及びオーバーアロットメントによる売出しの売出株式数決定",
+    "218A": "第三者割当による新株式及び第8回新株予約権の発行に関する補足資料",
+    "1434": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "4176": "株式会社Laplasの株式取得(子会社化)及び第三者割当による自己株式の処分に関",
+    "6080": "募集新株予約権(有償ストック・オプション)の発行内容確定に関するお知らせ",
+    "7615": "第5回新株予約権(行使価額修正条項付)の取得及び消却の完了に関するお知らせ",
+    "8542": "第三者割当による第3回A種優先株式発行の払込完了、第2回A種優先株式の取得及び消",
+    "3903": "業績目標コミットメント型募集新株予約権(第25回新株予約権)の放棄及び消滅に関す",
+    "5619": "ストック・オプション(新株予約権)の発行に関するお知らせ",
+    "3779": "第三者割当引受による子会社の異動(子会社化)に関するお知らせ",
+    "3358": "第三者割当による新株式及び第6回新株予約権の発行並びに主要株主の異動に関するお知",
+    "4596": "ストックオプション(新株予約権)の発行内容確定に関するお知らせ",
+    "9519": "売出価格等の決定に関するお知らせ",
+    "6072": "第2回無担保普通社債の発行、買取契約の締結、第8回新株予約権の資金使途変更及び株",
+    "4088": "伊藤忠商事株式会社との資本業務提携、同社を割当先とする第三者割当による新株式の発",
+    "8518": "2024年6月払込の第三者割当増資による調達資金の支出時期の変更に関するお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -11624,6 +11899,127 @@
       "open": 1125.0,
       "close": 1061.0,
       "high": 1235.0,
+      "yen": 0,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-11": {
+   "trade_day": "2026-12-11",
+   "asof": "2026-12-10",
+   "made": "2026-12-11 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "281A",
+     "name": "インフォメティス",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 546.0,
+       "shares": 600,
+       "sell": null
+      },
+      {
+       "lim": 572.0,
+       "shares": 200,
+       "sell": null
+      }
+     ],
+     "open": 482.0,
+     "close": 421.0,
+     "high": 494.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3111",
+     "name": "オーミケンシ",
+     "rank_all": 2,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 243.0,
+     "close": 231.0,
+     "high": 269.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4598",
+     "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+     "rank_all": 3,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 110.0,
+     "close": 121.0,
+     "high": 128.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "657A",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "rank_all": 4,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 659.0,
+     "close": 659.0,
+     "high": 659.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4586",
+     "name": "メドレックス",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 102.0,
+     "close": 109.0,
+     "high": 113.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-11",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "281A",
+      "name": "インフォメティス",
+      "close_prev": 510.0,
+      "legs": [
+       {
+        "lim": 546.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 587.0,
+        "shares": 200,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 482.0,
+      "close": 421.0,
+      "high": 494.0,
       "yen": 0,
       "sclose": false
      }
