@@ -2289,6 +2289,26 @@
       "close": 5746.0,
       "pnl": 1.48,
       "win": true
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "4751.T",
+      "name": "サイバーエージェント",
+      "direction": "BUY",
+      "open": 1259.0,
+      "close": 1275.5,
+      "pnl": 1.31,
+      "win": true
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "9336.T",
+      "name": "大栄環境",
+      "direction": "BUY",
+      "open": 3685.0,
+      "close": 3630.0,
+      "pnl": -1.49,
+      "win": false
     }
   ]
 }
