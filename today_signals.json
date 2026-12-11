@@ -1,19 +1,12 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "signals": [
     {
-      "ticker": "4751.T",
-      "name": "サイバーエージェント",
+      "ticker": "5901.T",
+      "name": "東洋製罐グループホールディングス",
       "direction": "BUY",
-      "prev_close": 1290.5,
-      "limit_price": 1303
-    },
-    {
-      "ticker": "9336.T",
-      "name": "大栄環境",
-      "direction": "BUY",
-      "prev_close": 3715.0,
-      "limit_price": 3750
+      "prev_close": 4387.0,
+      "limit_price": 4430
     }
   ]
 }

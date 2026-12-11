@@ -1,20 +1,4 @@
 {
-  "date": "2026-12-11",
-  "signals": [
-    {
-      "ticker": "4751.T",
-      "name": "サイバーエージェント",
-      "direction": "BUY",
-      "prev_close": 1290.5,
-      "limit_price": 1303,
-      "days_cover": 0.5375124200172876,
-      "vt5": 1.034,
-      "updn_vol": 1.051,
-      "rsi": 43.64,
-      "deviation": -2.92,
-      "vol_ratio": 1.38,
-      "range_ratio": 1.54,
-      "turnover": 6780294400.0
-    }
-  ]
+  "date": "2026-12-14",
+  "signals": []
 }

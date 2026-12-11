@@ -1,41 +1,267 @@
 {
- "date": "2026-12-10",
- "target_date": "2026-12-11",
- "generated_at": "2026-12-10 18:21",
- "universe": 534,
+ "date": "2026-12-11",
+ "target_date": "2026-12-14",
+ "generated_at": "2026-12-11 18:20",
+ "universe": 578,
  "rows": [
   {
    "code": "3858",
    "name": "ユビキタスＡＩ",
-   "close": 685.0,
-   "chg": -2.14,
-   "gap": -2.14,
-   "range_pct": 25.14,
-   "atr_pct": 10.77,
-   "turnover_oku": 128.1,
-   "tov_ratio": 33.53,
-   "dev25": 54.85,
-   "r5": 56.04,
+   "close": 619.0,
+   "chg": -9.64,
+   "gap": 6.57,
+   "range_pct": 25.99,
+   "atr_pct": 13.48,
+   "turnover_oku": 85.9,
+   "tov_ratio": 22.49,
+   "dev25": 37.37,
+   "r5": 19.27,
    "shortable": "×",
    "sector": "情報･通信業",
    "materials": [],
    "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断",
     "代金6倍超＝本物の材料と過熱の両面"
    ],
-   "heat": 115.3
+   "heat": 108.8
+  },
+  {
+   "code": "1433",
+   "name": "ベステラ",
+   "close": 1260.0,
+   "chg": 13.82,
+   "gap": -0.54,
+   "range_pct": 15.36,
+   "atr_pct": 2.24,
+   "turnover_oku": 10.6,
+   "tov_ratio": 25.93,
+   "dev25": 11.8,
+   "r5": 12.0,
+   "shortable": "○",
+   "sector": "建設業",
+   "materials": [
+    {
+     "time": "12:00",
+     "kind": "優待",
+     "title": "株主優待制度の追加・拡充に関するお知らせ"
+    }
+   ],
+   "flags": [
+    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 103.1
+  },
+  {
+   "code": "3653",
+   "name": "モルフォ",
+   "close": 583.0,
+   "chg": -4.43,
+   "gap": -1.48,
+   "range_pct": 13.93,
+   "atr_pct": 8.01,
+   "turnover_oku": 3.8,
+   "tov_ratio": 11.87,
+   "dev25": -19.1,
+   "r5": -20.36,
+   "shortable": "○",
+   "sector": "情報･通信業",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "決算",
+     "title": "2026年10月期 決算短信〔日本基準〕（連結）"
+    }
+   ],
+   "flags": [
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 94.1
+  },
+  {
+   "code": "4498",
+   "name": "サイバートラスト",
+   "close": 2073.0,
+   "chg": -8.27,
+   "gap": -2.21,
+   "range_pct": 11.33,
+   "atr_pct": 11.52,
+   "turnover_oku": 114.7,
+   "tov_ratio": 7.29,
+   "dev25": 14.33,
+   "r5": -5.34,
+   "shortable": "○",
+   "sector": "情報･通信業",
+   "materials": [],
+   "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断",
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 88.3
+  },
+  {
+   "code": "6522",
+   "name": "アスタリスク",
+   "close": 828.0,
+   "chg": 0.0,
+   "gap": -0.97,
+   "range_pct": 10.75,
+   "atr_pct": 7.73,
+   "turnover_oku": 15.1,
+   "tov_ratio": 16.41,
+   "dev25": 25.29,
+   "r5": 34.2,
+   "shortable": "○",
+   "sector": "電気機器",
+   "materials": [],
+   "flags": [
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 83.7
+  },
+  {
+   "code": "9556",
+   "name": "ＩＮＴＬＯＯＰ",
+   "close": 1529.0,
+   "chg": -14.0,
+   "gap": -6.75,
+   "range_pct": 12.82,
+   "atr_pct": 7.31,
+   "turnover_oku": 5.6,
+   "tov_ratio": 5.67,
+   "dev25": -11.41,
+   "r5": -15.29,
+   "shortable": "×",
+   "sector": "サービス業",
+   "materials": [
+    {
+     "time": "11:30",
+     "kind": "決算",
+     "title": "2027年７月期 第１四半期決算短信［日本基準］（連結）"
+    }
+   ],
+   "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断"
+   ],
+   "heat": 83.2
+  },
+  {
+   "code": "3042",
+   "name": "セキュアヴェイル",
+   "close": 695.0,
+   "chg": 9.28,
+   "gap": -1.1,
+   "range_pct": 19.18,
+   "atr_pct": 11.76,
+   "turnover_oku": 37.7,
+   "tov_ratio": 3.81,
+   "dev25": -4.27,
+   "r5": -2.93,
+   "shortable": "○",
+   "sector": "情報･通信業",
+   "materials": [],
+   "flags": [
+    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）"
+   ],
+   "heat": 81.3
+  },
+  {
+   "code": "3563",
+   "name": "ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ",
+   "close": 5055.0,
+   "chg": -13.49,
+   "gap": -4.64,
+   "range_pct": 9.1,
+   "atr_pct": 6.17,
+   "turnover_oku": 465.3,
+   "tov_ratio": 2.98,
+   "dev25": -13.75,
+   "r5": -11.0,
+   "shortable": "○",
+   "sector": "小売業",
+   "materials": [],
+   "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断"
+   ],
+   "heat": 73.7
+  },
+  {
+   "code": "6613",
+   "name": "ＱＤレーザ",
+   "close": 1521.0,
+   "chg": -1.55,
+   "gap": -4.21,
+   "range_pct": 14.05,
+   "atr_pct": 10.2,
+   "turnover_oku": 51.0,
+   "tov_ratio": 2.06,
+   "dev25": -11.52,
+   "r5": -8.1,
+   "shortable": "×",
+   "sector": "電気機器",
+   "materials": [],
+   "flags": [],
+   "heat": 73.0
+  },
+  {
+   "code": "4819",
+   "name": "デジタルガレージ",
+   "close": 1693.0,
+   "chg": -12.64,
+   "gap": -1.65,
+   "range_pct": 11.56,
+   "atr_pct": 6.61,
+   "turnover_oku": 22.6,
+   "tov_ratio": 6.14,
+   "dev25": -20.51,
+   "r5": -21.66,
+   "shortable": "○",
+   "sector": "情報･通信業",
+   "materials": [],
+   "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断",
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 72.9
+  },
+  {
+   "code": "6336",
+   "name": "石井表記",
+   "close": 1114.0,
+   "chg": -4.13,
+   "gap": -4.65,
+   "range_pct": 6.8,
+   "atr_pct": 6.39,
+   "turnover_oku": 3.2,
+   "tov_ratio": 8.15,
+   "dev25": -3.7,
+   "r5": -5.83,
+   "shortable": "×",
+   "sector": "機械",
+   "materials": [
+    {
+     "time": "14:00",
+     "kind": "決算",
+     "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）"
+    }
+   ],
+   "flags": [
+    "代金6倍超＝本物の材料と過熱の両面"
+   ],
+   "heat": 71.6
   },
   {
    "code": "6838",
    "name": "多摩川ホールディングス",
-   "close": 1061.0,
-   "chg": -7.66,
-   "gap": -2.09,
-   "range_pct": 19.5,
-   "atr_pct": 8.52,
-   "turnover_oku": 57.2,
-   "tov_ratio": 52.48,
-   "dev25": 12.46,
-   "r5": 11.8,
+   "close": 982.0,
+   "chg": -7.45,
+   "gap": -5.0,
+   "range_pct": 6.88,
+   "atr_pct": 9.14,
+   "turnover_oku": 11.9,
+   "tov_ratio": 9.98,
+   "dev25": 4.03,
+   "r5": 7.09,
    "shortable": "×",
    "sector": "電気機器",
    "materials": [],
@@ -43,548 +269,332 @@
     "前日-7%↓＝投げ継続も反発もある・板で判断",
     "代金6倍超＝本物の材料と過熱の両面"
    ],
-   "heat": 108.9
+   "heat": 70.3
   },
   {
    "code": "281A",
    "name": "インフォメティス",
-   "close": 510.0,
-   "chg": 18.6,
-   "gap": -1.16,
-   "range_pct": 20.93,
-   "atr_pct": 11.58,
-   "turnover_oku": 34.9,
-   "tov_ratio": 18.66,
-   "dev25": 55.36,
-   "r5": 22.01,
+   "close": 421.0,
+   "chg": -17.45,
+   "gap": -5.49,
+   "range_pct": 15.49,
+   "atr_pct": 15.27,
+   "turnover_oku": 10.2,
+   "tov_ratio": 2.46,
+   "dev25": 26.18,
+   "r5": 5.25,
    "shortable": "×",
    "sector": "情報･通信業",
    "materials": [],
    "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
-    "代金6倍超＝本物の材料と過熱の両面"
+    "前日-7%↓＝投げ継続も反発もある・板で判断"
    ],
-   "heat": 101.7
+   "heat": 68.8
   },
   {
-   "code": "4498",
-   "name": "サイバートラスト",
-   "close": 2260.0,
-   "chg": -3.67,
-   "gap": -1.32,
-   "range_pct": 11.51,
-   "atr_pct": 10.25,
-   "turnover_oku": 155.9,
-   "tov_ratio": 10.08,
-   "dev25": 25.06,
-   "r5": 26.26,
+   "code": "4088",
+   "name": "エア・ウォーター",
+   "close": 2771.0,
+   "chg": -14.48,
+   "gap": -7.96,
+   "range_pct": 8.92,
+   "atr_pct": 4.16,
+   "turnover_oku": 72.3,
+   "tov_ratio": 4.82,
+   "dev25": -9.12,
+   "r5": -13.94,
    "shortable": "○",
-   "sector": "情報･通信業",
+   "sector": "化学",
    "materials": [],
    "flags": [
-    "代金6倍超＝本物の材料と過熱の両面"
+    "前日-7%↓＝投げ継続も反発もある・板で判断"
    ],
-   "heat": 94.4
-  },
-  {
-   "code": "4395",
-   "name": "アクリート",
-   "close": 781.0,
-   "chg": -4.29,
-   "gap": -1.84,
-   "range_pct": 15.07,
-   "atr_pct": 11.0,
-   "turnover_oku": 12.9,
-   "tov_ratio": 12.82,
-   "dev25": 16.49,
-   "r5": 10.31,
-   "shortable": "×",
-   "sector": "情報･通信業",
-   "materials": [],
-   "flags": [
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 91.6
-  },
-  {
-   "code": "6522",
-   "name": "アスタリスク",
-   "close": 828.0,
-   "chg": 8.95,
-   "gap": -1.97,
-   "range_pct": 18.95,
-   "atr_pct": 7.43,
-   "turnover_oku": 13.4,
-   "tov_ratio": 14.48,
-   "dev25": 26.42,
-   "r5": 29.17,
-   "shortable": "○",
-   "sector": "電気機器",
-   "materials": [],
-   "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 89.5
-  },
-  {
-   "code": "285A",
-   "name": "キオクシアホールディングス",
-   "close": 9526.0,
-   "chg": 1.59,
-   "gap": 5.58,
-   "range_pct": 8.46,
-   "atr_pct": 10.43,
-   "turnover_oku": 14642.9,
-   "tov_ratio": 1.08,
-   "dev25": 7.28,
-   "r5": -8.14,
-   "shortable": "○",
-   "sector": "電気機器",
-   "materials": [],
-   "flags": [],
-   "heat": 83.0
-  },
-  {
-   "code": "5032",
-   "name": "ＡＮＹＣＯＬＯＲ",
-   "close": 3400.0,
-   "chg": 17.24,
-   "gap": 13.1,
-   "range_pct": 8.62,
-   "atr_pct": 3.33,
-   "turnover_oku": 124.4,
-   "tov_ratio": 12.4,
-   "dev25": 11.29,
-   "r5": 11.84,
-   "shortable": "○",
-   "sector": "情報･通信業",
-   "materials": [],
-   "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 80.2
-  },
-  {
-   "code": "8103",
-   "name": "明和産業",
-   "close": 1035.0,
-   "chg": 6.26,
-   "gap": 2.46,
-   "range_pct": 5.44,
-   "atr_pct": 2.01,
-   "turnover_oku": 40.7,
-   "tov_ratio": 37.71,
-   "dev25": 9.76,
-   "r5": 6.48,
-   "shortable": "○",
-   "sector": "卸売業",
-   "materials": [],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい",
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 78.2
-  },
-  {
-   "code": "6976",
-   "name": "太陽誘電",
-   "close": 7521.0,
-   "chg": 0.44,
-   "gap": 5.26,
-   "range_pct": 10.72,
-   "atr_pct": 9.84,
-   "turnover_oku": 1639.2,
-   "tov_ratio": 1.03,
-   "dev25": 8.11,
-   "r5": -6.84,
-   "shortable": "○",
-   "sector": "電気機器",
-   "materials": [],
-   "flags": [],
-   "heat": 75.2
+   "heat": 66.9
   },
   {
    "code": "9984",
    "name": "ソフトバンクグループ",
-   "close": 3458.0,
-   "chg": 4.79,
-   "gap": 5.7,
-   "range_pct": 7.18,
-   "atr_pct": 10.2,
-   "turnover_oku": 3258.8,
-   "tov_ratio": 1.28,
-   "dev25": 3.4,
-   "r5": 1.44,
+   "close": 3318.0,
+   "chg": -4.05,
+   "gap": -9.25,
+   "range_pct": 5.61,
+   "atr_pct": 10.06,
+   "turnover_oku": 2371.3,
+   "tov_ratio": 0.93,
+   "dev25": 0.0,
+   "r5": 4.7,
    "shortable": "○",
    "sector": "情報･通信業",
    "materials": [],
-   "flags": [
-    "前日+3%↑＝寄り高→日中垂れやすい"
-   ],
-   "heat": 74.7
-  },
-  {
-   "code": "4062",
-   "name": "イビデン",
-   "close": 5874.0,
-   "chg": 2.55,
-   "gap": 7.19,
-   "range_pct": 9.6,
-   "atr_pct": 11.05,
-   "turnover_oku": 1698.8,
-   "tov_ratio": 1.04,
-   "dev25": 2.12,
-   "r5": -10.14,
-   "shortable": "○",
-   "sector": "電気機器",
-   "materials": [],
    "flags": [],
-   "heat": 73.5
-  },
-  {
-   "code": "4026",
-   "name": "神島化学工業",
-   "close": 1513.0,
-   "chg": 7.92,
-   "gap": 0.78,
-   "range_pct": 9.13,
-   "atr_pct": 2.83,
-   "turnover_oku": 4.7,
-   "tov_ratio": 8.49,
-   "dev25": 7.55,
-   "r5": 5.44,
-   "shortable": "○",
-   "sector": "ガラス･土石製品",
-   "materials": [
-    {
-     "time": "14:30",
-     "kind": "決算",
-     "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕(非連結)"
-    },
-    {
-     "time": "14:30",
-     "kind": "業績修正",
-     "title": "通期業績予想の修正、剰余金の配当（中間配当）の決定および期末配当予想の修正に関するお知らせ"
-    }
-   ],
-   "flags": [
-    "前日+7%↑＝翌日は寄り天が平常（26年BT・買い向きでない）",
-    "代金6倍超＝本物の材料と過熱の両面"
-   ],
-   "heat": 73.4
-  },
-  {
-   "code": "6387",
-   "name": "サムコ",
-   "close": 6160.0,
-   "chg": 0.49,
-   "gap": 3.26,
-   "range_pct": 10.44,
-   "atr_pct": 10.85,
-   "turnover_oku": 29.0,
-   "tov_ratio": 4.06,
-   "dev25": 2.83,
-   "r5": -7.51,
-   "shortable": "×",
-   "sector": "機械",
-   "materials": [],
-   "flags": [],
-   "heat": 71.7
-  },
-  {
-   "code": "2929",
-   "name": "ファーマフーズ",
-   "close": 486.0,
-   "chg": -7.43,
-   "gap": 0.19,
-   "range_pct": 10.29,
-   "atr_pct": 3.45,
-   "turnover_oku": 5.1,
-   "tov_ratio": 5.36,
-   "dev25": -9.74,
-   "r5": -9.16,
-   "shortable": "○",
-   "sector": "食料品",
-   "materials": [
-    {
-     "time": "13:30",
-     "kind": "決算",
-     "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）"
-    }
-   ],
-   "flags": [
-    "前日-7%↓＝投げ継続も反発もある・板で判断"
-   ],
-   "heat": 71.1
+   "heat": 65.8
   }
  ],
  "materials_extra": [
   {
-   "code": "7532",
-   "name": "パン・パシフィック・インターナショナルホールディングス",
-   "close": 763.0,
-   "chg": -0.26,
-   "gap": -0.75,
-   "range_pct": 2.0,
-   "atr_pct": 3.25,
-   "turnover_oku": 108.3,
-   "tov_ratio": 1.11,
-   "dev25": -4.62,
-   "r5": -3.9,
+   "code": "4755",
+   "name": "楽天グループ",
+   "close": 553.3,
+   "chg": 0.51,
+   "gap": -2.34,
+   "range_pct": 3.91,
+   "atr_pct": 3.79,
+   "turnover_oku": 124.8,
+   "tov_ratio": 1.06,
+   "dev25": -4.24,
+   "r5": 6.4,
    "shortable": "○",
-   "sector": "小売業",
+   "sector": "サービス業",
    "materials": [
     {
      "time": "15:30",
-     "kind": "月次",
-     "title": "月次販売高状況のお知らせ"
+     "kind": "優待",
+     "title": "第30期 株主優待制度に関するお知らせ"
     }
    ],
    "flags": [],
-   "heat": 49.6
+   "heat": 54.4
   },
   {
-   "code": "1928",
-   "name": "積水ハウス",
-   "close": 3352.0,
-   "chg": 0.12,
-   "gap": 0.54,
-   "range_pct": 1.02,
-   "atr_pct": 2.15,
-   "turnover_oku": 105.0,
-   "tov_ratio": 1.1,
-   "dev25": -3.74,
-   "r5": -1.41,
+   "code": "5838",
+   "name": "楽天銀行",
+   "close": 3729.0,
+   "chg": -0.24,
+   "gap": -3.69,
+   "range_pct": 6.45,
+   "atr_pct": 6.39,
+   "turnover_oku": 108.2,
+   "tov_ratio": 0.79,
+   "dev25": -16.93,
+   "r5": 2.36,
    "shortable": "○",
-   "sector": "建設業",
+   "sector": "銀行業",
    "materials": [
     {
-     "time": "12:00",
-     "kind": "決算",
-     "title": "2027年1月期　第3四半期決算短信〔日本基準〕(連結)"
-    }
-   ],
-   "flags": [
-    "値幅小＝デイトレ向きでない"
-   ],
-   "heat": 45.7
-  },
-  {
-   "code": "4684",
-   "name": "オービック",
-   "close": 6879.0,
-   "chg": 0.35,
-   "gap": -1.02,
-   "range_pct": 2.09,
-   "atr_pct": 2.38,
-   "turnover_oku": 94.9,
-   "tov_ratio": 0.94,
-   "dev25": 7.72,
-   "r5": 4.8,
-   "shortable": "×",
-   "sector": "情報･通信業",
-   "materials": [
-    {
-     "time": "15:30",
-     "kind": "自社株買い",
-     "title": "譲渡制限株式報酬としての自己株式の処分に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 45.7
-  },
-  {
-   "code": "6988",
-   "name": "日東電工",
-   "close": 3679.0,
-   "chg": 0.14,
-   "gap": 0.44,
-   "range_pct": 2.12,
-   "atr_pct": 2.89,
-   "turnover_oku": 81.4,
-   "tov_ratio": 0.72,
-   "dev25": 2.6,
-   "r5": -3.82,
-   "shortable": "○",
-   "sector": "化学",
-   "materials": [
-    {
-     "time": "16:00",
-     "kind": "自社株買い",
-     "title": "自己株式取得状況に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 42.3
-  },
-  {
-   "code": "9602",
-   "name": "東宝",
-   "close": 1894.0,
-   "chg": 1.45,
-   "gap": -1.04,
-   "range_pct": 4.12,
-   "atr_pct": 3.2,
-   "turnover_oku": 57.4,
-   "tov_ratio": 0.97,
-   "dev25": 2.95,
-   "r5": -0.13,
-   "shortable": "○",
-   "sector": "情報･通信業",
-   "materials": [
-    {
-     "time": "16:00",
+     "time": "16:15",
      "kind": "子会社",
-     "title": "連結子会社（特定子会社）であるスバル興業株式会社の株式譲渡に係る契約の締結及び連結子会社（特定子会社）の異動（予定）に関"
+     "title": "連結子会社（楽天証券株式会社）における不正アクセスによる情報漏えいに関するお客さまへの対応について"
     }
    ],
    "flags": [],
-   "heat": 48.7
+   "heat": 58.9
   },
   {
-   "code": "3064",
-   "name": "ＭｏｎｏｔａＲＯ",
-   "close": 2436.0,
-   "chg": 1.12,
-   "gap": -0.62,
-   "range_pct": 4.21,
-   "atr_pct": 2.98,
-   "turnover_oku": 37.1,
-   "tov_ratio": 0.97,
-   "dev25": 0.83,
-   "r5": -1.91,
+   "code": "7167",
+   "name": "めぶきフィナンシャルグループ",
+   "close": 1301.0,
+   "chg": -5.28,
+   "gap": -3.57,
+   "range_pct": 2.58,
+   "atr_pct": 3.32,
+   "turnover_oku": 48.1,
+   "tov_ratio": 1.13,
+   "dev25": -8.5,
+   "r5": -7.67,
    "shortable": "○",
-   "sector": "小売業",
+   "sector": "銀行業",
    "materials": [
     {
      "time": "15:30",
-     "kind": "月次",
-     "title": "2026年12月期11月度月次業績に関するお知らせ"
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況及び取得終了に関するお知らせ"
     }
    ],
    "flags": [],
-   "heat": 46.3
+   "heat": 47.0
   },
   {
-   "code": "5076",
-   "name": "インフロニア・ホールディングス",
-   "close": 2303.5,
-   "chg": 1.57,
-   "gap": 1.46,
-   "range_pct": 1.79,
-   "atr_pct": 2.48,
-   "turnover_oku": 32.8,
-   "tov_ratio": 0.61,
-   "dev25": 1.17,
-   "r5": -1.03,
+   "code": "2768",
+   "name": "双日",
+   "close": 4860.0,
+   "chg": -2.21,
+   "gap": -2.82,
+   "range_pct": 1.55,
+   "atr_pct": 2.33,
+   "turnover_oku": 46.5,
+   "tov_ratio": 1.01,
+   "dev25": -2.69,
+   "r5": -3.13,
+   "shortable": "○",
+   "sector": "卸売業",
+   "materials": [
+    {
+     "time": "09:00",
+     "kind": "子会社",
+     "title": "特定子会社の異動に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 41.8
+  },
+  {
+   "code": "1893",
+   "name": "五洋建設",
+   "close": 1451.5,
+   "chg": 2.36,
+   "gap": -2.12,
+   "range_pct": 5.85,
+   "atr_pct": 3.96,
+   "turnover_oku": 42.9,
+   "tov_ratio": 1.4,
+   "dev25": 6.93,
+   "r5": 6.14,
    "shortable": "○",
    "sector": "建設業",
    "materials": [
     {
-     "time": "16:00",
-     "kind": "TOB",
-     "title": "インフロニア・ホールディングス株式会社の子会社（前田道路株式会社）によるスバル興業株式会社（証券コード9632）に対する"
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況及び取得完了に関するお知らせ"
     }
    ],
    "flags": [],
-   "heat": 34.0
+   "heat": 56.6
   },
   {
-   "code": "215A",
-   "name": "タイミー",
-   "close": 1315.0,
-   "chg": 1.31,
-   "gap": 0.15,
-   "range_pct": 3.7,
-   "atr_pct": 3.98,
-   "turnover_oku": 30.5,
-   "tov_ratio": 2.18,
-   "dev25": -1.8,
-   "r5": -0.15,
+   "code": "485A",
+   "name": "パワーエックス",
+   "close": 1540.0,
+   "chg": -5.23,
+   "gap": -4.62,
+   "range_pct": 2.89,
+   "atr_pct": 7.99,
+   "turnover_oku": 42.9,
+   "tov_ratio": 0.88,
+   "dev25": -5.8,
+   "r5": -10.15,
+   "shortable": "×",
+   "sector": "電気機器",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "市場変更",
+     "title": "東京証券取引所プライム市場への市場区分変更申請に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 50.7
+  },
+  {
+   "code": "7752",
+   "name": "リコー",
+   "close": 1562.5,
+   "chg": -4.75,
+   "gap": -3.47,
+   "range_pct": 2.47,
+   "atr_pct": 2.36,
+   "turnover_oku": 38.9,
+   "tov_ratio": 1.36,
+   "dev25": -4.96,
+   "r5": -4.58,
+   "shortable": "○",
+   "sector": "電気機器",
+   "materials": [
+    {
+     "time": "15:30",
+     "kind": "自社株買い",
+     "title": "自己株式の消却完了に関するお知らせ"
+    }
+   ],
+   "flags": [],
+   "heat": 46.6
+  },
+  {
+   "code": "446A",
+   "name": "ノースサンド",
+   "close": 2887.0,
+   "chg": -8.78,
+   "gap": -1.58,
+   "range_pct": 8.63,
+   "atr_pct": 6.35,
+   "turnover_oku": 35.9,
+   "tov_ratio": 0.82,
+   "dev25": 11.46,
+   "r5": -4.88,
    "shortable": "○",
    "sector": "サービス業",
    "materials": [
     {
      "time": "15:30",
      "kind": "決算",
-     "title": "2027年4月期 第2四半期（中間期）決算短信〔日本基準〕(連結)"
+     "title": "2027年１月期 第３四半期決算短信〔日本基準〕(非連結)"
+    }
+   ],
+   "flags": [
+    "前日-7%↓＝投げ継続も反発もある・板で判断"
+   ],
+   "heat": 57.9
+  },
+  {
+   "code": "186A",
+   "name": "アストロスケールホールディングス",
+   "close": 856.0,
+   "chg": -0.58,
+   "gap": -3.02,
+   "range_pct": 7.08,
+   "atr_pct": 7.08,
+   "turnover_oku": 21.4,
+   "tov_ratio": 1.07,
+   "dev25": -5.6,
+   "r5": -5.2,
+   "shortable": "○",
+   "sector": "サービス業",
+   "materials": [
+    {
+     "time": "16:00",
+     "kind": "決算",
+     "title": "2027年4月期 第2四半期（中間期）決算短信〔IFRS〕(連結)"
     }
    ],
    "flags": [],
-   "heat": 56.3
+   "heat": 56.7
   },
   {
-   "code": "268A",
-   "name": "リガク・ホールディングス",
-   "close": 1328.0,
-   "chg": -2.78,
-   "gap": 2.2,
-   "range_pct": 6.44,
-   "atr_pct": 7.51,
-   "turnover_oku": 22.5,
-   "tov_ratio": 0.79,
-   "dev25": -0.41,
-   "r5": -9.35,
-   "shortable": "×",
-   "sector": "精密機器",
+   "code": "8358",
+   "name": "スルガ銀行",
+   "close": 2323.0,
+   "chg": -4.29,
+   "gap": -3.87,
+   "range_pct": 2.31,
+   "atr_pct": 3.52,
+   "turnover_oku": 21.2,
+   "tov_ratio": 1.26,
+   "dev25": -9.43,
+   "r5": -6.82,
+   "shortable": "○",
+   "sector": "銀行業",
    "materials": [
     {
      "time": "15:30",
-     "kind": "子会社",
-     "title": "連結子会社からの配当金受領に関するお知らせ"
+     "kind": "自社株買い",
+     "title": "自己株式の取得状況及び取得終了に関するお知らせ"
     }
    ],
    "flags": [],
-   "heat": 52.3
-  },
-  {
-   "code": "9519",
-   "name": "レノバ",
-   "close": 596.0,
-   "chg": 0.0,
-   "gap": 1.51,
-   "range_pct": 4.53,
-   "atr_pct": 3.8,
-   "turnover_oku": 18.7,
-   "tov_ratio": 3.36,
-   "dev25": -12.13,
-   "r5": -7.6,
-   "shortable": "○",
-   "sector": "電気･ガス業",
-   "materials": [
-    {
-     "time": "16:15",
-     "kind": "売出",
-     "title": "売出価格等の決定に関するお知らせ"
-    }
-   ],
-   "flags": [],
-   "heat": 60.8
+   "heat": 43.8
   }
  ],
  "board_codes": [
   "3858",
+  "1433",
+  "3653",
+  "4498",
+  "6522",
+  "9556",
+  "3042",
+  "3563",
+  "6613",
+  "4819",
+  "6336",
   "6838",
   "281A",
-  "4498",
-  "4395",
-  "6522",
-  "285A",
-  "5032",
-  "8103",
-  "6976",
+  "4088",
   "9984",
-  "4062",
-  "4026",
-  "6387",
-  "2929",
-  "5801",
-  "6535",
-  "5803",
-  "7717",
-  "8035"
+  "7279",
+  "215A",
+  "285A",
+  "3657",
+  "141A"
  ],
  "note": "方向は付けない。前夜データで『翌日日中に上がる銘柄』は選べない（26年BT+AI OOSで確定）。ここは人と注文が集まる土俵の一覧。勝負は板と歩み値・9〜10時・最小単元・全記録。",
  "rules": [
