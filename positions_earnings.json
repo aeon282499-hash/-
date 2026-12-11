@@ -1,5 +1,5 @@
 {
- "last_signal_date": "2026-12-10",
+ "last_signal_date": "2026-12-11",
  "positions": [
   {
    "ticker": "6521.T",
@@ -1499,6 +1499,23 @@
    "shares": 600,
    "rsi": 44.8,
    "runup5": -4.7,
+   "status": "closed",
+   "entry": 749.0,
+   "exit_date": "2026-12-11",
+   "exit": 719.0,
+   "exit_kind": "翌寄り",
+   "pnl_pct": -4.01,
+   "pnl_yen": -18000
+  },
+  {
+   "ticker": "186A.T",
+   "name": "アストロスケールホールディングス",
+   "type": "第２四半期",
+   "date": "2026-12-11",
+   "signal_price": 857.0,
+   "shares": 500,
+   "rsi": 42.4,
+   "runup5": -5.1,
    "status": "pending"
   }
  ],
