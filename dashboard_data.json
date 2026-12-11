@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 08:16:51",
+  "generated_at": "2026-12-11 21:08:26",
   "date": "2026-12-11",
   "tier_summary": {
     "S": 0,
@@ -19,7 +19,6 @@
     "IONQ": -6.68,
     "KLAC": -5.12,
     "LRCX": -7.22,
-    "META": -0.28,
     "MSFT": -3.56,
     "MU": -3.97,
     "NRG": -3.17,
@@ -33,7 +32,7 @@
     "S": -0.59,
     "SOX": -4.69,
     "TSLA": -0.33,
-    "TSM": -5.03,
+    "TSM": -4.73,
     "VRT": -7.87,
     "VST": -3.96,
     "ZS": -4.63
@@ -217,7 +216,7 @@
         "NVDA"
       ],
       "policy": "",
-      "us_tailwind": -3.2
+      "us_tailwind": -3.93
     },
     {
       "theme": "半導体_ロジック_メモリ",
@@ -286,7 +285,7 @@
         "AMD"
       ],
       "policy": "半導体材料の国産化・サプライチェーン強靭化補助",
-      "us_tailwind": -3.86
+      "us_tailwind": -3.79
     },
     {
       "theme": "医療機器_ヘルスケア",
@@ -333,7 +332,7 @@
         "AMD"
       ],
       "policy": "後工程拠点の国内回帰・補助",
-      "us_tailwind": -3.86
+      "us_tailwind": -3.79
     },
     {
       "theme": "半導体_検査_計測",
@@ -573,7 +572,7 @@
         "TSM"
       ],
       "policy": "ラピダス(北海道・次世代2nm国策)/TSMC熊本JASM/経済安保・補助金で国内設備投資が構造的に増加",
-      "us_tailwind": -5.88
+      "us_tailwind": -5.84
     },
     {
       "theme": "水素_再エネ",
@@ -2293,7 +2292,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 37.9,
       "tier": "C",
       "init_stars": 3,
@@ -2335,7 +2334,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 37.9,
       "tier": "C",
       "init_stars": 3,
@@ -2377,7 +2376,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 37.9,
       "tier": "C",
       "init_stars": 2,
@@ -2752,7 +2751,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 37.2,
       "tier": "C",
       "init_stars": 3,
@@ -3119,7 +3118,7 @@
         "NVDA",
         "TSM"
       ],
-      "us_tailwind": -5.88,
+      "us_tailwind": -5.84,
       "score": 36.0,
       "tier": "C",
       "init_stars": 3,
@@ -3161,7 +3160,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.9,
       "tier": "C",
       "init_stars": 3,
@@ -3203,7 +3202,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.9,
       "tier": "C",
       "init_stars": 3,
@@ -3245,7 +3244,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.9,
       "tier": "C",
       "init_stars": 3,
@@ -3287,7 +3286,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.9,
       "tier": "C",
       "init_stars": 3,
@@ -3403,7 +3402,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.2,
       "tier": "C",
       "init_stars": 3,
@@ -3445,7 +3444,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 35.2,
       "tier": "C",
       "init_stars": 3,
@@ -3686,7 +3685,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": -3.2,
+      "us_tailwind": -3.93,
       "score": 34.0,
       "tier": "C",
       "init_stars": 3,
@@ -3839,7 +3838,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -3.86,
+      "us_tailwind": -3.79,
       "score": 32.2,
       "tier": "C",
       "init_stars": 3,
@@ -4202,7 +4201,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": -3.2,
+      "us_tailwind": -3.93,
       "score": 29.0,
       "tier": "C",
       "init_stars": 3,
@@ -4448,7 +4447,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": -3.2,
+      "us_tailwind": -3.93,
       "score": 28.0,
       "tier": "C",
       "init_stars": 3,
