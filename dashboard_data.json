@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 08:16:18",
+  "generated_at": "2026-12-14 19:51:51",
   "date": "2026-12-14",
   "tier_summary": {
     "S": 0,
@@ -29,7 +29,6 @@
     "PLTR": -0.57,
     "PLUG": 0.94,
     "QBTS": -6.49,
-    "RGTI": -3.66,
     "S": -2.66,
     "SOX": 4.24,
     "TSLA": 0.37,
@@ -193,7 +192,7 @@
         "QBTS"
       ],
       "policy": "",
-      "us_tailwind": -4.52
+      "us_tailwind": -4.95
     },
     {
       "theme": "インバウンド_観光",
@@ -1971,7 +1970,7 @@
         "RGTI",
         "QBTS"
       ],
-      "us_tailwind": -4.52,
+      "us_tailwind": -4.95,
       "score": 34.5,
       "tier": "C",
       "init_stars": 3,
@@ -3148,7 +3147,7 @@
         "RGTI",
         "QBTS"
       ],
-      "us_tailwind": -4.52,
+      "us_tailwind": -4.95,
       "score": 27.5,
       "tier": "C",
       "init_stars": 2,
