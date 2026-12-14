@@ -1,5 +1,5 @@
 {
- "last_signal_date": "2026-12-11",
+ "last_signal_date": "2026-12-14",
  "positions": [
   {
    "ticker": "6521.T",
@@ -1516,7 +1516,13 @@
    "shares": 500,
    "rsi": 42.4,
    "runup5": -5.1,
-   "status": "pending"
+   "status": "closed",
+   "entry": 856.0,
+   "exit_date": "2026-12-14",
+   "exit": 866.0,
+   "exit_kind": "翌寄り",
+   "pnl_pct": 1.17,
+   "pnl_yen": 5000
   }
  ],
  "last_reminder_date": "2026-10-30"
