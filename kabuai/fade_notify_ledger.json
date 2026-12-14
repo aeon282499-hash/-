@@ -7046,6 +7046,276 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-15": {
+   "asof": "2026-12-14",
+   "trade_day": "2026-12-15",
+   "made": "2026-12-14 18:09",
+   "n_cand": 20,
+   "rule_a": {
+    "code": "4582",
+    "code5": "45820",
+    "name": "シンバイオ製薬",
+    "mkt": "グロース",
+    "close": 145.0,
+    "ret1": 0.17886178861788626,
+    "va": 7516599900.0,
+    "rank_all": 1,
+    "score": 3.85,
+    "ul1": 195.0,
+    "strong": true,
+    "vol20": 0.1493,
+    "dev25": 0.7778,
+    "rng": 0.3333,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "4582",
+     "code5": "45820",
+     "name": "シンバイオ製薬",
+     "mkt": "グロース",
+     "close": 145.0,
+     "ret1": 0.17886178861788626,
+     "va": 7516599900.0,
+     "rank_all": 1,
+     "score": 3.85,
+     "ul1": 195.0,
+     "strong": true,
+     "vol20": 0.1493,
+     "dev25": 0.7778,
+     "rng": 0.3333,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "674A",
+     "code5": "674A0",
+     "name": "Ｂｅｙｏｎｔ",
+     "mkt": "グロース",
+     "close": 3060.0,
+     "ret1": 0.19671490027375826,
+     "va": 10030641800.0,
+     "rank_all": 2,
+     "score": 3.5,
+     "ul1": 3760.0,
+     "strong": true,
+     "vol20": null,
+     "dev25": null,
+     "rng": 0.1404,
+     "seido": "?",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "2160",
+     "code5": "21600",
+     "name": "ジーエヌアイグループ",
+     "mkt": "グロース",
+     "close": 2849.0,
+     "ret1": 0.21285653469561505,
+     "va": 12991861200.0,
+     "rank_all": 3,
+     "score": 3.38,
+     "ul1": 3349.0,
+     "strong": true,
+     "vol20": 0.0746,
+     "dev25": 0.2309,
+     "rng": 0.1716,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "2216",
+     "code5": "22160",
+     "name": "カンロ",
+     "mkt": "スタンダード",
+     "close": 1706.0,
+     "ret1": 0.17655172413793108,
+     "va": 3545573800.0,
+     "rank_all": 4,
+     "score": 3.06,
+     "ul1": 2106.0,
+     "strong": true,
+     "vol20": 0.069,
+     "dev25": 0.5368,
+     "rng": 0.1138,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": true,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "※ カンロ 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止",
+      "日証金注意喚起"
+     ],
+     "tob": false
+    },
+    {
+     "code": "9369",
+     "code5": "93690",
+     "name": "キユーソー流通システム",
+     "mkt": "スタンダード",
+     "close": 4075.0,
+     "ret1": 0.1446629213483146,
+     "va": 1682027500.0,
+     "rank_all": 5,
+     "score": 2.65,
+     "ul1": 4775.0,
+     "strong": false,
+     "vol20": 0.042,
+     "dev25": 0.3491,
+     "rng": 0.1699,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "2160",
+      "name": "ジーエヌアイグループ",
+      "close": 2849.0,
+      "ret1": 0.21285653469561505,
+      "jsf_stop": false,
+      "jsf_warn": false
+     },
+     {
+      "rank": 2,
+      "code": "2216",
+      "name": "カンロ",
+      "close": 1706.0,
+      "ret1": 0.17655172413793108,
+      "jsf_stop": true,
+      "jsf_warn": true
+     }
+    ],
+    "n_loan17": 2
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "2160",
+      "name": "ジーエヌアイグループ",
+      "close": 2849.0,
+      "ret1": 0.21285653469561505,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "7827",
+      "name": "オービス",
+      "close": 1926.0,
+      "ret1": 0.18159509202453994,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": true
+     },
+     {
+      "rank": 3,
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close": 145.0,
+      "ret1": 0.17886178861788626,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "2216",
+      "name": "カンロ",
+      "close": 1706.0,
+      "ret1": 0.17655172413793108,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": true,
+      "earn": false
+     }
+    ],
+    "n_cand": 19
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "9973": "第三者割当による第14回新株予約権及び、 第15回新株予約権の発行により調達した",
+    "2983": "株式の売出し及び主要株主の異動に関するお知らせ",
+    "3133": "第8回及び第9回新株予約権の取得及び消却完了に関するお知らせ",
+    "3224": "第三者割当による第12回新株予約権の発行に関するお知らせ",
+    "9235": "第三者割当による新株式、第11回新株予約権及び第12回新株予約権の発行に係る資金",
+    "2978": "構造改革に伴う希望退職者の募集及び取締役報酬の減額に関するお知らせ",
+    "3038": "2033年満期ユーロ円建取得条項付転換社債型新株予約権付社債の転換価額の調整に関",
+    "5597": "第1回無担保転換社債及び第11回新株予約権の買入消却並びに第三者割当による第2回",
+    "660A": "(訂正)「第三者割当増資の結果に関するお知らせ」の一部訂正に関するお知らせ",
+    "6085": "第三者割当による第6回新株予約権(行使価額修正条項付)の発行、新株予約権の割当契",
+    "247A": "(開示事項の経過)第11回新株予約権(強制行使条項型有償ストック・オプション)の",
+    "462A": "希望退職者の募集結果及び特別損失の計上見込みに関するお知らせ",
+    "5572": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+    "9252": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "2114": "連結子会社(ユニテックフーズ株式会社)株式上場に伴う当社所有株式の一部売出しの条",
+    "249A": "発行価格及び売出価格の決定及びオーバーアロットメントによる売出しの売出株式数決定",
+    "218A": "第三者割当による新株式及び第8回新株予約権の発行に関する補足資料",
+    "1434": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "4176": "株式会社Laplasの株式取得(子会社化)及び第三者割当による自己株式の処分に関",
+    "6080": "募集新株予約権(有償ストック・オプション)の発行内容確定に関するお知らせ",
+    "7615": "第5回新株予約権(行使価額修正条項付)の取得及び消却の完了に関するお知らせ",
+    "8542": "第三者割当による第3回A種優先株式発行の払込完了、第2回A種優先株式の取得及び消",
+    "3903": "業績目標コミットメント型募集新株予約権(第25回新株予約権)の放棄及び消滅に関す"
+   },
+   "tob_out": [
+    {
+     "code": "9632",
+     "name": "スバル興業",
+     "ret1": 0.12086330935251799
+    }
+   ],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -12021,6 +12291,202 @@
       "close": 421.0,
       "high": 494.0,
       "yen": 0,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-14": {
+   "trade_day": "2026-12-14",
+   "asof": "2026-12-11",
+   "made": "2026-12-14 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4582",
+     "name": "シンバイオ製薬",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 132.0,
+       "shares": 2500,
+       "sell": 132.0
+      },
+      {
+       "lim": 138.0,
+       "shares": 1200,
+       "sell": 138.0
+      }
+     ],
+     "open": 120.0,
+     "close": 145.0,
+     "high": 155.0,
+     "status": "約定",
+     "yen": -40900,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4598",
+     "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 130.0,
+       "shares": 2500,
+       "sell": 130.0
+      },
+      {
+       "lim": 136.0,
+       "shares": 1200,
+       "sell": null
+      }
+     ],
+     "open": 116.0,
+     "close": 111.0,
+     "high": 134.0,
+     "status": "約定",
+     "yen": 47500,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4438",
+     "name": "Ｗｅｌｂｙ",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 371.0,
+       "shares": 800,
+       "sell": null
+      },
+      {
+       "lim": 388.0,
+       "shares": 400,
+       "sell": null
+      }
+     ],
+     "open": 307.0,
+     "close": 305.0,
+     "high": 322.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "2216",
+     "name": "カンロ",
+     "rank_all": 4,
+     "skip": "貸借で売り禁でない",
+     "legs": [],
+     "open": 1581.0,
+     "close": 1706.0,
+     "high": 1706.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "215A",
+     "name": "タイミー",
+     "rank_all": 5,
+     "skip": "貸借で売り禁でない",
+     "legs": [],
+     "open": 1650.0,
+     "close": 1644.0,
+     "high": 1692.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-14",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "4438",
+      "name": "Ｗｅｌｂｙ",
+      "close_prev": 346.0,
+      "legs": [
+       {
+        "lim": 371.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 388.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 307.0,
+      "close": 305.0,
+      "high": 322.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4598",
+      "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+      "close_prev": 121.0,
+      "legs": [
+       {
+        "lim": 130.0,
+        "shares": 200,
+        "sell": 130.0,
+        "pct": 14.615384615384617
+       },
+       {
+        "lim": 136.0,
+        "shares": 400,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 116.0,
+      "close": 111.0,
+      "high": 134.0,
+      "yen": 3800,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close_prev": 123.0,
+      "legs": [
+       {
+        "lim": 132.0,
+        "shares": 200,
+        "sell": 132.0,
+        "pct": -9.848484848484848
+       },
+       {
+        "lim": 138.0,
+        "shares": 400,
+        "sell": 138.0,
+        "pct": -5.072463768115942
+       }
+      ],
+      "status": "約定",
+      "open": 120.0,
+      "close": 145.0,
+      "high": 155.0,
+      "yen": -5400,
       "sclose": false
      }
     ],

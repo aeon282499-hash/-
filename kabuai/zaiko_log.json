@@ -2295,5 +2295,112 @@
   ],
   "made": "2026-12-13T18:06:09+09:00",
   "sent": false
+ },
+ "2026-12-15": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "2160",
+    "name": "ジーエヌアイグループ",
+    "close": 2849.0,
+    "seido": "○",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": true,
+     "max_sh": 30000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7827",
+    "name": "オービス",
+    "close": 1926.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/15",
+     "stale": false,
+     "fee_pct": 0.05,
+     "day_ok": true,
+     "max_sh": 40000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4582",
+    "name": "シンバイオ製薬",
+    "close": 145.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "2216",
+    "name": "カンロ",
+    "close": 1706.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "674A",
+    "name": "Ｂｅｙｏｎｔ",
+    "close": 3060.0,
+    "seido": "?",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-14T18:45:01+09:00",
+  "sent": false
  }
 }
