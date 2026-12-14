@@ -2309,6 +2309,16 @@
       "close": 3630.0,
       "pnl": -1.49,
       "win": false
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "5901.T",
+      "name": "東洋製罐グループホールディングス",
+      "direction": "BUY",
+      "open": 4401.0,
+      "close": 4420.0,
+      "pnl": 0.43,
+      "win": true
     }
   ]
 }
