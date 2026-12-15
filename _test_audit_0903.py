@@ -51,6 +51,7 @@ with tempfile.TemporaryDirectory() as d:
         requests.post = lambda *a, **k: _R()
         import time as _time; _orig_sleep = _time.sleep; _time.sleep = lambda s: None
         _gk = os.environ.get("DISCORD_WEBHOOK_GOKUJO_URL")
+        _ex = os.environ.get("DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"); _off = se.GOKUJO_MAIN_CH_OFF
         try:
             # 2026-09-27 極み廃止: 極みのchは URL があっても送らず・失敗扱いにもしない（再送を誘発しない）
             os.environ["DISCORD_WEBHOOK_SHADOW_URL"] = "https://example.invalid/hook"
@@ -59,9 +60,17 @@ with tempfile.TemporaryDirectory() as d:
             t("極み廃止: 極みchは送らず・フラグも立たない", r is False and se._POST_FAILED is False and se.KIWAMI_DELIVERY_OFF)
             # HTTP失敗の扱いは生きているch（極上）で確かめる
             os.environ["DISCORD_WEBHOOK_GOKUJO_URL"] = "https://example.invalid/hook"
-            r = se._shadow_post([{"title": "x"}], "DISCORD_WEBHOOK_GOKUJO_URL")
-            t("HTTP 502×3 → False かつ _POST_FAILED=True", r is False and se._POST_FAILED is True)
+            os.environ["DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"] = "https://example.invalid/extra"
+            for off in (True, False):      # 2026-12-16 追加先だけ／従来の本人ch のどちらでも、全滅なら未達にする
+                se.GOKUJO_MAIN_CH_OFF = off
+                se._POST_FAILED = False
+                r = se._shadow_post([{"title": "x"}], "DISCORD_WEBHOOK_GOKUJO_URL")
+                t(f"HTTP 502 → False かつ _POST_FAILED=True（MAIN_CH_OFF={off}）", r is False and se._POST_FAILED is True)
         finally:
+            se.GOKUJO_MAIN_CH_OFF = _off
+            os.environ.pop("DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS", None)
+            if _ex is not None:
+                os.environ["DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"] = _ex
             requests.post = _orig; _time.sleep = _orig_sleep
             os.environ.pop("DISCORD_WEBHOOK_SHADOW_URL", None)
             os.environ.pop("DISCORD_WEBHOOK_GOKUJO_URL", None)

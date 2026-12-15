@@ -78,6 +78,44 @@ check("極み(main)は3枠×100万のまま", SE.record_signals("main", TODAY, {
 check("値がさカット 極上=1万円・極み大=1万円・中=5千円", (SE.kiwami_px_cap("gokujo"), SE.kiwami_px_cap("main"), SE.kiwami_px_cap("mid")) == (10_000, 10_000, 5_000))
 check("枠数 極上1・極み3", (SE.max_slots("gokujo"), SE.max_slots("main")) == (1, 3))
 
+# ── ③b 2026-12-16 極上は本人chへ送らず、追加先だけへ送る（requests.post を差し替え＝実際には送らない） ──
+import requests as _rq, time as _tm
+_real_post, _real_sleep = _rq.post, _tm.sleep
+_hits, _code = [], [204]
+class _Resp:
+    text = ""
+    def __init__(self): self.status_code = _code[0]
+_rq.post = lambda url, **k: (_hits.append(url), _Resp())[1]
+_tm.sleep = lambda s: None
+_keep = {k: os.environ.get(k) for k in ("DISCORD_WEBHOOK_GOKUJO_URL", "DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS")}
+os.environ["DISCORD_WEBHOOK_GOKUJO_URL"] = "http://example.invalid/main"
+os.environ["DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"] = "http://example.invalid/extra"
+try:
+    check("極上の本人chは止めてある（GOKUJO_MAIN_CH_OFF）", SE.GOKUJO_MAIN_CH_OFF is True)
+    for _name, _send in (("前夜・週次・月次(_shadow_post)", lambda: SE._shadow_post([{"title": "x"}], SE.GOKUJO_WEBHOOK_ENV)),
+                         ("15時の判定(kiwami_close._post)", lambda: KC._post([{"title": "x"}], env=KC.TIER_LEDGERS["gokujo"][2]))):
+        _hits.clear(); _code[0] = 204; SE._POST_FAILED = False
+        _r = _send()
+        check(f"{_name}: 追加先にだけ1通", _hits == ["http://example.invalid/extra"] and _r is True and SE._POST_FAILED is False)
+        _hits.clear(); _code[0] = 500; SE._POST_FAILED = False
+        _r = _send()
+        check(f"{_name}: 追加先が落ちていても本人chへは送らない", _r is False and set(_hits) == {"http://example.invalid/extra"})
+    SE._POST_FAILED = False; SE._shadow_post([{"title": "x"}], SE.GOKUJO_WEBHOOK_ENV)
+    check("追加先が全滅なら未達にする（保険ランが再送する）", SE._POST_FAILED is True)
+    os.environ["DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"] = ""; _hits.clear(); SE._POST_FAILED = False
+    _r = SE._shadow_post([{"title": "x"}], SE.GOKUJO_WEBHOOK_ENV)
+    check("追加先が未設定なら送らない・失敗扱いにもしない", _r is False and _hits == [] and SE._POST_FAILED is False)
+    os.environ["DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"] = "http://example.invalid/extra"; _code[0] = 204
+    SE.GOKUJO_MAIN_CH_OFF = False; _hits.clear()
+    SE._shadow_post([{"title": "x"}], SE.GOKUJO_WEBHOOK_ENV)
+    check("False に戻せば従来どおり 本人ch→追加先", _hits == ["http://example.invalid/main", "http://example.invalid/extra"])
+finally:
+    SE.GOKUJO_MAIN_CH_OFF = True; SE._POST_FAILED = False
+    _rq.post, _tm.sleep = _real_post, _real_sleep
+    for _k, _v in _keep.items():
+        os.environ.pop(_k, None)
+        if _v is not None: os.environ[_k] = _v
+
 # ── ④ 配信文面 ──
 captured = []
 SE._shadow_post = lambda embeds, env=None: (captured.append((env, embeds)), True)[1]

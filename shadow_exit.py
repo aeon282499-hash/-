@@ -966,6 +966,14 @@ def _shadow_post(embeds: list[dict], env: str = SHADOW_WEBHOOK_ENV) -> bool:
     if KIWAMI_DELIVERY_OFF and _is_kiwami_env(env):     # 極みは廃止（2026-09-27）＝送らない・失敗扱いにもしない（再送を誘発しない）
         print(f"[shadow] {env} は極み廃止(2026-09-27)で送らない（台帳の記録は継続）")
         return False
+    if GOKUJO_MAIN_CH_OFF and env == GOKUJO_WEBHOOK_ENV:  # 極上は追加先だけへ（2026-12-16）
+        if not os.getenv(GOKUJO_EXTRA_ENV, "").strip():
+            print(f"[shadow] {GOKUJO_EXTRA_ENV} 未設定 → 配信スキップ（台帳の記録は継続）")
+            return False
+        sent = gokujo_extra_post(embeds) > 0
+        if not sent:
+            _POST_FAILED = True                           # 追加先が唯一の宛先＝全滅なら未達（保険ランが再送する）
+        return sent
     url = os.getenv(env, "").strip()
     if not url:
         print(f"[shadow] {env} 未設定 → 配信スキップ（台帳の記録は継続）")
@@ -992,6 +1000,10 @@ def _shadow_post(embeds: list[dict], env: str = SHADOW_WEBHOOK_ENV) -> bool:
 # 極上chへの送信が成功した時だけ、Secret DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS（カンマ区切り複数可）へ同じembedを転送。
 # 失敗しても _POST_FAILED は立てない（本体の再送ランで極上chが二重投稿になるのを防ぐ）。
 GOKUJO_EXTRA_ENV = "DISCORD_WEBHOOK_GOKUJO_EXTRA_URLS"
+# 2026-12-16 本人「ここに配信だけいらない ほかに配信してるもんね」（ここ＝BB売りch＝12/3から GOKUJO_URL が指している先）
+# → 極上（前夜・15時の判定・週次・月次）は GOKUJO_URL へ送らず、上の追加先だけへ送る。Secret は消さない
+# （消すと「本体が成功した時だけ転送」の作りで追加先まで止まるため、送る側で外す）。戻すなら False に。
+GOKUJO_MAIN_CH_OFF = True
 
 
 def gokujo_extra_post(embeds: list[dict], tag: str = "shadow") -> int:

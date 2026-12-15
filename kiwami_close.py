@@ -122,6 +122,10 @@ def _post(embeds: list[dict], env: str = WEBHOOK_ENV) -> bool:
     if _off and str(env).startswith("DISCORD_WEBHOOK_SHADOW"):
         print(f"[kiwami_close] {env} は極み廃止(2026-09-27)で送らない（判定の記録は継続）")
         return False
+    if env == TIER_LEDGERS["gokujo"][2]:      # 2026-12-16 極上は本人chへ送らず追加先だけ（shadow_exit.GOKUJO_MAIN_CH_OFF）
+        from shadow_exit import GOKUJO_MAIN_CH_OFF, gokujo_extra_post
+        if GOKUJO_MAIN_CH_OFF:
+            return gokujo_extra_post(embeds, tag="kiwami_close") > 0
     url = os.getenv(env, "").strip()
     if not url:
         print(f"[kiwami_close] {env} 未設定 → 無送信")
