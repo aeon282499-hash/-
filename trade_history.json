@@ -2319,6 +2319,36 @@
       "close": 4420.0,
       "pnl": 0.43,
       "win": true
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "1928.T",
+      "name": "積水ハウス",
+      "direction": "BUY",
+      "open": 3293.0,
+      "close": 3264.0,
+      "pnl": -0.88,
+      "win": false
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "6178.T",
+      "name": "日本郵政",
+      "direction": "BUY",
+      "open": 2220.0,
+      "close": 2180.5,
+      "pnl": -1.78,
+      "win": false
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "2695.T",
+      "name": "くら寿司",
+      "direction": "BUY",
+      "open": 1638.0,
+      "close": 1663.0,
+      "pnl": 1.53,
+      "win": true
     }
   ]
 }
