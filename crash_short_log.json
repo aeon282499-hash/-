@@ -732,7 +732,11 @@
   "tov_oku": 25.6,
   "ma5_up": true,
   "loanable": "×",
-  "result_pct": null,
-  "result_yen": null
+  "result_pct": 8.953,
+  "result_yen": 26859,
+  "exec_date": "2026-12-14",
+  "exec_open": 659.0,
+  "exec_close": 600.0,
+  "gap_pct": 6.46
  }
 ]
