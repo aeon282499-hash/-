@@ -2402,5 +2402,107 @@
   ],
   "made": "2026-12-15T15:53:46+09:00",
   "sent": false
+ },
+ "2026-12-16": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4260",
+    "name": "ハイブリッドテクノロジー",
+    "close": 273.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/16",
+     "stale": false,
+     "fee_pct": 0.62,
+     "day_ok": true,
+     "max_sh": 180000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3624",
+    "name": "アクセルマーク",
+    "close": 136.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/16",
+     "stale": false,
+     "fee_pct": 0.74,
+     "day_ok": true,
+     "max_sh": 500000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7771",
+    "name": "日本精密",
+    "close": 191.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/16",
+     "stale": false,
+     "fee_pct": 0.52,
+     "day_ok": true,
+     "max_sh": 310000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 700.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 4.7,
+     "day": "12/16",
+     "stale": false,
+     "fee_pct": 0.67,
+     "day_ok": true,
+     "max_sh": 90000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-15T18:45:01+09:00",
+  "sent": false
  }
 }
