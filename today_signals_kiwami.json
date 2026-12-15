@@ -1,44 +1,4 @@
 {
-  "date": "2026-12-15",
-  "signals": [
-    {
-      "ticker": "1928.T",
-      "name": "積水ハウス",
-      "direction": "BUY",
-      "prev_close": 3308.0,
-      "limit_price": 3340,
-      "days_cover": 0.4454905718208831,
-      "rsi": 40.64,
-      "deviation": -4.32,
-      "vol_ratio": 2.05,
-      "range_ratio": 1.46,
-      "turnover": 19188252000.0
-    },
-    {
-      "ticker": "6178.T",
-      "name": "日本郵政",
-      "direction": "BUY",
-      "prev_close": 2219.5,
-      "limit_price": 2241,
-      "days_cover": 0.11507286326179313,
-      "rsi": 36.17,
-      "deviation": -5.57,
-      "vol_ratio": 1.2,
-      "range_ratio": 1.76,
-      "turnover": 11271688400.0
-    },
-    {
-      "ticker": "2695.T",
-      "name": "くら寿司",
-      "direction": "BUY",
-      "prev_close": 1633.0,
-      "limit_price": 1649,
-      "days_cover": 0.5438509800159699,
-      "rsi": 41.65,
-      "deviation": -4.11,
-      "vol_ratio": 4.68,
-      "range_ratio": 1.73,
-      "turnover": 2012556000.0
-    }
-  ]
+  "date": "2026-12-16",
+  "signals": []
 }

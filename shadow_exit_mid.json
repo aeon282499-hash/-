@@ -1954,11 +1954,11 @@
     "stop_pct": 3.0,
     "live_stop": 3.0,
     "entry_open": 1259.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
-    "exit_type": null,
-    "exit_date": null
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": 0.199,
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-15"
   },
   {
     "signal_date": "2026-12-11",
@@ -1972,11 +1972,11 @@
     "stop_pct": 3.0,
     "live_stop": 3.0,
     "entry_open": 3685.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
-    "exit_type": null,
-    "exit_date": null
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": -0.543,
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-15"
   },
   {
     "signal_date": "2026-12-14",
@@ -1991,7 +1991,7 @@
     "live_stop": 3.0,
     "entry_open": 4401.0,
     "status": "open",
-    "hold_days": 1,
+    "hold_days": 2,
     "pnl_pct": null,
     "exit_type": null,
     "exit_date": null

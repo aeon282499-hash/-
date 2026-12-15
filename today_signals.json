@@ -1,26 +1,4 @@
 {
-  "date": "2026-12-15",
-  "signals": [
-    {
-      "ticker": "1928.T",
-      "name": "積水ハウス",
-      "direction": "BUY",
-      "prev_close": 3308.0,
-      "limit_price": 3340
-    },
-    {
-      "ticker": "6178.T",
-      "name": "日本郵政",
-      "direction": "BUY",
-      "prev_close": 2219.5,
-      "limit_price": 2241
-    },
-    {
-      "ticker": "2695.T",
-      "name": "くら寿司",
-      "direction": "BUY",
-      "prev_close": 1633.0,
-      "limit_price": 1649
-    }
-  ]
+  "date": "2026-12-16",
+  "signals": []
 }
