@@ -1,4 +1,18 @@
 {
-  "date": "2026-12-16",
-  "signals": []
+  "date": "2026-12-17",
+  "signals": [
+    {
+      "ticker": "8002.T",
+      "name": "丸紅",
+      "direction": "BUY",
+      "prev_close": 4369.0,
+      "limit_price": 4410,
+      "days_cover": 0.5286606884869832,
+      "rsi": 33.29,
+      "deviation": -7.96,
+      "vol_ratio": 1.86,
+      "range_ratio": 1.61,
+      "turnover": 32545598400.0
+    }
+  ]
 }

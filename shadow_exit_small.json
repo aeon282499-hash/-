@@ -1656,11 +1656,12 @@
     "stop_pct": 3.0,
     "live_stop": 3.0,
     "entry_open": 2220.0,
-    "status": "open",
-    "hold_days": 1,
-    "pnl_pct": null,
-    "exit_type": null,
-    "exit_date": null
+    "status": "closed",
+    "hold_days": 2,
+    "pnl_pct": -3.0,
+    "exit_type": "STOP",
+    "exit_date": "2026-12-16",
+    "gap_pnl_pct": -3.176
   },
   {
     "signal_date": "2026-12-15",
@@ -1675,7 +1676,7 @@
     "live_stop": 3.0,
     "entry_open": 1638.0,
     "status": "open",
-    "hold_days": 1,
+    "hold_days": 2,
     "pnl_pct": null,
     "exit_type": null,
     "exit_date": null

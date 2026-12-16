@@ -1,4 +1,12 @@
 {
-  "date": "2026-12-16",
-  "signals": []
+  "date": "2026-12-17",
+  "signals": [
+    {
+      "ticker": "8002.T",
+      "name": "丸紅",
+      "direction": "BUY",
+      "prev_close": 4369.0,
+      "limit_price": 4410
+    }
+  ]
 }
