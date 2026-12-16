@@ -2504,5 +2504,116 @@
   ],
   "made": "2026-12-16T15:15:38+09:00",
   "sent": false
+ },
+ "2026-12-17": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "6721",
+    "name": "ウインテスト",
+    "close": 148.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7776",
+    "name": "セルシード",
+    "close": 208.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/17",
+     "stale": false,
+     "fee_pct": 0.48,
+     "day_ok": true,
+     "max_sh": 330000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5218",
+    "name": "オハラ",
+    "close": 2143.0,
+    "seido": "○",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3624",
+    "name": "アクセルマーク",
+    "close": 164.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/17",
+     "stale": false,
+     "fee_pct": 0.61,
+     "day_ok": true,
+     "max_sh": 500000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "2175",
+    "name": "エス・エム・エス",
+    "close": 2967.0,
+    "seido": "○",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": true
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": true
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-16T18:45:02+09:00",
+  "sent": false
  }
 }

@@ -7555,6 +7555,284 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-17": {
+   "asof": "2026-12-16",
+   "trade_day": "2026-12-17",
+   "made": "2026-12-16 18:09",
+   "n_cand": 14,
+   "rule_a": {
+    "code": "6721",
+    "code5": "67210",
+    "name": "ウインテスト",
+    "mkt": "スタンダード",
+    "close": 148.0,
+    "ret1": 0.4368932038834952,
+    "va": 3222714200.0,
+    "rank_all": 1,
+    "score": 3.71,
+    "ul1": 198.0,
+    "strong": true,
+    "vol20": 0.1224,
+    "dev25": 0.4144,
+    "rng": 0.3398,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "6721",
+     "code5": "67210",
+     "name": "ウインテスト",
+     "mkt": "スタンダード",
+     "close": 148.0,
+     "ret1": 0.4368932038834952,
+     "va": 3222714200.0,
+     "rank_all": 1,
+     "score": 3.71,
+     "ul1": 198.0,
+     "strong": true,
+     "vol20": 0.1224,
+     "dev25": 0.4144,
+     "rng": 0.3398,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3624",
+     "code5": "36240",
+     "name": "アクセルマーク",
+     "mkt": "グロース",
+     "close": 164.0,
+     "ret1": 0.2058823529411764,
+     "va": 1974289600.0,
+     "rank_all": 2,
+     "score": 3.57,
+     "ul1": 214.0,
+     "strong": true,
+     "vol20": 0.1584,
+     "dev25": 0.4356,
+     "rng": 0.3162,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "7776",
+     "code5": "77760",
+     "name": "セルシード",
+     "mkt": "グロース",
+     "close": 208.0,
+     "ret1": 0.31645569620253156,
+     "va": 3645360200.0,
+     "rank_all": 3,
+     "score": 3.36,
+     "ul1": 288.0,
+     "strong": true,
+     "vol20": 0.0788,
+     "dev25": 0.3023,
+     "rng": 0.3228,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "5218",
+     "code5": "52180",
+     "name": "オハラ",
+     "mkt": "スタンダード",
+     "close": 2143.0,
+     "ret1": 0.2294893861158922,
+     "va": 2547004100.0,
+     "rank_all": 4,
+     "score": 2.64,
+     "ul1": 2643.0,
+     "strong": true,
+     "vol20": 0.0638,
+     "dev25": 0.3326,
+     "rng": 0.1239,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [
+      "決算起因"
+     ],
+     "tob": false
+    },
+    {
+     "code": "2175",
+     "code5": "21750",
+     "name": "エス・エム・エス",
+     "mkt": "プライム",
+     "close": 2967.0,
+     "ret1": 0.17738095238095242,
+     "va": 1123492500.0,
+     "rank_all": 5,
+     "score": 2.07,
+     "ul1": 3467.0,
+     "strong": true,
+     "vol20": 0.0458,
+     "dev25": 0.1559,
+     "rng": 0.2016,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "5218",
+      "name": "オハラ",
+      "close": 2143.0,
+      "ret1": 0.2294893861158922,
+      "jsf_stop": false,
+      "jsf_warn": false
+     },
+     {
+      "rank": 2,
+      "code": "2175",
+      "name": "エス・エム・エス",
+      "close": 2967.0,
+      "ret1": 0.17738095238095242,
+      "jsf_stop": false,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 2
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "6721",
+      "name": "ウインテスト",
+      "close": 148.0,
+      "ret1": 0.4368932038834952,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "7776",
+      "name": "セルシード",
+      "close": 208.0,
+      "ret1": 0.31645569620253156,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "5218",
+      "name": "オハラ",
+      "close": 2143.0,
+      "ret1": 0.2294893861158922,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": true
+     },
+     {
+      "rank": 4,
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close": 164.0,
+      "ret1": 0.2058823529411764,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "2175",
+      "name": "エス・エム・エス",
+      "close": 2967.0,
+      "ret1": 0.17738095238095242,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 13
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "4564": "第三者割当による第38回新株予約権(行使価額修正条項付)の大量行使、行使完了及び",
+    "4892": "募集新株予約権(ストック・オプション)の発行に関するお知らせ",
+    "584A": "新株予約権(無償ストック・オプション)の発行に関するお知らせ",
+    "8103": "売出価格等の決定に関するお知らせ",
+    "9425": "(開示事項の経過)第1回及び第4回新株予約権(有償ストックオプション)の強制行使",
+    "9878": "(開示事項の経過)有償ストック・オプション(第14回新株予約権)に係る強制行使条",
+    "198A": "強制行使条項付き有償ストック・オプション (第8回新株予約権)の払込完了に関する",
+    "6740": "第14回新株予約権の一部行使のお知らせ",
+    "6625": "第1回無担保転換社債型新株予約権付社債の発行による調達資金の使途変更に関するお知",
+    "2667": "第17回新株予約権(行使価額修正条項付)の大量行使に関するお知らせ",
+    "3635": "ストック・オプション(第13回新株予約権)の発行内容確定に関するお知らせ",
+    "9621": "売出価格等の決定に関するお知らせ",
+    "4376": "募集新株予約権(有償ストック・オプション)の発行内容確定に関するお知らせ",
+    "4572": "従業員に対する譲渡制限付株式としての新株式発行の払込完了に関するお知らせ",
+    "6088": "第三者割当による自己株式の処分の払込完了に関するお知らせ",
+    "652A": "(訂正)「第三者割当増資の結果に関するお知らせ」の一部訂正について",
+    "3133": "第三者割当による新株式及び第10回新株予約権の払込完了に関するお知らせ",
+    "4436": "株式会社NTTデータとの資本業務提携の開始、株式の売出しの完了並びに主要株主及び",
+    "7459": "臨時株主総会における議決権行使結果に関するお知らせ",
+    "5248": "第三者割当による第2回新株予約権(行使価額修正型新株予約権への転換権付)の発行に",
+    "6194": "当社連結子会社MICOTHによるAIエージェントβ版の利用企業募集開始に関するお"
+   },
+   "tob_out": [
+    {
+     "code": "7238",
+     "name": "曙ブレーキ工業",
+     "ret1": 0.1287128712871286
+    }
+   ],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -12911,6 +13189,215 @@
       "close": 1688.0,
       "high": 1727.0,
       "yen": 0,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-16": {
+   "trade_day": "2026-12-16",
+   "asof": "2026-12-15",
+   "made": "2026-12-16 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4260",
+     "name": "ハイブリッドテクノロジー",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 293.0,
+       "shares": 1100,
+       "sell": null
+      },
+      {
+       "lim": 306.0,
+       "shares": 500,
+       "sell": null
+      }
+     ],
+     "open": 275.0,
+     "close": 250.0,
+     "high": 279.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3624",
+     "name": "アクセルマーク",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 146.0,
+       "shares": 2200,
+       "sell": 146.0
+      },
+      {
+       "lim": 153.0,
+       "shares": 1000,
+       "sell": 153.0
+      }
+     ],
+     "open": 134.0,
+     "close": 164.0,
+     "high": 176.0,
+     "status": "約定",
+     "yen": -50600,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4395",
+     "name": "アクリート",
+     "rank_all": 3,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 884.0,
+     "close": 846.0,
+     "high": 909.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3858",
+     "name": "ユビキタスＡＩ",
+     "rank_all": 4,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 760.0,
+     "close": 641.0,
+     "high": 828.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4370",
+     "name": "モビルス",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 276.0,
+     "close": 279.0,
+     "high": 283.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-16",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "4260",
+      "name": "ハイブリッドテクノロジー",
+      "close_prev": 273.0,
+      "legs": [
+       {
+        "lim": 293.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 314.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 275.0,
+      "close": 250.0,
+      "high": 279.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close_prev": 136.0,
+      "legs": [
+       {
+        "lim": 146.0,
+        "shares": 200,
+        "sell": 146.0,
+        "pct": -12.32876712328767
+       },
+       {
+        "lim": 157.0,
+        "shares": 400,
+        "sell": 157.0,
+        "pct": -4.45859872611465
+       }
+      ],
+      "status": "約定",
+      "open": 134.0,
+      "close": 164.0,
+      "high": 176.0,
+      "yen": -6400,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "7771",
+      "name": "日本精密",
+      "close_prev": 191.0,
+      "legs": [
+       {
+        "lim": 205.0,
+        "shares": 200,
+        "sell": null
+       },
+       {
+        "lim": 214.0,
+        "shares": 500,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 174.0,
+      "close": 186.0,
+      "high": 200.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close_prev": 700.0,
+      "legs": [
+       {
+        "lim": 749.0,
+        "shares": 100,
+        "sell": 760.0,
+        "pct": 15.657894736842104
+       },
+       {
+        "lim": 784.0,
+        "shares": 200,
+        "sell": 784.0,
+        "pct": 18.239795918367346
+       }
+      ],
+      "status": "約定",
+      "open": 760.0,
+      "close": 641.0,
+      "high": 828.0,
+      "yen": 40500,
       "sclose": false
      }
     ],
