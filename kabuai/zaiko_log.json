@@ -2615,5 +2615,102 @@
   ],
   "made": "2026-12-17T06:01:56+09:00",
   "sent": false
+ },
+ "2026-12-18": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "4586",
+    "name": "メドレックス",
+    "close": 161.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/18",
+     "stale": false,
+     "fee_pct": 0.62,
+     "day_ok": true,
+     "max_sh": 570000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "2667",
+    "name": "イメージ　ワン",
+    "close": 129.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5597",
+    "name": "ブルーイノベーション",
+    "close": 899.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/18",
+     "stale": false,
+     "fee_pct": 0.11,
+     "day_ok": true,
+     "max_sh": 70000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4598",
+    "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+    "close": 119.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/18",
+     "stale": false,
+     "fee_pct": 0.84,
+     "day_ok": true,
+     "max_sh": 550000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-17T18:45:01+09:00",
+  "sent": false
  }
 }

@@ -7833,6 +7833,236 @@
    ],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-18": {
+   "asof": "2026-12-17",
+   "trade_day": "2026-12-18",
+   "made": "2026-12-17 18:09",
+   "n_cand": 26,
+   "rule_a": null,
+   "rule_a_why": "1位 2667 は除外（日証金停止）",
+   "rows": [
+    {
+     "code": "2667",
+     "code5": "26670",
+     "name": "イメージ　ワン",
+     "mkt": "スタンダード",
+     "close": 129.0,
+     "ret1": 0.303030303030303,
+     "va": 2052107500.0,
+     "rank_all": 1,
+     "score": 3.88,
+     "ul1": 179.0,
+     "strong": true,
+     "vol20": 0.1043,
+     "dev25": 0.7292,
+     "rng": 0.2929,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "イメージワン 申込停止 新規売り",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    },
+    {
+     "code": "4586",
+     "code5": "45860",
+     "name": "メドレックス",
+     "mkt": "スタンダード",
+     "close": 161.0,
+     "ret1": 0.4504504504504505,
+     "va": 3413976000.0,
+     "rank_all": 2,
+     "score": 3.61,
+     "ul1": 211.0,
+     "strong": true,
+     "vol20": 0.2196,
+     "dev25": 0.6947,
+     "rng": 0.1351,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": true,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4598",
+     "code5": "45980",
+     "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+     "mkt": "グロース",
+     "close": 119.0,
+     "ret1": 0.17821782178217815,
+     "va": 841423000.0,
+     "rank_all": 3,
+     "score": 3.53,
+     "ul1": 169.0,
+     "strong": true,
+     "vol20": 0.1701,
+     "dev25": 0.3735,
+     "rng": 0.1683,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "6787",
+     "code5": "67870",
+     "name": "メイコー",
+     "mkt": "プライム",
+     "close": 10810.0,
+     "ret1": 0.16111707841031153,
+     "va": 19879124000.0,
+     "rank_all": 4,
+     "score": 2.92,
+     "ul1": 13810.0,
+     "strong": false,
+     "vol20": 0.0869,
+     "dev25": 0.1521,
+     "rng": 0.1171,
+     "seido": "○",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "657A",
+     "code5": "657A0",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "mkt": "グロース",
+     "close": 808.0,
+     "ret1": 0.10989010989010994,
+     "va": 5609165200.0,
+     "rank_all": 5,
+     "score": 2.69,
+     "ul1": 958.0,
+     "strong": false,
+     "vol20": null,
+     "dev25": null,
+     "rng": 0.1621,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "2667",
+      "name": "イメージ　ワン",
+      "close": 129.0,
+      "ret1": 0.303030303030303,
+      "jsf_stop": true,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 1
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "4586",
+      "name": "メドレックス",
+      "close": 161.0,
+      "ret1": 0.4504504504504505,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "2667",
+      "name": "イメージ　ワン",
+      "close": 129.0,
+      "ret1": 0.303030303030303,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "5597",
+      "name": "ブルーイノベーション",
+      "close": 899.0,
+      "ret1": 0.17979002624671914,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "4598",
+      "name": "Ｄｅｌｔａ−Ｆｌｙ　Ｐｈ",
+      "close": 119.0,
+      "ret1": 0.17821782178217815,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 26
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "4576": "第14回新株予約権(行使価額修正条項付)の大量行使に関するお知らせ",
+    "4882": "行使価額修正条項付新株予約権の大量行使に関するお知らせ",
+    "4594": "第三者割当による第21回新株予約権(行使価額修正条項付)の 大量行使に関するお知",
+    "206A": "第三者割当による新株式及び第22回新株予約権(行使価額修正条項付)の払込完了に関",
+    "269A": "第1回新株予約権(信託型ストックオプション)の消滅に関するお知らせ",
+    "3358": "(訂正)「第三者割当による新株式及び第6回新株予約権の発行並びに主要株主の異動に",
+    "2156": "自己株式を活用した第三者割当による第5回新株予約権(行使価額修正条項付)の発行に",
+    "4596": "第三者割当により発行された第41回新株予約権(行使価額修正条項付)の 大量行使に",
+    "4412": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+    "4418": "子会社への増資および特定子会社の異動に関するお知らせ",
+    "4477": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
+    "4479": "ストック・オプション(新株予約権)の発行に関するお知らせ",
+    "6189": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+    "4337": "譲渡制限付株式としての新株式発行に関するお知らせ",
+    "4564": "第三者割当による第38回新株予約権(行使価額修正条項付)の大量行使、行使完了及び",
+    "4892": "募集新株予約権(ストック・オプション)の発行に関するお知らせ",
+    "584A": "新株予約権(無償ストック・オプション)の発行に関するお知らせ",
+    "8103": "売出価格等の決定に関するお知らせ",
+    "9425": "(開示事項の経過)第1回及び第4回新株予約権(有償ストックオプション)の強制行使",
+    "9878": "(開示事項の経過)有償ストック・オプション(第14回新株予約権)に係る強制行使条",
+    "198A": "強制行使条項付き有償ストック・オプション (第8回新株予約権)の払込完了に関する",
+    "6740": "第14回新株予約権の一部行使のお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -13398,6 +13628,202 @@
       "close": 641.0,
       "high": 828.0,
       "yen": 40500,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-17": {
+   "trade_day": "2026-12-17",
+   "asof": "2026-12-16",
+   "made": "2026-12-17 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6721",
+     "name": "ウインテスト",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 159.0,
+       "shares": 2000,
+       "sell": null
+      },
+      {
+       "lim": 166.0,
+       "shares": 1000,
+       "sell": null
+      }
+     ],
+     "open": 133.0,
+     "close": 134.0,
+     "high": 154.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3624",
+     "name": "アクセルマーク",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 176.0,
+       "shares": 1800,
+       "sell": 193.0
+      },
+      {
+       "lim": 184.0,
+       "shares": 900,
+       "sell": 193.0
+      }
+     ],
+     "open": 193.0,
+     "close": 172.0,
+     "high": 200.0,
+     "status": "約定",
+     "yen": 56700,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "7776",
+     "name": "セルシード",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 223.0,
+       "shares": 1400,
+       "sell": 223.0
+      },
+      {
+       "lim": 233.0,
+       "shares": 700,
+       "sell": null
+      }
+     ],
+     "open": 216.0,
+     "close": 190.0,
+     "high": 224.0,
+     "status": "約定",
+     "yen": 46200,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "5218",
+     "name": "オハラ",
+     "rank_all": 4,
+     "skip": "貸借で売り禁でない",
+     "legs": [],
+     "open": 2164.0,
+     "close": 2253.0,
+     "high": 2286.0,
+     "status": "見送り",
+     "yen": null
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "2175",
+     "name": "エス・エム・エス",
+     "rank_all": 5,
+     "skip": "貸借で売り禁でない",
+     "legs": [],
+     "open": 2917.0,
+     "close": 2580.0,
+     "high": 2932.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-17",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "6721",
+      "name": "ウインテスト",
+      "close_prev": 148.0,
+      "legs": [
+       {
+        "lim": 159.0,
+        "shares": 200,
+        "sell": null
+       },
+       {
+        "lim": 171.0,
+        "shares": 500,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 133.0,
+      "close": 134.0,
+      "high": 154.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "7776",
+      "name": "セルシード",
+      "close_prev": 208.0,
+      "legs": [
+       {
+        "lim": 223.0,
+        "shares": 100,
+        "sell": 223.0,
+        "pct": 14.798206278026907
+       },
+       {
+        "lim": 240.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 216.0,
+      "close": 190.0,
+      "high": 224.0,
+      "yen": 3300,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close_prev": 164.0,
+      "legs": [
+       {
+        "lim": 176.0,
+        "shares": 200,
+        "sell": 193.0,
+        "pct": 10.880829015544041
+       },
+       {
+        "lim": 184.0,
+        "shares": 500,
+        "sell": 193.0,
+        "pct": 10.880829015544041
+       }
+      ],
+      "status": "約定",
+      "open": 193.0,
+      "close": 172.0,
+      "high": 200.0,
+      "yen": 14700,
       "sclose": false
      }
     ],
