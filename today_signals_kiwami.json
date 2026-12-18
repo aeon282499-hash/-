@@ -1,57 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "signals": [
     {
-      "ticker": "8316.T",
-      "name": "三井住友フィナンシャルグループ",
+      "ticker": "7261.T",
+      "name": "マツダ",
       "direction": "BUY",
-      "prev_close": 2878.0,
-      "limit_price": 2906,
-      "days_cover": 1.1764032368809139,
-      "rsi": 37.6,
-      "deviation": -5.99,
-      "vol_ratio": 1.36,
-      "range_ratio": 1.74,
-      "turnover": 84443004750.0
-    },
-    {
-      "ticker": "5947.T",
-      "name": "リンナイ",
-      "direction": "BUY",
-      "prev_close": 3446.0,
-      "limit_price": 3480,
-      "days_cover": 0.08925850532250393,
-      "rsi": 39.09,
-      "deviation": -3.75,
-      "vol_ratio": 1.47,
-      "range_ratio": 1.59,
-      "turnover": 2123249700.0
-    },
-    {
-      "ticker": "7182.T",
-      "name": "ゆうちょ銀行",
-      "direction": "BUY",
-      "prev_close": 2759.0,
-      "limit_price": 2786,
-      "days_cover": 0.3592182966732008,
-      "rsi": 34.05,
-      "deviation": -8.01,
-      "vol_ratio": 1.21,
-      "range_ratio": 1.51,
-      "turnover": 20503979000.0
-    },
-    {
-      "ticker": "8233.T",
-      "name": "高島屋",
-      "direction": "BUY",
-      "prev_close": 1950.5,
-      "limit_price": 1970,
-      "days_cover": 0.47940505387955334,
-      "rsi": 32.14,
-      "deviation": -8.75,
-      "vol_ratio": 2.43,
-      "range_ratio": 1.36,
-      "turnover": 6347772750.0
+      "prev_close": 991.5,
+      "limit_price": 1001,
+      "days_cover": 0.8479951576139907,
+      "rsi": 37.22,
+      "deviation": -6.5,
+      "vol_ratio": 2.3,
+      "range_ratio": 0.61,
+      "turnover": 15909120240.0
     }
   ]
 }

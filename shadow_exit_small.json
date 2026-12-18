@@ -1692,12 +1692,12 @@
     "atr_pct": 2.888,
     "stop_pct": 3.0,
     "live_stop": 3.0,
-    "entry_open": null,
-    "status": "pending",
+    "entry_open": 2937.0,
+    "status": "expired",
     "hold_days": 0,
     "pnl_pct": null,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "NOFILL",
+    "exit_date": "2026-12-18"
   },
   {
     "signal_date": "2026-12-18",
@@ -1710,12 +1710,12 @@
     "atr_pct": 2.915,
     "stop_pct": 3.0,
     "live_stop": 3.0,
-    "entry_open": null,
-    "status": "pending",
+    "entry_open": 2800.0,
+    "status": "expired",
     "hold_days": 0,
     "pnl_pct": null,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "NOFILL",
+    "exit_date": "2026-12-18"
   },
   {
     "signal_date": "2026-12-18",
@@ -1726,6 +1726,24 @@
     "prev_close": 1950.5,
     "limit_price": 1970,
     "atr_pct": 2.776,
+    "stop_pct": 3.0,
+    "live_stop": 3.0,
+    "entry_open": 1970.0,
+    "status": "open",
+    "hold_days": 1,
+    "pnl_pct": null,
+    "exit_type": null,
+    "exit_date": null
+  },
+  {
+    "signal_date": "2026-12-21",
+    "entry_date": "2026-12-21",
+    "ticker": "7261.T",
+    "name": "マツダ",
+    "size": 300000,
+    "prev_close": 991.5,
+    "limit_price": 1001,
+    "atr_pct": 2.664,
     "stop_pct": 3.0,
     "live_stop": 3.0,
     "entry_open": null,

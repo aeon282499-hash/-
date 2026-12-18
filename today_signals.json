@@ -1,26 +1,4 @@
 {
-  "date": "2026-12-18",
-  "signals": [
-    {
-      "ticker": "5947.T",
-      "name": "リンナイ",
-      "direction": "BUY",
-      "prev_close": 3446.0,
-      "limit_price": 3480
-    },
-    {
-      "ticker": "7182.T",
-      "name": "ゆうちょ銀行",
-      "direction": "BUY",
-      "prev_close": 2759.0,
-      "limit_price": 2786
-    },
-    {
-      "ticker": "8233.T",
-      "name": "高島屋",
-      "direction": "BUY",
-      "prev_close": 1950.5,
-      "limit_price": 1970
-    }
-  ]
+  "date": "2026-12-21",
+  "signals": []
 }
