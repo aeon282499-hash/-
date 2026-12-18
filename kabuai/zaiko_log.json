@@ -2712,5 +2712,121 @@
   ],
   "made": "2026-12-18T02:55:18+09:00",
   "sent": false
+ },
+ "2026-12-21": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "2459",
+    "name": "アウンコンサルティング",
+    "close": 118.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/21",
+     "stale": false,
+     "fee_pct": 0.85,
+     "day_ok": true,
+     "max_sh": 660000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7771",
+    "name": "日本精密",
+    "close": 229.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/21",
+     "stale": false,
+     "fee_pct": 0.74,
+     "day_ok": true,
+     "max_sh": 310000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "184A",
+    "name": "学びエイド",
+    "close": 605.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/21",
+     "stale": false,
+     "fee_pct": 0.17,
+     "day_ok": true,
+     "max_sh": 160000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "2667",
+    "name": "イメージ　ワン",
+    "close": 160.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6721",
+    "name": "ウインテスト",
+    "close": 166.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-18T18:45:03+09:00",
+  "sent": false
  }
 }
