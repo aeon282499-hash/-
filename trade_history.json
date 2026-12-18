@@ -2349,6 +2349,26 @@
       "close": 1663.0,
       "pnl": 1.53,
       "win": true
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "5947.T",
+      "name": "リンナイ",
+      "direction": "BUY",
+      "open": 3446.0,
+      "close": 3465.0,
+      "pnl": 0.55,
+      "win": true
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "8233.T",
+      "name": "高島屋",
+      "direction": "BUY",
+      "open": 1970.0,
+      "close": 1956.5,
+      "pnl": -0.69,
+      "win": false
     }
   ]
 }
