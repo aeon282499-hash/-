@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-17 23:11:22",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-20 23:11:47",
   "signals": [],
   "sell_signals": [],
   "diag": {
-    "raw_buy": 6,
+    "raw_buy": 2,
     "earnings_skip": 0,
     "sector_pass": 0,
     "theme_pass": 0,
