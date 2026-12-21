@@ -8348,6 +8348,284 @@
    ],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-22": {
+   "asof": "2026-12-21",
+   "trade_day": "2026-12-22",
+   "made": "2026-12-21 18:09",
+   "n_cand": 41,
+   "rule_a": {
+    "code": "6721",
+    "code5": "67210",
+    "name": "ウインテスト",
+    "mkt": "スタンダード",
+    "close": 216.0,
+    "ret1": 0.3012048192771084,
+    "va": 7737436100.0,
+    "rank_all": 1,
+    "score": 3.98,
+    "ul1": 296.0,
+    "strong": true,
+    "vol20": 0.1414,
+    "dev25": 0.9417,
+    "rng": 0.3916,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "6721",
+     "code5": "67210",
+     "name": "ウインテスト",
+     "mkt": "スタンダード",
+     "close": 216.0,
+     "ret1": 0.3012048192771084,
+     "va": 7737436100.0,
+     "rank_all": 1,
+     "score": 3.98,
+     "ul1": 296.0,
+     "strong": true,
+     "vol20": 0.1414,
+     "dev25": 0.9417,
+     "rng": 0.3916,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "5240",
+     "code5": "52400",
+     "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+     "mkt": "グロース",
+     "close": 181.0,
+     "ret1": 0.38167938931297707,
+     "va": 1141284500.0,
+     "rank_all": 2,
+     "score": 3.8,
+     "ul1": 231.0,
+     "strong": true,
+     "vol20": 0.0946,
+     "dev25": 0.4701,
+     "rng": 0.2901,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "ｍｏｎｏＡＩ　ｔｅｃｈｎｏｌｏｇｙ 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    },
+    {
+     "code": "657A",
+     "code5": "657A0",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "mkt": "グロース",
+     "close": 906.0,
+     "ret1": 0.19841269841269837,
+     "va": 4364296500.0,
+     "rank_all": 3,
+     "score": 3.57,
+     "ul1": 1056.0,
+     "strong": true,
+     "vol20": 0.1041,
+     "dev25": null,
+     "rng": 0.1601,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4498",
+     "code5": "44980",
+     "name": "サイバートラスト",
+     "mkt": "グロース",
+     "close": 2726.0,
+     "ret1": 0.1724731182795698,
+     "va": 14081940300.0,
+     "rank_all": 4,
+     "score": 3.35,
+     "ul1": 3226.0,
+     "strong": true,
+     "vol20": 0.0879,
+     "dev25": 0.4202,
+     "rng": 0.1398,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "サイバートラスト 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    },
+    {
+     "code": "6522",
+     "code5": "65220",
+     "name": "アスタリスク",
+     "mkt": "グロース",
+     "close": 1050.0,
+     "ret1": 0.16666666666666674,
+     "va": 1426498400.0,
+     "rank_all": 5,
+     "score": 3.27,
+     "ul1": 1350.0,
+     "strong": false,
+     "vol20": 0.0648,
+     "dev25": 0.4552,
+     "rng": 0.1556,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "（株）アスタリスク 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close": 181.0,
+      "ret1": 0.38167938931297707,
+      "jsf_stop": true,
+      "jsf_warn": false
+     },
+     {
+      "rank": 2,
+      "code": "4498",
+      "name": "サイバートラスト",
+      "close": 2726.0,
+      "ret1": 0.1724731182795698,
+      "jsf_stop": true,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 2
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close": 181.0,
+      "ret1": 0.38167938931297707,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "6721",
+      "name": "ウインテスト",
+      "close": 216.0,
+      "ret1": 0.3012048192771084,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "7218",
+      "name": "田中精密工業",
+      "close": 1413.0,
+      "ret1": 0.2695417789757413,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close": 886.0,
+      "ret1": 0.20380434782608692,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+      "close": 906.0,
+      "ret1": 0.19841269841269837,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 41
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "5574": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "1783": "(開示事項の経過)有償ストックオプション(第10回新株予約権)の消滅に関するお知",
+    "195A": "(開示事項の変更)「第三者割当による新株式発行並びに主要株主、主要株主である筆頭",
+    "7034": "ストックオプション(新株予約権)の発行に関するお知らせ",
+    "9425": "有償新株予約権(業績連動型有償ストックオプション)の発行に関するお知らせ",
+    "4583": "第三者割当てによる第24回新株予約権(行使価額修正条項付)及び第3回無担保普通社",
+    "7072": "業績連動型株式報酬としての新株発行に関するお知らせ",
+    "8789": "(開示事項の経過)連結子会社の資本業務提携に伴う第三者割当増資に係る払込完了に関",
+    "3070": "第三者割当による新株式及び第8回新株予約権の発行に係る払込完了に関するお知らせ",
+    "9438": "第31期定時株主総会における議決権行使の結果に関するお知らせ",
+    "9556": "新株予約権(有償ストック・オプション及び税制適格ストック・オプション) の発行に",
+    "9639": "第三者割当の結果に関するお知らせ",
+    "190A": "第三者割当により発行された第12回新株予約権(行使価額修正条項付)の大量行使に関",
+    "4704": "ストックオプション(新株予約権)の発行内容確定に関するお知らせ",
+    "2602": "イタリアにおける子会社の増資(連結子会社化・特定子会社化)および食用油脂加工工場",
+    "130A": "第5回(行使価額修正条項付)の大量行使に関するお知らせ",
+    "276A": "当社の取締役に対する譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "3668": "譲渡制限付株式報酬としての新株式発行に関するお知らせ",
+    "4056": "ストック・オプション(新株予約権)の取得・消却に関するお知らせ",
+    "6030": "子会社の増資に関するお知らせ",
+    "6785": "従業員持株会向け譲渡制限付株式インセンティブとしての新株式の発行の払込完了及び一",
+    "9257": "第6回定時株主総会における議決権行使指図のための権利確定日に関するお知らせ",
+    "9983": "株式報酬型ストックオプション(新株予約権)の発行内容確定に関するお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -14326,6 +14604,266 @@
       "high": 118.0,
       "yen": 0,
       "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-21": {
+   "trade_day": "2026-12-21",
+   "asof": "2026-12-18",
+   "made": "2026-12-21 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6721",
+     "name": "ウインテスト",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 178.0,
+       "shares": 1800,
+       "sell": 178.0
+      },
+      {
+       "lim": 186.0,
+       "shares": 800,
+       "sell": 186.0
+      }
+     ],
+     "open": 169.0,
+     "close": 216.0,
+     "high": 216.0,
+     "status": "約定",
+     "yen": -92400,
+     "sclose": true
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "2667",
+     "name": "イメージ　ワン",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 172.0,
+       "shares": 1900,
+       "sell": 172.0
+      },
+      {
+       "lim": 180.0,
+       "shares": 900,
+       "sell": null
+      }
+     ],
+     "open": 150.0,
+     "close": 147.0,
+     "high": 174.0,
+     "status": "約定",
+     "yen": 47500,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "184A",
+     "name": "学びエイド",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 648.0,
+       "shares": 500,
+       "sell": null
+      },
+      {
+       "lim": 678.0,
+       "shares": 200,
+       "sell": null
+      }
+     ],
+     "open": 556.0,
+     "close": 555.0,
+     "high": 595.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "2459",
+     "name": "アウンコンサルティング",
+     "rank_all": 4,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 127.0,
+       "shares": 2600,
+       "sell": 143.0
+      },
+      {
+       "lim": 133.0,
+       "shares": 1200,
+       "sell": 143.0
+      }
+     ],
+     "open": 143.0,
+     "close": 115.0,
+     "high": 143.0,
+     "status": "約定",
+     "yen": 106400,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4847",
+     "name": "インテリジェント　ウェイ",
+     "rank_all": 5,
+     "skip": "TOB/MBO",
+     "legs": [],
+     "open": 3610.0,
+     "close": 3605.0,
+     "high": 3610.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-21",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "2459",
+      "name": "アウンコンサルティング",
+      "close_prev": 118.0,
+      "legs": [
+       {
+        "lim": 127.0,
+        "shares": 200,
+        "sell": 143.0,
+        "pct": 19.58041958041958
+       },
+       {
+        "lim": 136.0,
+        "shares": 400,
+        "sell": 143.0,
+        "pct": 19.58041958041958
+       }
+      ],
+      "status": "約定",
+      "open": 143.0,
+      "close": 115.0,
+      "high": 143.0,
+      "yen": 16800,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "7771",
+      "name": "日本精密",
+      "close_prev": 229.0,
+      "legs": [
+       {
+        "lim": 246.0,
+        "shares": 100,
+        "sell": 252.0,
+        "pct": 7.142857142857142
+       },
+       {
+        "lim": 264.0,
+        "shares": 300,
+        "sell": 264.0,
+        "pct": 11.363636363636363
+       }
+      ],
+      "status": "約定",
+      "open": 252.0,
+      "close": 234.0,
+      "high": 265.0,
+      "yen": 10800,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "184A",
+      "name": "学びエイド",
+      "close_prev": 605.0,
+      "legs": [
+       {
+        "lim": 648.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 678.0,
+        "shares": 200,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 556.0,
+      "close": 555.0,
+      "high": 595.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "2667",
+      "name": "イメージ　ワン",
+      "close_prev": 160.0,
+      "legs": [
+       {
+        "lim": 172.0,
+        "shares": 200,
+        "sell": 172.0,
+        "pct": 14.534883720930234
+       },
+       {
+        "lim": 180.0,
+        "shares": 500,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 150.0,
+      "close": 147.0,
+      "high": 174.0,
+      "yen": 5000,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "6721",
+      "name": "ウインテスト",
+      "close_prev": 166.0,
+      "legs": [
+       {
+        "lim": 178.0,
+        "shares": 200,
+        "sell": 178.0,
+        "pct": -21.34831460674157
+       },
+       {
+        "lim": 186.0,
+        "shares": 500,
+        "sell": 186.0,
+        "pct": -16.129032258064516
+       }
+      ],
+      "status": "約定",
+      "open": 169.0,
+      "close": 216.0,
+      "high": 216.0,
+      "yen": -22600,
+      "sclose": true
      }
     ],
     "sent": true

@@ -2828,5 +2828,150 @@
   ],
   "made": "2026-12-20T18:06:30+09:00",
   "sent": false
+ },
+ "2026-12-22": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "5240",
+    "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+    "close": 181.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/22",
+     "stale": false,
+     "fee_pct": 0.55,
+     "day_ok": true,
+     "max_sh": 440000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6721",
+    "name": "ウインテスト",
+    "close": 216.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7218",
+    "name": "田中精密工業",
+    "close": 1413.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/22",
+     "stale": false,
+     "fee_pct": 0.07,
+     "day_ok": true,
+     "max_sh": 50000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 886.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 4.7,
+     "day": "12/22",
+     "stale": false,
+     "fee_pct": 0.53,
+     "day_ok": true,
+     "max_sh": 90000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "657A",
+    "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+    "close": 906.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 3.7,
+     "day": "12/22",
+     "stale": false,
+     "fee_pct": 0.41,
+     "day_ok": true,
+     "max_sh": 100000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "4498",
+    "name": "サイバートラスト",
+    "close": 2726.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 5.7,
+     "day": "12/22",
+     "stale": false,
+     "fee_pct": 0.21,
+     "day_ok": true,
+     "max_sh": 30000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-21T18:45:01+09:00",
+  "sent": false
  }
 }
