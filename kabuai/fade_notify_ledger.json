@@ -8626,6 +8626,258 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-23": {
+   "asof": "2026-12-22",
+   "trade_day": "2026-12-23",
+   "made": "2026-12-22 18:09",
+   "n_cand": 18,
+   "rule_a": {
+    "code": "669A",
+    "code5": "669A0",
+    "name": "Ｍ＆Ａロイヤルアドバイザ",
+    "mkt": "グロース",
+    "close": 353.0,
+    "ret1": 0.2652329749103943,
+    "va": 2394797600.0,
+    "rank_all": 1,
+    "score": 3.67,
+    "ul1": 433.0,
+    "strong": true,
+    "vol20": null,
+    "dev25": null,
+    "rng": 0.2975,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "669A",
+     "code5": "669A0",
+     "name": "Ｍ＆Ａロイヤルアドバイザ",
+     "mkt": "グロース",
+     "close": 353.0,
+     "ret1": 0.2652329749103943,
+     "va": 2394797600.0,
+     "rank_all": 1,
+     "score": 3.67,
+     "ul1": 433.0,
+     "strong": true,
+     "vol20": null,
+     "dev25": null,
+     "rng": 0.2975,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "462A",
+     "code5": "462A0",
+     "name": "ＦＵＮＤＩＮＮＯ",
+     "mkt": "グロース",
+     "close": 181.0,
+     "ret1": 0.3609022556390977,
+     "va": 560981100.0,
+     "rank_all": 2,
+     "score": 3.51,
+     "ul1": 231.0,
+     "strong": true,
+     "vol20": 0.1265,
+     "dev25": 0.206,
+     "rng": 0.3759,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4586",
+     "code5": "45860",
+     "name": "メドレックス",
+     "mkt": "スタンダード",
+     "close": 187.0,
+     "ret1": 0.16874999999999996,
+     "va": 4104911500.0,
+     "rank_all": 3,
+     "score": 3.32,
+     "ul1": 237.0,
+     "strong": false,
+     "vol20": 0.1591,
+     "dev25": 0.692,
+     "rng": 0.2,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": true,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4582",
+     "code5": "45820",
+     "name": "シンバイオ製薬",
+     "mkt": "グロース",
+     "close": 104.0,
+     "ret1": 0.1954022988505748,
+     "va": 4805891500.0,
+     "rank_all": 4,
+     "score": 3.08,
+     "ul1": 154.0,
+     "strong": true,
+     "vol20": 0.1719,
+     "dev25": 0.0788,
+     "rng": 0.3103,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "184A",
+     "code5": "184A0",
+     "name": "学びエイド",
+     "mkt": "グロース",
+     "close": 655.0,
+     "ret1": 0.18018018018018012,
+     "va": 627534500.0,
+     "rank_all": 5,
+     "score": 2.99,
+     "ul1": 755.0,
+     "strong": true,
+     "vol20": 0.0987,
+     "dev25": 0.8482,
+     "rng": 0.1387,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [],
+    "n_loan17": 0
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "462A",
+      "name": "ＦＵＮＤＩＮＮＯ",
+      "close": 181.0,
+      "ret1": 0.3609022556390977,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close": 104.0,
+      "ret1": 0.1954022988505748,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "184A",
+      "name": "学びエイド",
+      "close": 655.0,
+      "ret1": 0.18018018018018012,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "4586",
+      "name": "メドレックス",
+      "close": 187.0,
+      "ret1": 0.16874999999999996,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+      "close": 1056.0,
+      "ret1": 0.16556291390728473,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 18
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "5591": "ストック・オプション(新株予約権)の発行内容確定に関するお知らせ",
+    "2998": "ストック・オプション(新株予約権)の発行に関するお知らせ",
+    "3672": "(開示事項の経過)第11回新株予約権及び第12回新株予約権の取得及び消却の完了に",
+    "6072": "当社が取得する第8回新株予約権の譲渡候補先の選定について",
+    "141A": "第三者割当による第20回新株予約権の行使価額等の確定に関するお知らせ",
+    "3113": "連結子会社の第三者割当により発行される株式の募集及び子会社の異動に関するお知らせ",
+    "6289": "(訂正)「有償ストック・オプション(新株予約権)の発行に関するお知らせ」の一部訂",
+    "6750": "社員持株会を通じた譲渡制限付株式付与のための第三者割当による自己株式の処分の払込",
+    "9253": "有償ストック・オプション(新株予約権)の発行に関するお知らせ",
+    "9399": "臨時株主総会の決議事項(第三者割当による新株式及び新株予約権の発行)の実施時期の",
+    "3988": "譲渡制限付株式報酬としての新株式発行の払込完了に関するお知らせ",
+    "6294": "第1回無担保転換社債型新株予約権付社債の転換価額及び下限転換価額並びに 第5回新",
+    "4575": "第22回新株予約権(行使価額修正条項付)に係る行使停止指定期間延長の通知に関する",
+    "3350": "臨時株主総会の延会に向けた議決権の事前行使方法及び議決権を行使いただいた株主様へ",
+    "5574": "譲渡制限付株式報酬としての新株式の発行に関するお知らせ",
+    "1783": "(開示事項の経過)有償ストックオプション(第10回新株予約権)の消滅に関するお知",
+    "195A": "(開示事項の変更)「第三者割当による新株式発行並びに主要株主、主要株主である筆頭",
+    "7034": "ストックオプション(新株予約権)の発行に関するお知らせ",
+    "9425": "有償新株予約権(業績連動型有償ストックオプション)の発行に関するお知らせ",
+    "4583": "第三者割当てによる第24回新株予約権(行使価額修正条項付)及び第3回無担保普通社",
+    "7072": "業績連動型株式報酬としての新株発行に関するお知らせ",
+    "8789": "(開示事項の経過)連結子会社の資本業務提携に伴う第三者割当増資に係る払込完了に関"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -14863,6 +15115,248 @@
       "close": 216.0,
       "high": 216.0,
       "yen": -22600,
+      "sclose": true
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-22": {
+   "trade_day": "2026-12-22",
+   "asof": "2026-12-21",
+   "made": "2026-12-22 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6721",
+     "name": "ウインテスト",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 232.0,
+       "shares": 1400,
+       "sell": null
+      },
+      {
+       "lim": 242.0,
+       "shares": 600,
+       "sell": null
+      }
+     ],
+     "open": 216.0,
+     "close": 171.0,
+     "high": 222.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "5240",
+     "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 194.0,
+       "shares": 1700,
+       "sell": 225.0
+      },
+      {
+       "lim": 203.0,
+       "shares": 800,
+       "sell": 225.0
+      }
+     ],
+     "open": 225.0,
+     "close": 190.0,
+     "high": 226.0,
+     "status": "約定",
+     "yen": 87500,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "657A",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 970.0,
+       "shares": 300,
+       "sell": 996.0
+      },
+      {
+       "lim": 1015.0,
+       "shares": 100,
+       "sell": 1015.0
+      }
+     ],
+     "open": 996.0,
+     "close": 1056.0,
+     "high": 1056.0,
+     "status": "約定",
+     "yen": -22100,
+     "sclose": true
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4498",
+     "name": "サイバートラスト",
+     "rank_all": 4,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 2917.0,
+       "shares": 100,
+       "sell": 2917.0
+      },
+      {
+       "lim": 3055.0,
+       "shares": 100,
+       "sell": 3055.0
+      }
+     ],
+     "open": 2876.0,
+     "close": 3070.0,
+     "high": 3210.0,
+     "status": "約定",
+     "yen": -16800,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6522",
+     "name": "アスタリスク",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 1080.0,
+     "close": 1026.0,
+     "high": 1180.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-22",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close_prev": 181.0,
+      "legs": [
+       {
+        "lim": 194.0,
+        "shares": 300,
+        "sell": 225.0,
+        "pct": 15.555555555555555
+       },
+       {
+        "lim": 209.0,
+        "shares": 500,
+        "sell": 225.0,
+        "pct": 15.555555555555555
+       }
+      ],
+      "status": "約定",
+      "open": 225.0,
+      "close": 190.0,
+      "high": 226.0,
+      "yen": 28000,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "6721",
+      "name": "ウインテスト",
+      "close_prev": 216.0,
+      "legs": [
+       {
+        "lim": 232.0,
+        "shares": 100,
+        "sell": null
+       },
+       {
+        "lim": 249.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 216.0,
+      "close": 171.0,
+      "high": 222.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "7218",
+      "name": "田中精密工業",
+      "close_prev": 1413.0,
+      "legs": [
+       {
+        "lim": 1583.0,
+        "shares": 100,
+        "sell": 1583.0,
+        "pct": 2.7163613392293113
+       }
+      ],
+      "status": "約定",
+      "open": 1340.0,
+      "close": 1540.0,
+      "high": 1698.0,
+      "yen": 4300,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "3858",
+      "name": "ユビキタスＡＩ",
+      "close_prev": 886.0,
+      "legs": [
+       {
+        "lim": 993.0,
+        "shares": 200,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 901.0,
+      "close": 871.0,
+      "high": 970.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "657A",
+      "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+      "close_prev": 906.0,
+      "legs": [
+       {
+        "lim": 1015.0,
+        "shares": 200,
+        "sell": 1015.0,
+        "pct": -4.039408866995074
+       }
+      ],
+      "status": "約定",
+      "open": 996.0,
+      "close": 1056.0,
+      "high": 1056.0,
+      "yen": -8200,
       "sclose": true
      }
     ],

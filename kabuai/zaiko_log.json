@@ -2973,5 +2973,150 @@
   ],
   "made": "2026-12-22T06:02:56+09:00",
   "sent": false
+ },
+ "2026-12-23": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "462A",
+    "name": "ＦＵＮＤＩＮＮＯ",
+    "close": 181.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/23",
+     "stale": false,
+     "fee_pct": 0.55,
+     "day_ok": true,
+     "max_sh": 310000
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4582",
+    "name": "シンバイオ製薬",
+    "close": 104.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "184A",
+    "name": "学びエイド",
+    "close": 655.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.8,
+     "day": "12/23",
+     "stale": false,
+     "fee_pct": 0.27,
+     "day_ok": true,
+     "max_sh": 160000
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4586",
+    "name": "メドレックス",
+    "close": 187.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/23",
+     "stale": false,
+     "fee_pct": 0.91,
+     "day_ok": true,
+     "max_sh": 570000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "657A",
+    "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+    "close": 1056.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 5.7,
+     "day": "12/23",
+     "stale": false,
+     "fee_pct": 0.54,
+     "day_ok": true,
+     "max_sh": 100000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "669A",
+    "name": "Ｍ＆Ａロイヤルアドバイザ",
+    "close": 353.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/23",
+     "stale": false,
+     "fee_pct": 0.48,
+     "day_ok": true,
+     "max_sh": 220000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-22T18:45:01+09:00",
+  "sent": false
  }
 }
