@@ -4623,12 +4623,12 @@
     "prev_close": 3446.0,
     "limit_price": 3480,
     "entry_open": 3446.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": 1.538,
     "unrealized_pnl": 0.987,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-22"
   },
   {
     "signal_date": "2026-12-18",
@@ -4655,12 +4655,12 @@
     "prev_close": 1950.5,
     "limit_price": 1970,
     "entry_open": 1970.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": 0.863,
     "unrealized_pnl": 0.381,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-22"
   },
   {
     "signal_date": "2026-12-22",
@@ -4670,11 +4670,11 @@
     "direction": "BUY",
     "prev_close": 1127.5,
     "limit_price": 1138,
-    "entry_open": null,
-    "status": "pending",
-    "hold_days": 0,
+    "entry_open": 1130.0,
+    "status": "open",
+    "hold_days": 1,
     "pnl_pct": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": 0.708,
     "exit_type": null,
     "exit_date": null
   },
@@ -4686,11 +4686,11 @@
     "direction": "BUY",
     "prev_close": 6294.0,
     "limit_price": 6350,
-    "entry_open": null,
-    "status": "pending",
-    "hold_days": 0,
+    "entry_open": 6332.0,
+    "status": "open",
+    "hold_days": 1,
     "pnl_pct": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": 0.237,
     "exit_type": null,
     "exit_date": null
   }
