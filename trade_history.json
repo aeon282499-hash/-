@@ -2369,6 +2369,26 @@
       "close": 1956.5,
       "pnl": -0.69,
       "win": false
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "8267.T",
+      "name": "イオン",
+      "direction": "BUY",
+      "open": 1130.0,
+      "close": 1138.0,
+      "pnl": 0.71,
+      "win": true
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "9706.T",
+      "name": "日本空港ビルデング",
+      "direction": "BUY",
+      "open": 6332.0,
+      "close": 6347.0,
+      "pnl": 0.24,
+      "win": true
     }
   ]
 }
