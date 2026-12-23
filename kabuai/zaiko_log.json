@@ -3133,7 +3133,7 @@
      "day_ok": false
     },
     "kabucom": {
-     "daytrade": false,
+     "daytrade": true,
      "choki": false
     },
     "sbi": null,
@@ -3141,7 +3141,7 @@
     "kabucom_bid": null
    }
   ],
-  "made": "2026-12-23T18:45:27+09:00",
+  "made": "2026-12-24T01:29:05+09:00",
   "sent": false
  }
 }
