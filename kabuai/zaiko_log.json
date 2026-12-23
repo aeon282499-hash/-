@@ -3118,5 +3118,30 @@
   ],
   "made": "2026-12-23T04:18:02+09:00",
   "sent": false
+ },
+ "2026-12-24": {
+  "items": [
+   {
+    "kind": "友達",
+    "code": "711A",
+    "name": "ユニテックフーズ",
+    "close": 1560.0,
+    "seido": "?",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-23T18:45:03+09:00",
+  "sent": false
  }
 }
