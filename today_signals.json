@@ -1,4 +1,19 @@
 {
-  "date": "2026-12-23",
-  "signals": []
+  "date": "2026-12-24",
+  "signals": [
+    {
+      "ticker": "4091.T",
+      "name": "日本酸素ホールディングス",
+      "direction": "BUY",
+      "prev_close": 5950.0,
+      "limit_price": 6000
+    },
+    {
+      "ticker": "6178.T",
+      "name": "日本郵政",
+      "direction": "BUY",
+      "prev_close": 2252.5,
+      "limit_price": 2275
+    }
+  ]
 }
