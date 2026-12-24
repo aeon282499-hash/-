@@ -3143,5 +3143,131 @@
   ],
   "made": "2026-12-24T03:58:37+09:00",
   "sent": false
+ },
+ "2026-12-25": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "3624",
+    "name": "アクセルマーク",
+    "close": 205.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/25",
+     "stale": false,
+     "fee_pct": 0.83,
+     "day_ok": true,
+     "max_sh": 500000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6433",
+    "name": "ヒーハイスト",
+    "close": 1057.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 3.7,
+     "day": "12/25",
+     "stale": false,
+     "fee_pct": 0.35,
+     "day_ok": true,
+     "max_sh": 70000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "7885",
+    "name": "タカノ",
+    "close": 1073.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/25",
+     "stale": false,
+     "fee_pct": 0.09,
+     "day_ok": true,
+     "max_sh": 60000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "658A",
+    "name": "ｅｓｔｉｅ",
+    "close": 715.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/25",
+     "stale": false,
+     "fee_pct": 0.14,
+     "day_ok": true,
+     "max_sh": 90000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6522",
+    "name": "アスタリスク",
+    "close": 1269.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 3.7,
+     "day": "12/25",
+     "stale": false,
+     "fee_pct": 0.29,
+     "day_ok": true,
+     "max_sh": 70000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-24T18:45:03+09:00",
+  "sent": false
  }
 }
