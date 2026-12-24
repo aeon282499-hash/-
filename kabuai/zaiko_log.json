@@ -3163,7 +3163,7 @@
      "max_sh": 500000
     },
     "kabucom": {
-     "daytrade": true,
+     "daytrade": false,
      "choki": false
     },
     "sbi": null,
@@ -3267,7 +3267,7 @@
     "kabucom_bid": null
    }
   ],
-  "made": "2026-12-24T18:45:30+09:00",
+  "made": "2026-12-25T01:21:49+09:00",
   "sent": false
  }
 }
