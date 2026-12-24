@@ -4671,12 +4671,12 @@
     "prev_close": 1127.5,
     "limit_price": 1138,
     "entry_open": 1130.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": 1.726,
     "unrealized_pnl": 1.195,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-24"
   },
   {
     "signal_date": "2026-12-22",
@@ -4687,12 +4687,12 @@
     "prev_close": 6294.0,
     "limit_price": 6350,
     "entry_open": 6332.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": -3.0,
     "unrealized_pnl": -2.874,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "STOP",
+    "exit_date": "2026-12-24"
   },
   {
     "signal_date": "2026-12-24",
@@ -4702,13 +4702,13 @@
     "direction": "BUY",
     "prev_close": 5950.0,
     "limit_price": 6000,
-    "entry_open": null,
-    "status": "pending",
-    "hold_days": 0,
-    "pnl_pct": null,
+    "entry_open": 5950.0,
+    "status": "closed",
+    "hold_days": 1,
+    "pnl_pct": 3.546,
     "unrealized_pnl": null,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "RSI",
+    "exit_date": "2026-12-24"
   },
   {
     "signal_date": "2026-12-24",
@@ -4718,11 +4718,11 @@
     "direction": "BUY",
     "prev_close": 2252.5,
     "limit_price": 2275,
-    "entry_open": null,
-    "status": "pending",
-    "hold_days": 0,
+    "entry_open": 2260.0,
+    "status": "open",
+    "hold_days": 1,
     "pnl_pct": null,
-    "unrealized_pnl": null,
+    "unrealized_pnl": 0.066,
     "exit_type": null,
     "exit_date": null
   }

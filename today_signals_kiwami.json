@@ -1,31 +1,4 @@
 {
-  "date": "2026-12-24",
-  "signals": [
-    {
-      "ticker": "4091.T",
-      "name": "日本酸素ホールディングス",
-      "direction": "BUY",
-      "prev_close": 5950.0,
-      "limit_price": 6000,
-      "days_cover": 0.15877413513099933,
-      "rsi": 43.62,
-      "deviation": -3.3,
-      "vol_ratio": 0.81,
-      "range_ratio": 1.68,
-      "turnover": 3197885600.0
-    },
-    {
-      "ticker": "6178.T",
-      "name": "日本郵政",
-      "direction": "BUY",
-      "prev_close": 2252.5,
-      "limit_price": 2275,
-      "days_cover": 0.16873244753192423,
-      "rsi": 44.83,
-      "deviation": -2.19,
-      "vol_ratio": 0.77,
-      "range_ratio": 2.18,
-      "turnover": 7915156800.0
-    }
-  ]
+  "date": "2026-12-25",
+  "signals": []
 }
