@@ -757,5 +757,20 @@
   "exec_open": 113.0,
   "exec_close": 99.0,
   "gap_pct": 0.0
+ },
+ {
+  "ticker": "6721.T",
+  "code": "6721",
+  "name": "ウインテスト",
+  "d0": "2026-12-24",
+  "close": 156.0,
+  "r1": -13.33,
+  "volx": 2.89,
+  "runup": 166.7,
+  "tov_oku": 19.6,
+  "ma5_up": true,
+  "loanable": "×",
+  "result_pct": null,
+  "result_yen": null
  }
 ]
