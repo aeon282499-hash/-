@@ -4876,5 +4876,27 @@
       "rsi": 45.65,
       "price": 2257.0
     }
+  },
+  "2026-12-25": {
+    "main:BUY:6178.T": {
+      "decision": "HOLD",
+      "rsi": 45.69,
+      "price": 2257.0
+    },
+    "kiwami:BUY:6178.T": {
+      "decision": "HOLD",
+      "rsi": 45.52,
+      "price": 2255.5
+    },
+    "kiwami_mid:BUY:6178.T": {
+      "decision": "HOLD",
+      "rsi": 45.52,
+      "price": 2255.5
+    },
+    "kiwami_small:BUY:6178.T": {
+      "decision": "HOLD",
+      "rsi": 45.52,
+      "price": 2255.5
+    }
   }
 }
