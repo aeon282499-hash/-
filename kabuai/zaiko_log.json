@@ -3269,5 +3269,126 @@
   ],
   "made": "2026-12-25T03:43:22+09:00",
   "sent": false
+ },
+ "2026-12-28": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "5026",
+    "name": "トリプルアイズ",
+    "close": 414.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.0,
+     "day": "12/28",
+     "stale": false,
+     "fee_pct": 0.24,
+     "day_ok": true,
+     "max_sh": 150000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5724",
+    "name": "アサカ理研",
+    "close": 2389.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 6.7,
+     "day": "12/28",
+     "stale": false,
+     "fee_pct": 0.28,
+     "day_ok": true,
+     "max_sh": 30000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "3858",
+    "name": "ユビキタスＡＩ",
+    "close": 980.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 5.7,
+     "day": "12/28",
+     "stale": false,
+     "fee_pct": 0.58,
+     "day_ok": true,
+     "max_sh": 90000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4498",
+    "name": "サイバートラスト",
+    "close": 3400.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 13.5,
+     "day": "12/28",
+     "stale": false,
+     "fee_pct": 0.4,
+     "day_ok": true,
+     "max_sh": 30000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4967",
+    "name": "小林製薬",
+    "close": 6934.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": true
+    },
+    "kabucom": {
+     "daytrade": false,
+     "choki": true
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-25T18:45:03+09:00",
+  "sent": false
  }
 }
