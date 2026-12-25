@@ -1,5 +1,5 @@
 {
- "last_signal_date": "2026-12-24",
+ "last_signal_date": "2026-12-25",
  "positions": [
   {
    "ticker": "6521.T",
@@ -1523,6 +1523,17 @@
    "exit_kind": "翌寄り",
    "pnl_pct": 1.17,
    "pnl_yen": 5000
+  },
+  {
+   "ticker": "6264.T",
+   "name": "マルマエ",
+   "type": "第１四半期",
+   "date": "2026-12-25",
+   "signal_price": 1465.0,
+   "shares": 300,
+   "rsi": 50.0,
+   "runup5": -4.1,
+   "status": "pending"
   }
  ],
  "last_reminder_date": "2026-10-30"
