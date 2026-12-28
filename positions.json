@@ -4719,11 +4719,11 @@
     "prev_close": 2252.5,
     "limit_price": 2275,
     "entry_open": 2260.0,
-    "status": "open",
-    "hold_days": 2,
-    "pnl_pct": null,
+    "status": "closed",
+    "hold_days": 3,
+    "pnl_pct": 0.686,
     "unrealized_pnl": -0.31,
-    "exit_type": null,
-    "exit_date": null
+    "exit_type": "MAXHOLD",
+    "exit_date": "2026-12-28"
   }
 ]
