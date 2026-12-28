@@ -3390,5 +3390,145 @@
   ],
   "made": "2026-12-27T18:06:33+09:00",
   "sent": false
+ },
+ "2026-12-29": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "7034",
+    "name": "プロレド・パートナーズ",
+    "close": 308.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/29",
+     "stale": false,
+     "fee_pct": 0.32,
+     "day_ok": true,
+     "max_sh": 200000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "6775",
+    "name": "ＴＢグループ",
+    "close": 121.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/29",
+     "stale": false,
+     "fee_pct": 0.83,
+     "day_ok": true,
+     "max_sh": 610000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5240",
+    "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+    "close": 221.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/29",
+     "stale": false,
+     "fee_pct": 0.45,
+     "day_ok": true,
+     "max_sh": 440000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4395",
+    "name": "アクリート",
+    "close": 1412.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": true
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5724",
+    "name": "アサカ理研",
+    "close": 2889.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": true
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "友達",
+    "code": "3624",
+    "name": "アクセルマーク",
+    "close": 236.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/29",
+     "stale": false,
+     "fee_pct": 0.72,
+     "day_ok": true,
+     "max_sh": 500000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-28T18:45:01+09:00",
+  "sent": false
  }
 }
