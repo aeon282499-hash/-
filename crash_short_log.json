@@ -789,8 +789,12 @@
   "tov_oku": 21.9,
   "ma5_up": true,
   "loanable": "○",
-  "result_pct": null,
-  "result_yen": null
+  "result_pct": 6.608,
+  "result_yen": 19824,
+  "exec_date": "2026-12-28",
+  "exec_open": 6810.0,
+  "exec_close": 6360.0,
+  "gap_pct": 9.66
  },
  {
   "ticker": "6324.T",
@@ -804,7 +808,11 @@
   "tov_oku": 276.0,
   "ma5_up": true,
   "loanable": "○",
-  "result_pct": null,
-  "result_yen": null
+  "result_pct": -2.383,
+  "result_yen": -7149,
+  "exec_date": "2026-12-28",
+  "exec_open": 6588.0,
+  "exec_close": 6745.0,
+  "gap_pct": 1.51
  }
 ]
