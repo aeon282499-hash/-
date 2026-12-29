@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 08:15:43",
+  "generated_at": "2026-12-29 13:45:07",
   "date": "2026-12-29",
   "tier_summary": {
     "S": 0,
@@ -21,7 +21,7 @@
     "LRCX": 3.84,
     "META": -1.06,
     "MSFT": -0.62,
-    "MU": -1.83,
+    "MU": -1.81,
     "NRG": -1.58,
     "NVDA": 0.01,
     "ON": 0.29,
@@ -521,7 +521,7 @@
         "AVGO"
       ],
       "policy": "ラピダス(2nmロジック国策)/キオクシア・マイクロン四日市の補助金",
-      "us_tailwind": 0.06
+      "us_tailwind": 0.07
     },
     {
       "theme": "半導体_検査_計測",
@@ -3273,7 +3273,7 @@
         "AMD",
         "AVGO"
       ],
-      "us_tailwind": 0.06,
+      "us_tailwind": 0.07,
       "score": 45.6,
       "tier": "B",
       "init_stars": 3,
@@ -3823,7 +3823,7 @@
         "AMD",
         "AVGO"
       ],
-      "us_tailwind": 0.06,
+      "us_tailwind": 0.07,
       "score": 42.6,
       "tier": "C",
       "init_stars": 3,
