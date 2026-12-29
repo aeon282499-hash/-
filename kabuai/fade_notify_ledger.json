@@ -9937,6 +9937,264 @@
    ],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2026-12-30": {
+   "asof": "2026-12-29",
+   "trade_day": "2026-12-30",
+   "made": "2026-12-29 18:09",
+   "n_cand": 31,
+   "rule_a": {
+    "code": "3624",
+    "code5": "36240",
+    "name": "アクセルマーク",
+    "mkt": "グロース",
+    "close": 313.0,
+    "ret1": 0.326271186440678,
+    "va": 3258910800.0,
+    "rank_all": 1,
+    "score": 3.93,
+    "ul1": 393.0,
+    "strong": true,
+    "vol20": 0.1283,
+    "dev25": 1.0962,
+    "rng": 0.3729,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": false,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "3624",
+     "code5": "36240",
+     "name": "アクセルマーク",
+     "mkt": "グロース",
+     "close": 313.0,
+     "ret1": 0.326271186440678,
+     "va": 3258910800.0,
+     "rank_all": 1,
+     "score": 3.93,
+     "ul1": 393.0,
+     "strong": true,
+     "vol20": 0.1283,
+     "dev25": 1.0962,
+     "rng": 0.3729,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "5240",
+     "code5": "52400",
+     "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+     "mkt": "グロース",
+     "close": 262.0,
+     "ret1": 0.18552036199095023,
+     "va": 2386833900.0,
+     "rank_all": 2,
+     "score": 3.64,
+     "ul1": 342.0,
+     "strong": true,
+     "vol20": 0.1146,
+     "dev25": 0.8383,
+     "rng": 0.2489,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "ｍｏｎｏＡＩ　ｔｅｃｈｎｏｌｏｇｙ 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    },
+    {
+     "code": "4395",
+     "code5": "43950",
+     "name": "アクリート",
+     "mkt": "グロース",
+     "close": 1707.0,
+     "ret1": 0.20892351274787546,
+     "va": 14385595100.0,
+     "rank_all": 3,
+     "score": 3.61,
+     "ul1": 2107.0,
+     "strong": true,
+     "vol20": 0.1095,
+     "dev25": 0.9783,
+     "rng": 0.2302,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "5255",
+     "code5": "52550",
+     "name": "モンスターラボ",
+     "mkt": "グロース",
+     "close": 105.0,
+     "ret1": 0.2804878048780488,
+     "va": 1629592200.0,
+     "rank_all": 4,
+     "score": 3.54,
+     "ul1": 155.0,
+     "strong": true,
+     "vol20": 0.1126,
+     "dev25": 0.536,
+     "rng": 0.2683,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "657A",
+     "code5": "657A0",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "mkt": "グロース",
+     "close": 1288.0,
+     "ret1": 0.1551569506726458,
+     "va": 12716722400.0,
+     "rank_all": 5,
+     "score": 3.02,
+     "ul1": 1588.0,
+     "strong": false,
+     "vol20": 0.0946,
+     "dev25": 0.8865,
+     "rng": 0.157,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close": 262.0,
+      "ret1": 0.18552036199095023,
+      "jsf_stop": true,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 1
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close": 313.0,
+      "ret1": 0.326271186440678,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "5255",
+      "name": "モンスターラボ",
+      "close": 105.0,
+      "ret1": 0.2804878048780488,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "4395",
+      "name": "アクリート",
+      "close": 1707.0,
+      "ret1": 0.20892351274787546,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close": 262.0,
+      "ret1": 0.18552036199095023,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "4011",
+      "name": "ヘッドウォータース",
+      "close": 2333.0,
+      "ret1": 0.18126582278481007,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 31
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "8798": "第31回定時株主総会における議決権行使結果に関するお知らせ",
+    "5619": "ストック・オプション(新株予約権)の発行内容確定に関するお知らせ",
+    "7196": "有償ストック・オプションに係る強制行使条項の発効に関するお知らせ",
+    "9878": "(開示事項の経過)第三者割当により発行された第18回及び第19回新株予約権(行使",
+    "195A": "[開示事項の経過]第三者割当による新株式の払込みの状況に関するお知らせ(続報)",
+    "5535": "新株予約権(税制適格ストック・オプション)の発行内容確定に関するお知らせ",
+    "402A": "第12回新株予約権(行使価額修正条項付)の大量行使に関するお知らせ",
+    "6081": "第三者割当による新株式及び第25回新株予約権の発行価額の払込完了に関するお知らせ",
+    "1711": "第10回新株予約権の一部譲渡に関するお知らせ",
+    "218A": "第三者割当による新株式及び第8回新株予約権の発行に係る払込完了に関するお知らせ",
+    "2342": "第6回新株予約権(有償ストック・オプション)の強制行使条項の発効に関するお知らせ",
+    "4265": "(開示事項の経過)有償ストック・オプション(第13回新株予約権)に係る強制行使条"
+   },
+   "up": {
+    "6279": "2027年2月期 通期業績予想の修正に関するお知らせ",
+    "192A": "業績予想および配当予想の修正に関するお知らせ"
+   },
+   "tob_out": [],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -17178,6 +17436,271 @@
       "close": 940.0,
       "high": 1077.0,
       "yen": 0,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-29": {
+   "trade_day": "2026-12-29",
+   "asof": "2026-12-28",
+   "made": "2026-12-29 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3624",
+     "name": "アクセルマーク",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 253.0,
+       "shares": 1300,
+       "sell": 253.0
+      },
+      {
+       "lim": 265.0,
+       "shares": 600,
+       "sell": 265.0
+      }
+     ],
+     "open": 235.0,
+     "close": 313.0,
+     "high": 316.0,
+     "status": "約定",
+     "yen": -106800,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "5240",
+     "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 237.0,
+       "shares": 1400,
+       "sell": 242.0
+      },
+      {
+       "lim": 248.0,
+       "shares": 600,
+       "sell": 248.0
+      }
+     ],
+     "open": 242.0,
+     "close": 262.0,
+     "high": 297.0,
+     "status": "約定",
+     "yen": -36400,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "6775",
+     "name": "ＴＢグループ",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 130.0,
+       "shares": 2500,
+       "sell": null
+      },
+      {
+       "lim": 136.0,
+       "shares": 1200,
+       "sell": null
+      }
+     ],
+     "open": 122.0,
+     "close": 116.0,
+     "high": 127.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "7034",
+     "name": "プロレド・パートナーズ",
+     "rank_all": 4,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 330.0,
+       "shares": 1000,
+       "sell": null
+      },
+      {
+       "lim": 345.0,
+       "shares": 400,
+       "sell": null
+      }
+     ],
+     "open": 292.0,
+     "close": 291.0,
+     "high": 301.0,
+     "status": "届かず",
+     "yen": 0,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4395",
+     "name": "アクリート",
+     "rank_all": 5,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 1511.0,
+       "shares": 200,
+       "sell": 1511.0
+      },
+      {
+       "lim": 1582.0,
+       "shares": 100,
+       "sell": 1582.0
+      }
+     ],
+     "open": 1427.0,
+     "close": 1707.0,
+     "high": 1707.0,
+     "status": "約定",
+     "yen": -51700,
+     "sclose": false
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-29",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "7034",
+      "name": "プロレド・パートナーズ",
+      "close_prev": 308.0,
+      "legs": [
+       {
+        "lim": 330.0,
+        "shares": 200,
+        "sell": null
+       },
+       {
+        "lim": 355.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 292.0,
+      "close": 291.0,
+      "high": 301.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "6775",
+      "name": "ＴＢグループ",
+      "close_prev": 121.0,
+      "legs": [
+       {
+        "lim": 130.0,
+        "shares": 200,
+        "sell": null
+       },
+       {
+        "lim": 140.0,
+        "shares": 400,
+        "sell": null
+       }
+      ],
+      "status": "届かず",
+      "open": 122.0,
+      "close": 116.0,
+      "high": 127.0,
+      "yen": 0,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close_prev": 221.0,
+      "legs": [
+       {
+        "lim": 237.0,
+        "shares": 100,
+        "sell": 242.0,
+        "pct": -8.264462809917356
+       },
+       {
+        "lim": 248.0,
+        "shares": 200,
+        "sell": 248.0,
+        "pct": -5.64516129032258
+       }
+      ],
+      "status": "約定",
+      "open": 242.0,
+      "close": 262.0,
+      "high": 297.0,
+      "yen": -4800,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4395",
+      "name": "アクリート",
+      "close_prev": 1412.0,
+      "legs": [
+       {
+        "lim": 1582.0,
+        "shares": 100,
+        "sell": 1582.0,
+        "pct": -7.9013906447534765
+       }
+      ],
+      "status": "約定",
+      "open": 1427.0,
+      "close": 1707.0,
+      "high": 1707.0,
+      "yen": -12500,
+      "sclose": false
+     },
+     {
+      "kind": "友達",
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close_prev": 236.0,
+      "legs": [
+       {
+        "lim": 253.0,
+        "shares": 100,
+        "sell": 253.0,
+        "pct": -23.715415019762844
+       },
+       {
+        "lim": 265.0,
+        "shares": 200,
+        "sell": 265.0,
+        "pct": -18.11320754716981
+       }
+      ],
+      "status": "約定",
+      "open": 235.0,
+      "close": 313.0,
+      "high": 316.0,
+      "yen": -15600,
       "sclose": false
      }
     ],

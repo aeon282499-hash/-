@@ -3530,5 +3530,126 @@
   ],
   "made": "2026-12-29T07:25:41+09:00",
   "sent": false
+ },
+ "2026-12-30": {
+  "items": [
+   {
+    "kind": "3本",
+    "code": "3624",
+    "name": "アクセルマーク",
+    "close": 313.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 1.7,
+     "day": "12/30",
+     "stale": false,
+     "fee_pct": 0.54,
+     "day_ok": true,
+     "max_sh": 500000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5255",
+    "name": "モンスターラボ",
+    "close": 105.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/30",
+     "stale": false,
+     "fee_pct": 0.95,
+     "day_ok": true,
+     "max_sh": 930000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4395",
+    "name": "アクリート",
+    "close": 1707.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": null,
+     "day_ok": false
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "5240",
+    "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+    "close": 262.0,
+    "seido": "○",
+    "jsf_stop": true,
+    "matsui": {
+     "zaiko": "×",
+     "fee": 1.0,
+     "day": "12/30",
+     "stale": false,
+     "fee_pct": 0.38,
+     "day_ok": true,
+     "max_sh": 440000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   },
+   {
+    "kind": "3本",
+    "code": "4011",
+    "name": "ヘッドウォータース",
+    "close": 2333.0,
+    "seido": "×",
+    "jsf_stop": false,
+    "matsui": {
+     "zaiko": "〇",
+     "fee": 4.7,
+     "day": "12/30",
+     "stale": false,
+     "fee_pct": 0.2,
+     "day_ok": true,
+     "max_sh": 40000
+    },
+    "kabucom": {
+     "daytrade": true,
+     "choki": false
+    },
+    "sbi": null,
+    "rakuten": null,
+    "kabucom_bid": null
+   }
+  ],
+  "made": "2026-12-29T18:45:03+09:00",
+  "sent": false
  }
 }
