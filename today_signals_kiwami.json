@@ -1,4 +1,70 @@
 {
-  "date": "2026-12-29",
-  "signals": []
+  "date": "2026-12-30",
+  "signals": [
+    {
+      "ticker": "3964.T",
+      "name": "オークネット",
+      "direction": "BUY",
+      "prev_close": 1161.0,
+      "limit_price": 1172,
+      "days_cover": 0.9903586479592734,
+      "rsi": 36.54,
+      "deviation": -3.51,
+      "vol_ratio": 2.87,
+      "range_ratio": 0.78,
+      "turnover": 2773745700.0
+    },
+    {
+      "ticker": "7846.T",
+      "name": "パイロットコーポレーション",
+      "direction": "BUY",
+      "prev_close": 2006.5,
+      "limit_price": 2026,
+      "days_cover": 0.08871092156201854,
+      "rsi": 34.92,
+      "deviation": -4.45,
+      "vol_ratio": 3.28,
+      "range_ratio": 1.35,
+      "turnover": 2600078250.0
+    },
+    {
+      "ticker": "2501.T",
+      "name": "サッポロビール",
+      "direction": "BUY",
+      "prev_close": 2017.5,
+      "limit_price": 2037,
+      "days_cover": 0.1431507193200777,
+      "rsi": 36.57,
+      "deviation": -5.92,
+      "vol_ratio": 2.04,
+      "range_ratio": 1.36,
+      "turnover": 4375439200.0
+    },
+    {
+      "ticker": "4927.T",
+      "name": "ポーラ・オルビスホールディングス",
+      "direction": "BUY",
+      "prev_close": 1367.0,
+      "limit_price": 1380,
+      "days_cover": 0.2959390686525452,
+      "rsi": 33.09,
+      "deviation": -4.89,
+      "vol_ratio": 2.61,
+      "range_ratio": 0.72,
+      "turnover": 2122838200.0
+    },
+    {
+      "ticker": "3097.T",
+      "name": "物語コーポレーション",
+      "direction": "BUY",
+      "prev_close": 5170.0,
+      "limit_price": 5220,
+      "days_cover": 0.7777939862024845,
+      "rsi": 32.73,
+      "deviation": -5.12,
+      "vol_ratio": 2.51,
+      "range_ratio": 0.58,
+      "turnover": 3596458000.0
+    }
+  ]
 }
