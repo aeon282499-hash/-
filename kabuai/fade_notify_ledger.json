@@ -10195,6 +10195,279 @@
    "tob_out": [],
    "own_sent": true,
    "friend_stop": true
+  },
+  "2027-01-04": {
+   "asof": "2026-12-30",
+   "trade_day": "2027-01-04",
+   "made": "2026-12-30 18:09",
+   "n_cand": 19,
+   "rule_a": {
+    "code": "4395",
+    "code5": "43950",
+    "name": "アクリート",
+    "mkt": "グロース",
+    "close": 2107.0,
+    "ret1": 0.2343292325717634,
+    "va": 26433116500.0,
+    "rank_all": 1,
+    "score": 3.68,
+    "ul1": 2607.0,
+    "strong": true,
+    "vol20": 0.1156,
+    "dev25": 1.2747,
+    "rng": 0.2742,
+    "seido": "×",
+    "jsf_stop": false,
+    "jsf_warn": false,
+    "tse_reg": false,
+    "daily_pub": true,
+    "jsf_txt": "",
+    "reasons": [],
+    "tob": false
+   },
+   "rule_a_why": "",
+   "rows": [
+    {
+     "code": "4395",
+     "code5": "43950",
+     "name": "アクリート",
+     "mkt": "グロース",
+     "close": 2107.0,
+     "ret1": 0.2343292325717634,
+     "va": 26433116500.0,
+     "rank_all": 1,
+     "score": 3.68,
+     "ul1": 2607.0,
+     "strong": true,
+     "vol20": 0.1156,
+     "dev25": 1.2747,
+     "rng": 0.2742,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4288",
+     "code5": "42880",
+     "name": "アズジェント",
+     "mkt": "スタンダード",
+     "close": 1325.0,
+     "ret1": 0.23600746268656714,
+     "va": 7682690200.0,
+     "rank_all": 2,
+     "score": 3.21,
+     "ul1": 1625.0,
+     "strong": true,
+     "vol20": 0.0902,
+     "dev25": 1.1279,
+     "rng": 0.1782,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "アズジェント 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    },
+    {
+     "code": "7776",
+     "code5": "77760",
+     "name": "セルシード",
+     "mkt": "グロース",
+     "close": 238.0,
+     "ret1": 0.14423076923076916,
+     "va": 3664049800.0,
+     "rank_all": 3,
+     "score": 2.89,
+     "ul1": 318.0,
+     "strong": false,
+     "vol20": 0.0934,
+     "dev25": 0.3662,
+     "rng": 0.2981,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "3646",
+     "code5": "36460",
+     "name": "駅探",
+     "mkt": "スタンダード",
+     "close": 487.0,
+     "ret1": 0.19656019656019663,
+     "va": 446337700.0,
+     "rank_all": 4,
+     "score": 2.79,
+     "ul1": 567.0,
+     "strong": true,
+     "vol20": 0.0697,
+     "dev25": 0.4118,
+     "rng": 0.2015,
+     "seido": "×",
+     "jsf_stop": false,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": false,
+     "jsf_txt": "",
+     "reasons": [],
+     "tob": false
+    },
+    {
+     "code": "4498",
+     "code5": "44980",
+     "name": "サイバートラスト",
+     "mkt": "グロース",
+     "close": 4215.0,
+     "ret1": 0.11655629139072854,
+     "va": 77783428000.0,
+     "rank_all": 5,
+     "score": 2.68,
+     "ul1": 4915.0,
+     "strong": false,
+     "vol20": 0.1043,
+     "dev25": 0.754,
+     "rng": 0.1748,
+     "seido": "○",
+     "jsf_stop": true,
+     "jsf_warn": false,
+     "tse_reg": false,
+     "daily_pub": true,
+     "jsf_txt": "サイバートラスト 申込停止 新規売り・現引き",
+     "reasons": [
+      "日証金停止"
+     ],
+     "tob": false
+    }
+   ],
+   "earn_checked": true,
+   "iss_checked": true,
+   "alert_checked": true,
+   "sent": true,
+   "tob_checked": true,
+   "new1": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "4288",
+      "name": "アズジェント",
+      "close": 1325.0,
+      "ret1": 0.23600746268656714,
+      "jsf_stop": true,
+      "jsf_warn": false
+     },
+     {
+      "rank": 2,
+      "code": "3744",
+      "name": "サイオス",
+      "close": 624.0,
+      "ret1": 0.19083969465648853,
+      "jsf_stop": false,
+      "jsf_warn": false
+     }
+    ],
+    "n_loan17": 2
+   },
+   "top3": {
+    "rows": [
+     {
+      "rank": 1,
+      "code": "4288",
+      "name": "アズジェント",
+      "close": 1325.0,
+      "ret1": 0.23600746268656714,
+      "seido": "○",
+      "jsf_stop": true,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 2,
+      "code": "4395",
+      "name": "アクリート",
+      "close": 2107.0,
+      "ret1": 0.2343292325717634,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 3,
+      "code": "3646",
+      "name": "駅探",
+      "close": 487.0,
+      "ret1": 0.19656019656019663,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 4,
+      "code": "3744",
+      "name": "サイオス",
+      "close": 624.0,
+      "ret1": 0.19083969465648853,
+      "seido": "○",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     },
+     {
+      "rank": 5,
+      "code": "4582",
+      "name": "シンバイオ製薬",
+      "close": 105.0,
+      "ret1": 0.15384615384615374,
+      "seido": "×",
+      "jsf_stop": false,
+      "jsf_warn": false,
+      "earn": false
+     }
+    ],
+    "n_cand": 18
+   },
+   "asobi": null,
+   "keta2": [],
+   "earn_mkt": {},
+   "fund": {
+    "673A": "第三者割当増資の結果に関するお知らせ",
+    "669A": "第三者割当増資の結果に関するお知らせ",
+    "3358": "(開示事項の経過)第三者割当による第6回新株予約権の発行に係る払込完了に関するお",
+    "4884": "第三者割当により発行された第19回新株予約権の行使完了に関するお知らせ",
+    "5010": "新株予約権の放棄に関するお知らせ",
+    "5532": "譲渡制限付株式としての新株式発行に係る発行価額等の確定に関するお知らせ",
+    "8798": "第31回定時株主総会における議決権行使結果に関するお知らせ",
+    "5619": "ストック・オプション(新株予約権)の発行内容確定に関するお知らせ",
+    "7196": "有償ストック・オプションに係る強制行使条項の発効に関するお知らせ",
+    "9878": "(開示事項の経過)第三者割当により発行された第18回及び第19回新株予約権(行使",
+    "195A": "[開示事項の経過]第三者割当による新株式の払込みの状況に関するお知らせ(続報)"
+   },
+   "up": {
+    "3423": "特別利益の計上見込みおよび業績予想の修正に関するお知らせ"
+   },
+   "tob_out": [
+    {
+     "code": "1813",
+     "name": "不動テトラ",
+     "ret1": 0.3903614457831326
+    }
+   ],
+   "own_sent": true,
+   "friend_stop": true
   }
  },
  "scores": {
@@ -17701,6 +17974,235 @@
       "close": 313.0,
       "high": 316.0,
       "yen": -15600,
+      "sclose": false
+     }
+    ],
+    "sent": true
+   },
+   "friend_stop": true
+  },
+  "2026-12-30": {
+   "trade_day": "2026-12-30",
+   "asof": "2026-12-29",
+   "made": "2026-12-30 18:05",
+   "items": [
+    {
+     "f3": true,
+     "v2": true,
+     "code": "3624",
+     "name": "アクセルマーク",
+     "rank_all": 1,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 335.0,
+       "shares": 900,
+       "sell": 337.0
+      },
+      {
+       "lim": 351.0,
+       "shares": 400,
+       "sell": 351.0
+      }
+     ],
+     "open": 337.0,
+     "close": 277.0,
+     "high": 355.0,
+     "status": "約定",
+     "yen": 83600,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "5240",
+     "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+     "rank_all": 2,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 281.0,
+       "shares": 1100,
+       "sell": 281.0
+      },
+      {
+       "lim": 294.0,
+       "shares": 500,
+       "sell": 294.0
+      }
+     ],
+     "open": 263.0,
+     "close": 238.0,
+     "high": 303.0,
+     "status": "約定",
+     "yen": 75300,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "4395",
+     "name": "アクリート",
+     "rank_all": 3,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 1827.0,
+       "shares": 100,
+       "sell": 1827.0
+      },
+      {
+       "lim": 1912.0,
+       "shares": 100,
+       "sell": 1912.0
+      }
+     ],
+     "open": 1825.0,
+     "close": 2107.0,
+     "high": 2107.0,
+     "status": "約定",
+     "yen": -47500,
+     "sclose": true
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "5255",
+     "name": "モンスターラボ",
+     "rank_all": 4,
+     "skip": "",
+     "legs": [
+      {
+       "lim": 113.0,
+       "shares": 2900,
+       "sell": 113.0
+      },
+      {
+       "lim": 118.0,
+       "shares": 1400,
+       "sell": null
+      }
+     ],
+     "open": 108.0,
+     "close": 98.0,
+     "high": 114.0,
+     "status": "約定",
+     "yen": 43500,
+     "sclose": false
+    },
+    {
+     "f3": true,
+     "v2": true,
+     "code": "657A",
+     "name": "ＨｉＪｏＪｏ　Ｐａｒｔｎ",
+     "rank_all": 5,
+     "skip": "+17%未満",
+     "legs": [],
+     "open": 1220.0,
+     "close": 1029.0,
+     "high": 1220.0,
+     "status": "見送り",
+     "yen": null
+    }
+   ],
+   "sent": true,
+   "own": {
+    "trade_day": "2026-12-30",
+    "items": [
+     {
+      "kind": "3本",
+      "code": "3624",
+      "name": "アクセルマーク",
+      "close_prev": 313.0,
+      "legs": [
+       {
+        "lim": 335.0,
+        "shares": 200,
+        "sell": 337.0,
+        "pct": 17.804154302670625
+       },
+       {
+        "lim": 360.0,
+        "shares": 300,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 337.0,
+      "close": 277.0,
+      "high": 355.0,
+      "yen": 12000,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "5255",
+      "name": "モンスターラボ",
+      "close_prev": 105.0,
+      "legs": [
+       {
+        "lim": 113.0,
+        "shares": 200,
+        "sell": 113.0,
+        "pct": 13.274336283185843
+       },
+       {
+        "lim": 121.0,
+        "shares": 400,
+        "sell": null
+       }
+      ],
+      "status": "約定",
+      "open": 108.0,
+      "close": 98.0,
+      "high": 114.0,
+      "yen": 3000,
+      "sclose": false
+     },
+     {
+      "kind": "3本",
+      "code": "4395",
+      "name": "アクリート",
+      "close_prev": 1707.0,
+      "legs": [
+       {
+        "lim": 1912.0,
+        "shares": 100,
+        "sell": 1912.0,
+        "pct": -10.198744769874477
+       }
+      ],
+      "status": "約定",
+      "open": 1825.0,
+      "close": 2107.0,
+      "high": 2107.0,
+      "yen": -19500,
+      "sclose": true
+     },
+     {
+      "kind": "3本",
+      "code": "5240",
+      "name": "ｍｏｎｏＡＩ　ｔｅｃｈｎ",
+      "close_prev": 262.0,
+      "legs": [
+       {
+        "lim": 281.0,
+        "shares": 100,
+        "sell": 281.0,
+        "pct": 15.302491103202847
+       },
+       {
+        "lim": 294.0,
+        "shares": 300,
+        "sell": 294.0,
+        "pct": 19.047619047619047
+       }
+      ],
+      "status": "約定",
+      "open": 263.0,
+      "close": 238.0,
+      "high": 303.0,
+      "yen": 21100,
       "sclose": false
      }
     ],
