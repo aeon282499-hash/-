@@ -1,33 +1,4 @@
 {
-  "date": "2026-12-30",
-  "signals": [
-    {
-      "ticker": "7846.T",
-      "name": "パイロットコーポレーション",
-      "direction": "BUY",
-      "prev_close": 2006.5,
-      "limit_price": 2026
-    },
-    {
-      "ticker": "2501.T",
-      "name": "サッポロビール",
-      "direction": "BUY",
-      "prev_close": 2017.5,
-      "limit_price": 2037
-    },
-    {
-      "ticker": "4927.T",
-      "name": "ポーラ・オルビスホールディングス",
-      "direction": "BUY",
-      "prev_close": 1367.0,
-      "limit_price": 1380
-    },
-    {
-      "ticker": "3097.T",
-      "name": "物語コーポレーション",
-      "direction": "BUY",
-      "prev_close": 5170.0,
-      "limit_price": 5220
-    }
-  ]
+  "date": "2027-01-04",
+  "signals": []
 }
