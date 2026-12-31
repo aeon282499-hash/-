@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-31 12:48:04",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01 08:10:27",
+  "date": "2027-01-01",
   "tier_summary": {
-    "S": 2,
-    "A": 10,
+    "S": 0,
+    "A": 11,
     "B": 76,
-    "C": 68
+    "C": 69
   },
   "driver_returns": {
-    "AMAT": -2.32,
-    "AMD": -0.82,
-    "AMZN": -0.78,
-    "ASML": -0.55,
-    "AVGO": -1.08,
-    "CRWD": 3.41,
-    "GEV": -0.28,
-    "GOOGL": -1.23,
-    "IONQ": 5.83,
-    "KLAC": -1.53,
-    "LRCX": -2.97,
-    "META": -2.34,
-    "MSFT": 0.07,
-    "MU": -1.98,
-    "NRG": -0.81,
-    "NVDA": -2.46,
-    "ON": -1.52,
-    "PANW": 3.0,
-    "PLTR": 2.11,
-    "PLUG": -0.93,
-    "QBTS": -2.0,
-    "RGTI": -0.85,
-    "S": 7.74,
-    "SOX": -1.49,
-    "TSLA": 0.86,
-    "TSM": -0.35,
-    "VRT": -1.56,
-    "VST": -2.95,
-    "ZS": 3.64
+    "AMAT": -1.68,
+    "AMD": -1.41,
+    "AMZN": -0.67,
+    "ASML": -0.98,
+    "AVGO": -1.74,
+    "CRWD": -0.93,
+    "GEV": -1.28,
+    "GOOGL": -0.28,
+    "IONQ": -4.22,
+    "KLAC": -2.22,
+    "LRCX": -2.02,
+    "META": -0.29,
+    "MSFT": -1.05,
+    "MU": -2.61,
+    "NRG": -1.75,
+    "NVDA": -1.33,
+    "ON": -1.59,
+    "PANW": -1.67,
+    "PLTR": -1.12,
+    "PLUG": -1.89,
+    "QBTS": -4.09,
+    "RGTI": -5.44,
+    "S": -0.3,
+    "SOX": -1.6,
+    "TSLA": 0.63,
+    "TSM": -0.67,
+    "VRT": -2.46,
+    "VST": -2.67,
+    "ZS": -1.07
   },
   "themes": [
     {
@@ -56,7 +56,7 @@
         "S"
       ],
       "policy": "",
-      "us_tailwind": 4.45
+      "us_tailwind": -0.99
     },
     {
       "theme": "海運",
@@ -89,7 +89,7 @@
         "GOOGL"
       ],
       "policy": "",
-      "us_tailwind": -0.38
+      "us_tailwind": -0.95
     },
     {
       "theme": "鉄鋼_非鉄_素材",
@@ -121,7 +121,7 @@
         "QBTS"
       ],
       "policy": "",
-      "us_tailwind": 0.99
+      "us_tailwind": -4.58
     },
     {
       "theme": "フィジカルAI_ヒューマノイド",
@@ -138,7 +138,7 @@
         "NVDA"
       ],
       "policy": "ムーンショット目標(2050身体能力拡張ロボ)・新ロボット戦略・省人化政策で国産ヒューマノイド/部品育成",
-      "us_tailwind": -0.8
+      "us_tailwind": -0.35
     },
     {
       "theme": "宇宙",
@@ -185,7 +185,7 @@
         "VST"
       ],
       "policy": "",
-      "us_tailwind": -1.4
+      "us_tailwind": -2.04
     },
     {
       "theme": "商社_資源",
@@ -217,7 +217,7 @@
         "NVDA"
       ],
       "policy": "SiCパワー半導体の国内増産補助・GX(グリーントランスフォーメーション)・電動化/EV政策で構造的需要増",
-      "us_tailwind": -1.04
+      "us_tailwind": -0.76
     },
     {
       "theme": "自動車_完成車",
@@ -265,7 +265,7 @@
         "AMZN"
       ],
       "policy": "",
-      "us_tailwind": -1.1
+      "us_tailwind": -1.01
     },
     {
       "theme": "不動産_再開発",
@@ -309,7 +309,7 @@
         "TSLA"
       ],
       "policy": "",
-      "us_tailwind": 0.86
+      "us_tailwind": 0.63
     },
     {
       "theme": "建設_インフラ",
@@ -355,7 +355,7 @@
         "ABBN"
       ],
       "policy": "省人化・設備投資減税(賃上げ促進/DX投資)・国内回帰(リショアリング)補助で設備投資が構造的に増加",
-      "us_tailwind": -0.8
+      "us_tailwind": -0.35
     },
     {
       "theme": "水素_再エネ",
@@ -371,7 +371,7 @@
         "PLUG"
       ],
       "policy": "",
-      "us_tailwind": -0.93
+      "us_tailwind": -1.89
     },
     {
       "theme": "証券_取引所",
@@ -402,7 +402,7 @@
         "NVDA"
       ],
       "policy": "改正道交法でレベル4(特定条件下完全自動運転)解禁・自動運転実装に向けた国の実証/補助",
-      "us_tailwind": -0.8
+      "us_tailwind": -0.35
     },
     {
       "theme": "医療機器_ヘルスケア",
@@ -435,7 +435,7 @@
         "AMD"
       ],
       "policy": "後工程拠点の国内回帰・補助",
-      "us_tailwind": -1.18
+      "us_tailwind": -1.29
     },
     {
       "theme": "AIサーバー受動部品",
@@ -455,7 +455,7 @@
         "NVDA"
       ],
       "policy": "",
-      "us_tailwind": -1.35
+      "us_tailwind": -0.72
     },
     {
       "theme": "半導体_ウエハー_材料",
@@ -474,7 +474,7 @@
         "AMD"
       ],
       "policy": "半導体材料の国産化・サプライチェーン強靭化補助",
-      "us_tailwind": -1.18
+      "us_tailwind": -1.29
     },
     {
       "theme": "半導体_ロジック_メモリ",
@@ -493,7 +493,7 @@
         "AVGO"
       ],
       "policy": "ラピダス(2nmロジック国策)/キオクシア・マイクロン四日市の補助金",
-      "us_tailwind": -1.58
+      "us_tailwind": -1.77
     },
     {
       "theme": "インバウンド_観光",
@@ -525,7 +525,7 @@
         "ASML"
       ],
       "policy": "経済安保・先端半導体の国内検査体制",
-      "us_tailwind": -1.5
+      "us_tailwind": -1.3
     },
     {
       "theme": "創薬_バイオ",
@@ -589,7 +589,7 @@
         "TSM"
       ],
       "policy": "ラピダス(北海道・次世代2nm国策)/TSMC熊本JASM/経済安保・補助金で国内設備投資が構造的に増加",
-      "us_tailwind": -1.67
+      "us_tailwind": -1.5
     }
   ],
   "stocks": [
@@ -606,16 +606,16 @@
         "ZS",
         "S"
       ],
-      "us_tailwind": 4.45,
-      "score": 106.9,
-      "tier": "S",
+      "us_tailwind": -0.99,
+      "score": 89.9,
+      "tier": "A",
       "init_stars": 1,
       "overextended": true,
       "potential": 105.7,
       "blast": 98.2,
-      "laggard": 23.1,
+      "laggard": 18.9,
       "mom_pts": 65.0,
-      "ctx_pts": 41.9,
+      "ctx_pts": 24.9,
       "vr": 2.4,
       "dev": 27.54,
       "rsi": 76.8,
@@ -632,91 +632,7 @@
         "pos_pts": 2,
         "heat_pts": 29.9,
         "policy_pts": 0.0,
-        "us_pts": 12.0
-      }
-    },
-    {
-      "ticker": "2326.T",
-      "name": "デジタルアーツ",
-      "role": "Webフィルタリング",
-      "theme": "サイバーセキュリティ",
-      "theme_heat": 74.8,
-      "policy": "",
-      "us_drivers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "S"
-      ],
-      "us_tailwind": 4.45,
-      "score": 98.9,
-      "tier": "S",
-      "init_stars": 1,
-      "overextended": true,
-      "potential": 102.3,
-      "blast": 89.9,
-      "laggard": 20.3,
-      "mom_pts": 57.0,
-      "ctx_pts": 41.9,
-      "vr": 1.85,
-      "dev": 20.83,
-      "rsi": 76.54,
-      "r1": 0.0551989730423621,
-      "r5": 0.12141882673942694,
-      "r20": 0.3745819397993311,
-      "close": 8220.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 12,
-        "thrust_pts": 20,
-        "r1_pts": 10,
-        "trend_pts": 13,
-        "pos_pts": 2,
-        "heat_pts": 29.9,
-        "policy_pts": 0.0,
-        "us_pts": 12.0
-      }
-    },
-    {
-      "ticker": "4493.T",
-      "name": "サイバーセキュリティクラウド",
-      "role": "WAF(小型)",
-      "theme": "サイバーセキュリティ",
-      "theme_heat": 74.8,
-      "policy": "",
-      "us_drivers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "S"
-      ],
-      "us_tailwind": 4.45,
-      "score": 93.9,
-      "tier": "A",
-      "init_stars": 1,
-      "overextended": true,
-      "potential": 105.7,
-      "blast": 98.2,
-      "laggard": 23.1,
-      "mom_pts": 52.0,
-      "ctx_pts": 41.9,
-      "vr": 2.17,
-      "dev": 27.55,
-      "rsi": 67.38,
-      "r1": 0.005837912087912178,
-      "r5": 0.07842415316642115,
-      "r20": 0.6173384870237437,
-      "close": 2929.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 20,
-        "thrust_pts": 14,
-        "r1_pts": 3,
-        "trend_pts": 13,
-        "pos_pts": 2,
-        "heat_pts": 29.9,
-        "policy_pts": 0.0,
-        "us_pts": 12.0
+        "us_pts": -5.0
       }
     },
     {
@@ -757,48 +673,6 @@
       }
     },
     {
-      "ticker": "4704.T",
-      "name": "トレンドマイクロ",
-      "role": "セキュリティ本命(大型)",
-      "theme": "サイバーセキュリティ",
-      "theme_heat": 74.8,
-      "policy": "",
-      "us_drivers": [
-        "CRWD",
-        "PANW",
-        "ZS",
-        "S"
-      ],
-      "us_tailwind": 4.45,
-      "score": 85.9,
-      "tier": "A",
-      "init_stars": 3,
-      "overextended": false,
-      "potential": 44.9,
-      "blast": 38.0,
-      "laggard": 66.9,
-      "mom_pts": 44.0,
-      "ctx_pts": 41.9,
-      "vr": 0.82,
-      "dev": 4.76,
-      "rsi": 63.18,
-      "r1": 0.021018102296197272,
-      "r5": 0.048141681217261256,
-      "r20": 0.06690364351910616,
-      "close": 8404.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 0,
-        "thrust_pts": 8,
-        "r1_pts": 6,
-        "trend_pts": 18,
-        "pos_pts": 12,
-        "heat_pts": 29.9,
-        "policy_pts": 0.0,
-        "us_pts": 12.0
-      }
-    },
-    {
       "ticker": "4478.T",
       "name": "freee",
       "role": "クラウド会計(SMB)",
@@ -833,6 +707,48 @@
         "heat_pts": 10.2,
         "policy_pts": 0.0,
         "us_pts": 0.0
+      }
+    },
+    {
+      "ticker": "2326.T",
+      "name": "デジタルアーツ",
+      "role": "Webフィルタリング",
+      "theme": "サイバーセキュリティ",
+      "theme_heat": 74.8,
+      "policy": "",
+      "us_drivers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "S"
+      ],
+      "us_tailwind": -0.99,
+      "score": 81.9,
+      "tier": "A",
+      "init_stars": 1,
+      "overextended": true,
+      "potential": 102.3,
+      "blast": 89.9,
+      "laggard": 16.1,
+      "mom_pts": 57.0,
+      "ctx_pts": 24.9,
+      "vr": 1.85,
+      "dev": 20.83,
+      "rsi": 76.54,
+      "r1": 0.0551989730423621,
+      "r5": 0.12141882673942694,
+      "r20": 0.3745819397993311,
+      "close": 8220.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 12,
+        "thrust_pts": 20,
+        "r1_pts": 10,
+        "trend_pts": 13,
+        "pos_pts": 2,
+        "heat_pts": 29.9,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
       }
     },
     {
@@ -947,6 +863,48 @@
       }
     },
     {
+      "ticker": "4493.T",
+      "name": "サイバーセキュリティクラウド",
+      "role": "WAF(小型)",
+      "theme": "サイバーセキュリティ",
+      "theme_heat": 74.8,
+      "policy": "",
+      "us_drivers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "S"
+      ],
+      "us_tailwind": -0.99,
+      "score": 76.9,
+      "tier": "A",
+      "init_stars": 1,
+      "overextended": true,
+      "potential": 105.7,
+      "blast": 98.2,
+      "laggard": 18.9,
+      "mom_pts": 52.0,
+      "ctx_pts": 24.9,
+      "vr": 2.17,
+      "dev": 27.55,
+      "rsi": 67.38,
+      "r1": 0.005837912087912178,
+      "r5": 0.07842415316642115,
+      "r20": 0.6173384870237437,
+      "close": 2929.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 20,
+        "thrust_pts": 14,
+        "r1_pts": 3,
+        "trend_pts": 13,
+        "pos_pts": 2,
+        "heat_pts": 29.9,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
       "ticker": "4011.T",
       "name": "ヘッドウォータース",
       "role": "生成AI受託(小型・急騰実績)",
@@ -959,7 +917,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 73.5,
       "tier": "A",
       "init_stars": 1,
@@ -1001,7 +959,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 73.5,
       "tier": "A",
       "init_stars": 3,
@@ -1068,6 +1026,48 @@
       }
     },
     {
+      "ticker": "4704.T",
+      "name": "トレンドマイクロ",
+      "role": "セキュリティ本命(大型)",
+      "theme": "サイバーセキュリティ",
+      "theme_heat": 74.8,
+      "policy": "",
+      "us_drivers": [
+        "CRWD",
+        "PANW",
+        "ZS",
+        "S"
+      ],
+      "us_tailwind": -0.99,
+      "score": 68.9,
+      "tier": "B",
+      "init_stars": 3,
+      "overextended": false,
+      "potential": 44.9,
+      "blast": 38.0,
+      "laggard": 54.9,
+      "mom_pts": 44.0,
+      "ctx_pts": 24.9,
+      "vr": 0.82,
+      "dev": 4.76,
+      "rsi": 63.18,
+      "r1": 0.021018102296197272,
+      "r5": 0.048141681217261256,
+      "r20": 0.06690364351910616,
+      "close": 8404.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 0,
+        "thrust_pts": 8,
+        "r1_pts": 6,
+        "trend_pts": 18,
+        "pos_pts": 12,
+        "heat_pts": 29.9,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
       "ticker": "4382.T",
       "name": "HEROZ",
       "role": "AI(将棋AI由来)",
@@ -1080,7 +1080,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 68.5,
       "tier": "B",
       "init_stars": 2,
@@ -1120,7 +1120,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 66.5,
       "tier": "B",
       "init_stars": 1,
@@ -1221,129 +1221,6 @@
         "heat_pts": 15.6,
         "policy_pts": 0.0,
         "us_pts": 0.0
-      }
-    },
-    {
-      "ticker": "6613.T",
-      "name": "QDレーザー",
-      "role": "量子ドットレーザー/網膜投影(小型・急騰株)",
-      "theme": "量子コンピューティング",
-      "theme_heat": 38.7,
-      "policy": "",
-      "us_drivers": [
-        "IONQ",
-        "RGTI",
-        "QBTS"
-      ],
-      "us_tailwind": 0.99,
-      "score": 63.5,
-      "tier": "B",
-      "init_stars": 2,
-      "overextended": false,
-      "potential": 73.3,
-      "blast": 67.7,
-      "laggard": 32.7,
-      "mom_pts": 45.0,
-      "ctx_pts": 18.5,
-      "vr": 1.26,
-      "dev": 15.25,
-      "rsi": 59.82,
-      "r1": -0.026436197254702587,
-      "r5": 0.13179669030732866,
-      "r20": 0.16626065773447007,
-      "close": 1915.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 5,
-        "thrust_pts": 20,
-        "r1_pts": 0,
-        "trend_pts": 18,
-        "pos_pts": 2,
-        "heat_pts": 15.5,
-        "policy_pts": 0.0,
-        "us_pts": 3.0
-      }
-    },
-    {
-      "ticker": "6701.T",
-      "name": "NEC",
-      "role": "量子アニーリング/量子暗号(大型)",
-      "theme": "量子コンピューティング",
-      "theme_heat": 38.7,
-      "policy": "",
-      "us_drivers": [
-        "IONQ",
-        "RGTI",
-        "QBTS"
-      ],
-      "us_tailwind": 0.99,
-      "score": 62.5,
-      "tier": "B",
-      "init_stars": 2,
-      "overextended": false,
-      "potential": 72.9,
-      "blast": 61.6,
-      "laggard": 25.9,
-      "mom_pts": 44.0,
-      "ctx_pts": 18.5,
-      "vr": 0.95,
-      "dev": 14.89,
-      "rsi": 75.64,
-      "r1": 0.029910269192422678,
-      "r5": 0.08527403256872712,
-      "r20": 0.2685223086369217,
-      "close": 6198.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 0,
-        "thrust_pts": 14,
-        "r1_pts": 6,
-        "trend_pts": 18,
-        "pos_pts": 6,
-        "heat_pts": 15.5,
-        "policy_pts": 0.0,
-        "us_pts": 3.0
-      }
-    },
-    {
-      "ticker": "6702.T",
-      "name": "富士通",
-      "role": "量子シミュレータ(大型)",
-      "theme": "量子コンピューティング",
-      "theme_heat": 38.7,
-      "policy": "",
-      "us_drivers": [
-        "IONQ",
-        "RGTI",
-        "QBTS"
-      ],
-      "us_tailwind": 0.99,
-      "score": 62.5,
-      "tier": "B",
-      "init_stars": 2,
-      "overextended": false,
-      "potential": 63.8,
-      "blast": 57.3,
-      "laggard": 25.9,
-      "mom_pts": 44.0,
-      "ctx_pts": 18.5,
-      "vr": 0.73,
-      "dev": 10.03,
-      "rsi": 67.08,
-      "r1": 0.026202953787517913,
-      "r5": 0.06396641145961968,
-      "r20": 0.18254186110348614,
-      "close": 4308.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 0,
-        "thrust_pts": 14,
-        "r1_pts": 6,
-        "trend_pts": 18,
-        "pos_pts": 6,
-        "heat_pts": 15.5,
-        "policy_pts": 0.0,
-        "us_pts": 3.0
       }
     },
     {
@@ -1544,7 +1421,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 57.5,
       "tier": "B",
       "init_stars": 3,
@@ -1661,7 +1538,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "us_tailwind": -1.1,
+      "us_tailwind": -1.01,
       "score": 55.6,
       "tier": "B",
       "init_stars": 3,
@@ -1691,6 +1568,47 @@
       }
     },
     {
+      "ticker": "6613.T",
+      "name": "QDレーザー",
+      "role": "量子ドットレーザー/網膜投影(小型・急騰株)",
+      "theme": "量子コンピューティング",
+      "theme_heat": 38.7,
+      "policy": "",
+      "us_drivers": [
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "us_tailwind": -4.58,
+      "score": 55.5,
+      "tier": "B",
+      "init_stars": 2,
+      "overextended": false,
+      "potential": 73.3,
+      "blast": 67.7,
+      "laggard": 30.2,
+      "mom_pts": 45.0,
+      "ctx_pts": 10.5,
+      "vr": 1.26,
+      "dev": 15.25,
+      "rsi": 59.82,
+      "r1": -0.026436197254702587,
+      "r5": 0.13179669030732866,
+      "r20": 0.16626065773447007,
+      "close": 1915.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 5,
+        "thrust_pts": 20,
+        "r1_pts": 0,
+        "trend_pts": 18,
+        "pos_pts": 2,
+        "heat_pts": 15.5,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
       "ticker": "6902.T",
       "name": "デンソー",
       "role": "車載部品/ADAS/車載半導体",
@@ -1701,7 +1619,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 55.4,
       "tier": "B",
       "init_stars": 3,
@@ -1879,6 +1797,88 @@
       }
     },
     {
+      "ticker": "6701.T",
+      "name": "NEC",
+      "role": "量子アニーリング/量子暗号(大型)",
+      "theme": "量子コンピューティング",
+      "theme_heat": 38.7,
+      "policy": "",
+      "us_drivers": [
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "us_tailwind": -4.58,
+      "score": 54.5,
+      "tier": "B",
+      "init_stars": 2,
+      "overextended": false,
+      "potential": 72.9,
+      "blast": 61.6,
+      "laggard": 23.4,
+      "mom_pts": 44.0,
+      "ctx_pts": 10.5,
+      "vr": 0.95,
+      "dev": 14.89,
+      "rsi": 75.64,
+      "r1": 0.029910269192422678,
+      "r5": 0.08527403256872712,
+      "r20": 0.2685223086369217,
+      "close": 6198.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 0,
+        "thrust_pts": 14,
+        "r1_pts": 6,
+        "trend_pts": 18,
+        "pos_pts": 6,
+        "heat_pts": 15.5,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
+      "ticker": "6702.T",
+      "name": "富士通",
+      "role": "量子シミュレータ(大型)",
+      "theme": "量子コンピューティング",
+      "theme_heat": 38.7,
+      "policy": "",
+      "us_drivers": [
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "us_tailwind": -4.58,
+      "score": 54.5,
+      "tier": "B",
+      "init_stars": 2,
+      "overextended": false,
+      "potential": 63.8,
+      "blast": 57.3,
+      "laggard": 23.4,
+      "mom_pts": 44.0,
+      "ctx_pts": 10.5,
+      "vr": 0.73,
+      "dev": 10.03,
+      "rsi": 67.08,
+      "r1": 0.026202953787517913,
+      "r5": 0.06396641145961968,
+      "r20": 0.18254186110348614,
+      "close": 4308.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 0,
+        "thrust_pts": 14,
+        "r1_pts": 6,
+        "trend_pts": 18,
+        "pos_pts": 6,
+        "heat_pts": 15.5,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
       "ticker": "6315.T",
       "name": "TOWA",
       "role": "モールド装置(先端パッケージ)",
@@ -1891,7 +1891,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 53.9,
       "tier": "B",
       "init_stars": 3,
@@ -2044,7 +2044,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 52.3,
       "tier": "B",
       "init_stars": 3,
@@ -2122,7 +2122,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -1.04,
+      "us_tailwind": -0.76,
       "score": 51.8,
       "tier": "B",
       "init_stars": 3,
@@ -2163,7 +2163,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -1.04,
+      "us_tailwind": -0.76,
       "score": 51.8,
       "tier": "B",
       "init_stars": 3,
@@ -2353,7 +2353,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 51.5,
       "tier": "B",
       "init_stars": 3,
@@ -2395,7 +2395,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 51.5,
       "tier": "B",
       "init_stars": 2,
@@ -2473,7 +2473,7 @@
         "NVDA",
         "ASML"
       ],
-      "us_tailwind": -1.5,
+      "us_tailwind": -1.3,
       "score": 51.4,
       "tier": "B",
       "init_stars": 3,
@@ -2500,47 +2500,6 @@
         "heat_pts": 4.4,
         "policy_pts": 8.0,
         "us_pts": -5.0
-      }
-    },
-    {
-      "ticker": "3687.T",
-      "name": "フィックスターズ",
-      "role": "量子計算ソフト最適化",
-      "theme": "量子コンピューティング",
-      "theme_heat": 38.7,
-      "policy": "",
-      "us_drivers": [
-        "IONQ",
-        "RGTI",
-        "QBTS"
-      ],
-      "us_tailwind": 0.99,
-      "score": 50.5,
-      "tier": "B",
-      "init_stars": 2,
-      "overextended": false,
-      "potential": 63.8,
-      "blast": 57.3,
-      "laggard": 25.9,
-      "mom_pts": 32.0,
-      "ctx_pts": 18.5,
-      "vr": 1.08,
-      "dev": 10.08,
-      "rsi": 62.67,
-      "r1": -0.01218161683277963,
-      "r5": 0.04817861339600471,
-      "r20": 0.164490861618799,
-      "close": 1784.0,
-      "above_ma25": true,
-      "_detail": {
-        "vol_pts": 0,
-        "thrust_pts": 8,
-        "r1_pts": 0,
-        "trend_pts": 18,
-        "pos_pts": 6,
-        "heat_pts": 15.5,
-        "policy_pts": 0.0,
-        "us_pts": 3.0
       }
     },
     {
@@ -2593,7 +2552,7 @@
         "NRG",
         "VST"
       ],
-      "us_tailwind": -1.4,
+      "us_tailwind": -2.04,
       "score": 50.5,
       "tier": "B",
       "init_stars": 3,
@@ -2635,7 +2594,7 @@
         "NRG",
         "VST"
       ],
-      "us_tailwind": -1.4,
+      "us_tailwind": -2.04,
       "score": 50.5,
       "tier": "B",
       "init_stars": 3,
@@ -3008,7 +2967,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 49.5,
       "tier": "B",
       "init_stars": 2,
@@ -3048,7 +3007,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 49.5,
       "tier": "B",
       "init_stars": 2,
@@ -3124,7 +3083,7 @@
       "us_drivers": [
         "TSLA"
       ],
-      "us_tailwind": 0.86,
+      "us_tailwind": 0.63,
       "score": 48.5,
       "tier": "B",
       "init_stars": 3,
@@ -3238,7 +3197,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 48.4,
       "tier": "B",
       "init_stars": 2,
@@ -3391,7 +3350,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 47.9,
       "tier": "B",
       "init_stars": 3,
@@ -3469,7 +3428,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -1.04,
+      "us_tailwind": -0.76,
       "score": 46.8,
       "tier": "B",
       "init_stars": 3,
@@ -3693,7 +3652,7 @@
       "us_drivers": [
         "TSLA"
       ],
-      "us_tailwind": 0.86,
+      "us_tailwind": 0.63,
       "score": 46.5,
       "tier": "B",
       "init_stars": 3,
@@ -3772,7 +3731,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 46.3,
       "tier": "B",
       "init_stars": 3,
@@ -3814,7 +3773,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 45.9,
       "tier": "B",
       "init_stars": 3,
@@ -3855,7 +3814,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -1.04,
+      "us_tailwind": -0.76,
       "score": 45.8,
       "tier": "B",
       "init_stars": 3,
@@ -3933,7 +3892,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 45.2,
       "tier": "B",
       "init_stars": 3,
@@ -3974,7 +3933,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 45.2,
       "tier": "B",
       "init_stars": 3,
@@ -4013,7 +3972,7 @@
       "us_drivers": [
         "PLUG"
       ],
-      "us_tailwind": -0.93,
+      "us_tailwind": -1.89,
       "score": 44.9,
       "tier": "C",
       "init_stars": 3,
@@ -4092,7 +4051,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 44.3,
       "tier": "C",
       "init_stars": 3,
@@ -4133,7 +4092,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 44.2,
       "tier": "C",
       "init_stars": 3,
@@ -4174,7 +4133,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 44.2,
       "tier": "C",
       "init_stars": 2,
@@ -4254,7 +4213,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "us_tailwind": -1.1,
+      "us_tailwind": -1.01,
       "score": 43.6,
       "tier": "C",
       "init_stars": 3,
@@ -4593,7 +4552,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": -1.35,
+      "us_tailwind": -0.72,
       "score": 42.7,
       "tier": "C",
       "init_stars": 3,
@@ -4636,7 +4595,7 @@
         "AMZN",
         "NVDA"
       ],
-      "us_tailwind": -1.35,
+      "us_tailwind": -0.72,
       "score": 42.7,
       "tier": "C",
       "init_stars": 3,
@@ -4666,6 +4625,47 @@
       }
     },
     {
+      "ticker": "3687.T",
+      "name": "フィックスターズ",
+      "role": "量子計算ソフト最適化",
+      "theme": "量子コンピューティング",
+      "theme_heat": 38.7,
+      "policy": "",
+      "us_drivers": [
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "us_tailwind": -4.58,
+      "score": 42.5,
+      "tier": "C",
+      "init_stars": 2,
+      "overextended": false,
+      "potential": 63.8,
+      "blast": 57.3,
+      "laggard": 23.4,
+      "mom_pts": 32.0,
+      "ctx_pts": 10.5,
+      "vr": 1.08,
+      "dev": 10.08,
+      "rsi": 62.67,
+      "r1": -0.01218161683277963,
+      "r5": 0.04817861339600471,
+      "r20": 0.164490861618799,
+      "close": 1784.0,
+      "above_ma25": true,
+      "_detail": {
+        "vol_pts": 0,
+        "thrust_pts": 8,
+        "r1_pts": 0,
+        "trend_pts": 18,
+        "pos_pts": 6,
+        "heat_pts": 15.5,
+        "policy_pts": 0.0,
+        "us_pts": -5.0
+      }
+    },
+    {
       "ticker": "9501.T",
       "name": "東京電力ホールディングス",
       "role": "柏崎刈羽再稼働期待",
@@ -4678,7 +4678,7 @@
         "NRG",
         "VST"
       ],
-      "us_tailwind": -1.4,
+      "us_tailwind": -2.04,
       "score": 42.5,
       "tier": "C",
       "init_stars": 3,
@@ -4830,7 +4830,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 42.2,
       "tier": "C",
       "init_stars": 3,
@@ -4871,7 +4871,7 @@
         "TSLA",
         "ABBN"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 42.2,
       "tier": "C",
       "init_stars": 3,
@@ -4948,7 +4948,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 41.5,
       "tier": "C",
       "init_stars": 3,
@@ -4990,7 +4990,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 41.3,
       "tier": "C",
       "init_stars": 3,
@@ -5032,7 +5032,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 41.3,
       "tier": "C",
       "init_stars": 3,
@@ -5073,7 +5073,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -1.04,
+      "us_tailwind": -0.76,
       "score": 40.8,
       "tier": "C",
       "init_stars": 2,
@@ -5115,7 +5115,7 @@
         "AMD",
         "AVGO"
       ],
-      "us_tailwind": -1.58,
+      "us_tailwind": -1.77,
       "score": 40.6,
       "tier": "C",
       "init_stars": 3,
@@ -5157,7 +5157,7 @@
         "AMD",
         "AVGO"
       ],
-      "us_tailwind": -1.58,
+      "us_tailwind": -1.77,
       "score": 40.6,
       "tier": "C",
       "init_stars": 3,
@@ -5197,7 +5197,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 40.5,
       "tier": "C",
       "init_stars": 2,
@@ -5422,7 +5422,7 @@
         "TSLA",
         "NVDA"
       ],
-      "us_tailwind": -0.8,
+      "us_tailwind": -0.35,
       "score": 39.4,
       "tier": "C",
       "init_stars": 3,
@@ -5500,7 +5500,7 @@
         "NVDA",
         "ASML"
       ],
-      "us_tailwind": -1.5,
+      "us_tailwind": -1.3,
       "score": 37.4,
       "tier": "C",
       "init_stars": 3,
@@ -5619,7 +5619,7 @@
         "NVDA",
         "TSM"
       ],
-      "us_tailwind": -1.67,
+      "us_tailwind": -1.5,
       "score": 36.4,
       "tier": "C",
       "init_stars": 3,
@@ -5699,7 +5699,7 @@
         "GOOGL",
         "AMZN"
       ],
-      "us_tailwind": -1.1,
+      "us_tailwind": -1.01,
       "score": 35.6,
       "tier": "C",
       "init_stars": 3,
@@ -5775,7 +5775,7 @@
       "us_drivers": [
         "PLUG"
       ],
-      "us_tailwind": -0.93,
+      "us_tailwind": -1.89,
       "score": 33.9,
       "tier": "C",
       "init_stars": 3,
@@ -5965,7 +5965,7 @@
         "MSFT",
         "GOOGL"
       ],
-      "us_tailwind": -0.38,
+      "us_tailwind": -0.95,
       "score": 31.5,
       "tier": "C",
       "init_stars": 2,
@@ -6081,7 +6081,7 @@
         "AMD",
         "AVGO"
       ],
-      "us_tailwind": -1.58,
+      "us_tailwind": -1.77,
       "score": 29.6,
       "tier": "C",
       "init_stars": 3,
@@ -6197,7 +6197,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 27.9,
       "tier": "C",
       "init_stars": 3,
@@ -6312,7 +6312,7 @@
         "NVDA",
         "ASML"
       ],
-      "us_tailwind": -1.5,
+      "us_tailwind": -1.3,
       "score": 25.4,
       "tier": "C",
       "init_stars": 3,
@@ -6357,7 +6357,7 @@
         "NVDA",
         "TSM"
       ],
-      "us_tailwind": -1.67,
+      "us_tailwind": -1.5,
       "score": 23.4,
       "tier": "C",
       "init_stars": 3,
@@ -6399,7 +6399,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 23.3,
       "tier": "C",
       "init_stars": 3,
@@ -6626,7 +6626,7 @@
         "AVGO",
         "AMD"
       ],
-      "us_tailwind": -1.18,
+      "us_tailwind": -1.29,
       "score": 20.3,
       "tier": "C",
       "init_stars": 3,
